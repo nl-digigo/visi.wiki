@@ -16,3 +16,5 @@
 * [Data Model](https://github.com/bimloket/visi/wiki/Data-Model)
 * [Method](https://github.com/bimloket/visi/wiki/Werkwijze)
 * [Requirements for the solution](https://github.com/bimloket/visi/wiki/Additional-Requirements)
+
+*[Bijlage A](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST)
