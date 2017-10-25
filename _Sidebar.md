@@ -13,7 +13,7 @@
 * [Aditional requirements](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3231aanvullende-eisen)
 * [Revokes in a transaction-tree](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3233werking-van-herroeping-in-een-transactieboom)
 * [Delegation en mandating](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3234delegatie-en-mandatering)
-* [Factmodel](https://github.com/bimloket/visi/wiki)
+* [Data Model](https://github.com/bimloket/visi/wiki/Data-Model)
 * [Method](https://github.com/bimloket/visi/wiki)
 * [Recognizing transaction- and actortypes](https://github.com/bimloket/visi/wiki)
 * [Requirements for the solution](https://github.com/bimloket/visi/wiki)
