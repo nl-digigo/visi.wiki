@@ -13,6 +13,7 @@ Daarnaast bestaan er 4 opties om van de happy flow af te wijken.
 - Quit (na Decline)
 - Reject (na State)
 - Stop (na Reject)
+
 En bestaat er voor iedere happy flow status een Revoke fase, waarop altijd gereageerd moet worden met een Accept of Refuse. NB: In deze toepassing van het DST zijn de Allow en Refuse berichten altijd hetzelfde, ongeacht voor welke Revoke ze worden gebruikt.
 - Revoke Request
 - Revoke Promise
