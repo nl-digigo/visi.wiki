@@ -21,7 +21,7 @@ N.B. Also sub transactions use the default pattern, and have two MITTs to repres
 Door het concept van om en om berichten verzenden los te laten kunnen ook herroepingen gemodeleerd worden in een VISI raamwerk. Het complete tranactiepatroon dat daarmee wordt gerealiseerd maakt het bouwen van raamwerken echter onoverzichtelijk en zeer arbeidsintensief. In deze oplegger is er daarom gekozen om de 4 herroepingspatronen als losse transacties te modeleren en aan software bouwers een richtlijn te verstrekken hoe met deze losse transacties om te gaan.
 De 4 herroepingen zijn REVOKE REQUEST, REVOKE PROMISE, REVOKE STATE en REVOKE ACCEPT. Deze dienen als volgt gemodeleerd te worden in een raamwerk.
 
-#plaatje 4 herroepingen
+
 
 **Richtlijn voor raamwerkbouwers:**
 Indien de raamwerkbouwer deze herroepingen niet wil toestaan dan kan er voor gekozen worden ze niet op te nemen in het raamwerk. Herroepingen moeten dan buiten VISI om plaatsvinden.
