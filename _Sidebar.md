@@ -2,20 +2,18 @@
 
 * [Home](https://github.com/bimloket/visi/wiki)
 
-**Functionele specificatie Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
+**Functional specification Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
 
-* [Inleiding](https://github.com/bimloket/visi/wiki)
-* [DEMO theorie](https://github.com/bimloket/visi/wiki)
-* [Definitie van een raamwerk](https://github.com/bimloket/visi/wiki)
-* [Inleiding](https://github.com/bimloket/visi/wiki)
+* [Introduction](https://github.com/bimloket/visi/wiki)
+* [DEMO theory](https://github.com/bimloket/visi/wiki)
+* [Definition of a framework](https://github.com/bimloket/visi/wiki)
 * [VISI raamwerk](https://github.com/bimloket/visi/wiki)
-* [Toestand van een transactie](https://github.com/bimloket/visi/wiki)
-* [Kruisende berichten en volgorde van gebeurtenissen](https://github.com/bimloket/visi/wiki)
-* [Aanvullende eisen](https://github.com/bimloket/visi/wiki)
-* [Werking van herroeping in een transactieboom](https://github.com/bimloket/visi/wiki)
-* [Delegatie en mandatering](https://github.com/bimloket/visi/wiki)
-* [Gegevensmodel](https://github.com/bimloket/visi/wiki)
-* [Werkwijze](https://github.com/bimloket/visi/wiki)
-* [Inleiding](https://github.com/bimloket/visi/wiki)
-* [Onderkennen transactie- en actortypes](https://github.com/bimloket/visi/wiki)
-* [Eisen aan de oplossing](https://github.com/bimloket/visi/wiki)
+* [State of a transaction](https://github.com/bimloket/visi/wiki)
+* [Crossing messages and order of events](https://github.com/bimloket/visi/wiki)
+* [Aditional requirements](https://github.com/bimloket/visi/wiki)
+* [Revokes in a transaction-tree](https://github.com/bimloket/visi/wiki)
+* [Delegation en mandating](https://github.com/bimloket/visi/wiki)
+* [Factmodel](https://github.com/bimloket/visi/wiki)
+* [Method](https://github.com/bimloket/visi/wiki)
+* [Recognizing transaction- and actortypes](https://github.com/bimloket/visi/wiki)
+* [Requirements for the solution](https://github.com/bimloket/visi/wiki)
