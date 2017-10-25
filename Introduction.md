@@ -4,3 +4,5 @@ The VISI Standard is based on [Design & Engineering Methodology for Organisation
 
 In the following sections the DEMO transaction pattern is described as far as is necessary to understand a framework. In addition, figures from the original training material for DEMO are used with permission from author J. Dietz. In [Chapter 3,](https://github.com/bimloket/visi/wiki/Definition-of-Framework) the VISI method is described, including the specifications for VISI software. [Chapter 4](https://github.com/bimloket/visi/wiki/Data-Model) describes a method of reaching the desired framework and messages in software that supports VISI communication. [Chapter 5](https://github.com/bimloket/visi/wiki/Method) lists the technical requirements that VISI software must comply with.
 
+JEROEN
+
