@@ -9,12 +9,7 @@ Daarnaast bestaan er 4 opties om van de happy flow af te wijken.
 ![Exceptions from happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/blob/d1a153b02672aa80dc1655060df0cb2ffc541080/WIKI%20docs/DEMO_Geen_happy_flow.jpg)
 
 En bestaat er voor iedere happy flow status een Revoke fase, waarop altijd gereageerd moet worden met een Accept of Refuse. NB: In deze toepassing van het DST zijn de Allow en Refuse berichten altijd hetzelfde, ongeacht voor welke Revoke ze worden gebruikt.
-- Revoke Request
-- Revoke Promise
-- Revoke State
-- Revoke Accept
-- Revoke Allow
-- Revoke Refuse
+![Revokes from happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/blob/master/WIKI%20docs/revoke%20patterns.png)
  
 
 Omdat in het DST altijd alle fases als optie beschikaar zijn is de eerste stap in het omzetten van een VISI raamwerk naar een DST compatible raamwerk het aanmaken van zogeheten “dummy berichten”. Dat zijn de 8 basis fases van het DST, dus alles behalve de revokes. In het raamwerk kun je de “state” van deze dummy berichten op “passive” te zetten, daarmee kun je aangeven dat deze fases impliciet zijn en overgeslagen dienen te worden. Hierbij is het handig om ze een herkenbare naam en id te geven, bijvoorbeeld “NO_REQUEST” en “NO_STOP”. Deze dummy berichten zullen gebruikt worden om de ontbrekende fases in het DST op te vullen. Voor de revokes is het niet nodig om dummy berichten te maken omdat deze altijd als optie beschikbaar zijn en dus niet specifiek gemodelleerd zullen worden.
