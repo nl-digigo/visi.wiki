@@ -3,7 +3,7 @@
 Er zijn een aantal handvatten die je kunt volgen om in VISI gebruik te kunnen maken van het standaard transactiepatroon zoals beschreven in de DEMO-methodiek. Hieronder worden de belangrijkste aandachtspunten beschreven. Ieder bericht in een (bestaande) VISI transactie moet geïdentificeerd worden als 1 van de 14 onderstaande verschillende fases in het DST om de transactie compatible te maken met het DST. 
 
 De happy flow in het DEMO standaard transactiepatroon (afgekort als DST) bestaat uit 4 opeenvolgende stappen of statussen. NB: de “Execute” fase kennen we niet in deze toepassing van het DST aangezien we alleen de communicatie modelleren en automatiseren.
-![Happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/commit/c0fad203da77771c021ab281af497c01a4af0512)
+![Happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/blob/c0fad203da77771c021ab281af497c01a4af0512/WIKI%20docs/DEMO_Standaard_Transactiepatroon_kort.jpg)
 
 Daarnaast bestaan er 4 opties om van de happy flow af te wijken.
 - Decline (na Request)
