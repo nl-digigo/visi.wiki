@@ -8,27 +8,31 @@ A transaction has three phases, 1) Order Phase, 2) Execution Phase and 3) Result
 
 The sequence of actions request, promise, state and accept leads to a successful transaction. This sequence is also called "happy flow".
 
+
+| Abbreviation	|Action		|State of Transaction |
+| :---         |     :---      |          :--- |
+| rq		|Request		|Requested |
+| pm		|Promise		|Promised |
+| st		|State		|Stated |
+| ac		|Accept		|Accepted |
+
 ![DEMO transaction pattern](https://github.com/bimloket/visi/blob/master/WIKI%20docs/DEMO-transaction-pattern.gif)
 
 After the action request or a state the flow is extended with two discussions. The actions (events) are displayed by squares. The actions are: request, decline, quit, promise, state, reject, stop, accept.
 
-**Abbreviation	Action		State of Transaction**
-rq		Request		Requested
-pm		Promise		Promised
-st		State		Stated
-ac		Accept		Accepted
-dc		Decline		Declined
-qt		Quit		Quitted
-rj		Reject		Rejected
-sp		Stop		Stopped
-rv rq		Revoke Request	Revoked Request
-rv pm		Revoke Promise	Revoked Promise
-rv st		Revoke State	Revoked State
-rv ac		Revoke Accept	Revoked Accept
-al		Allow		Allowed
-rf		Refuse		Refused
-
 An action creates a fact, which is displayed with a circle. The transaction has reached a certain state: requested, declined, quitted, promised, stated, rejected, stopped, accepted.
+
+
+| Abbreviation	|Action		|State of Transaction |
+| :---         |     :---      |          :--- |
+| rq		|Request		|Requested |
+| pm		|Promise		|Promised |
+| st		|State		|Stated |
+| ac		|Accept		|Accepted |
+| dc		|Decline		|Declined |
+| qt		|Quit		|Quitted |
+| rj		|Reject		|Rejected |
+| sp		|Stop		|Stopped |
 
 The executor may not be able to execute the request. The executor declines the request. The transaction is in a state of discussion in which the actors talk to each other to agree. (A discussion state is indicated by a white circle with double black border.)
 
@@ -46,6 +50,22 @@ A complete transaction pattern arises when we also take into account the fact th
 
 A refuse doesn't change the state of the transaction.
 
+| Abbreviation	|Action		|State of Transaction |
+| :---         |     :---      |          :--- |
+| rq		|Request		|Requested |
+| pm		|Promise		|Promised |
+| st		|State		|Stated |
+| ac		|Accept		|Accepted |
+| dc		|Decline		|Declined |
+| qt		|Quit		|Quitted |
+| rj		|Reject		|Rejected |
+| sp		|Stop		|Stopped |
+| rv rq		|Revoke Request	|Revoked Request |
+| rv pm		|Revoke Promise	|Revoked Promise |
+| rv st		|Revoke State	|Revoked State |
+| rv ac		|Revoke Accept	|Revoked Accept |
+| al		|Allow		|Allowed |
+| rf		|Refuse		|Refused |
 
 An examples to illustrate.
 
@@ -59,3 +79,5 @@ Another examples to illustrate.
 The result has already been accepted, but the initiator wants something else. The action request is revoked, because a different result is requested. The executor receives the revoke request and can allow or refuse it. A negotiation may start between the actors about a different result. The actors can agree on a different result. In that case the action "request" is revoked (and allowed). The initiator sends a different request to the executor. The executor promises and states. The initiator accepts the different result which is according to the different request.
 
 If the revoke is refused, the state of the transaction doesn't change (and is accepted).
+
+👍 
