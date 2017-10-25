@@ -7,6 +7,7 @@ De happy flow in het DEMO standaard transactiepatroon (afgekort als DST) bestaat
 - Promise
 - State
 - Accept
+
 Daarnaast bestaan er 4 opties om van de happy flow af te wijken.
 - Decline (na Request)
 - Quit (na Decline)
