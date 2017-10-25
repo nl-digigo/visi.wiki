@@ -22,6 +22,7 @@ En bestaat er voor iedere happy flow status een Revoke fase, waarop altijd gerea
 - Revoke Allow
 - Revoke Refuse
  
+
 Omdat in het DST altijd alle fases als optie beschikaar zijn is de eerste stap in het omzetten van een VISI raamwerk naar een DST compatible raamwerk het aanmaken van zogeheten “dummy berichten”. Dat zijn de 8 basis fases van het DST, dus alles behalve de revokes. In het raamwerk kun je de “state” van deze dummy berichten op “passive” te zetten, daarmee kun je aangeven dat deze fases impliciet zijn en overgeslagen dienen te worden. Hierbij is het handig om ze een herkenbare naam en id te geven, bijvoorbeeld “NO_REQUEST” en “NO_STOP”. Deze dummy berichten zullen gebruikt worden om de ontbrekende fases in het DST op te vullen. Voor de revokes is het niet nodig om dummy berichten te maken omdat deze altijd als optie beschikbaar zijn en dus niet specifiek gemodelleerd zullen worden.
 
 Na het aanmaken van de 8 dummy berichten kun je de VISI transactie gaan analyseren om te bepalen hoe vaak het DST voorkomt. In een reguliere VISI transactie is het namelijk mogelijk om oneindig is veel berichten te gebruiken maar het DST kent alleen de 14 voorgeschreven fases. Dit kan dus als gevolg hebben dat een VISI transactie opgedeeld zal worden in meerdere DST transacties.
