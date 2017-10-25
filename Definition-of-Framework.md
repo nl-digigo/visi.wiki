@@ -17,7 +17,17 @@ Een alternatief hiervoor zou zijn om te werken met een INITIALIZE bericht dat ee
 
 N.B. Also sub transactions use the default pattern, and have two MITTs to represent the starting messagetype (1. MITT without previous from its parent transaction and a property firstMessage=true, 2. MITT with previous DECLINE from sub transaction).
 
-## 3.3. DEMO patroon vastleggen in een VISI raamwerk
+## 3.3. DEMO Herroepingen vastleggen in een VISI raamwerk
+Door het concept van om en om berichten verzenden los te laten kunnen ook herroepingen gemodeleerd worden in een VISI raamwerk. Het complete tranactiepatroon dat daarmee wordt gerealiseerd maakt het bouwen van raamwerken echter onoverzichtelijk en zeer arbeidsintensief. In deze oplegger is er daarom gekozen om de 4 herroepingspatronen als losse transacties te modeleren en aan software bouwers een richtlijn te verstrekken hoe met deze losse transacties om te gaan.
+De 4 herroepingen zijn REVOKE REQUEST, REVOKE PROMISE, REVOKE STATE en REVOKE ACCEPT. Deze dienen als volgt gemodeleerd te worden in een raamwerk.
+
+#plaatje 4 herroepingen
+
+Richtlijn voor raamwerkbouwers:
+Indien de raamwerkbouwer deze herroepingen niet wil toestaan dan kan er voor gekozen worden ze niet op te nemen in het raamwerk. Herroepingen moeten dan buiten VISI om plaatsvinden.
+
+Richtlijn voor softwarebouwers:
+Indien één of meerdere herroepingen in een raamwerk gemodeleerd zijn dan dient de software deze herroepingen op het juiste moment aan de gebruiker aan te bieden. Dit betekent dat een REVOKE REQUEST alleen bij een REQUEST bericht, etc, zal worden aangeboden. De REVOKE transactie wordt vervolgens als een subtransactie gekoppeld aan het bericht waarbij de REVOKE transactie is aangeroepen. Dus als een REVOKE STATE (Tr) wordt aangeroepen bij een STATE bericht in T1 dan wordt het STATE bericht de parent van Tr. Omdat we willen dat de REVOKE wordt afgehandeld voordat T1 verder gaat wordt het element
 
 
 
