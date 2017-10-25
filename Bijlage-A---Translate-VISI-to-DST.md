@@ -55,7 +55,7 @@ TR_03 Adviesverzoek: (offerte) wijziging - van OG_2 (blauw, initiator) naar OG_3
 
 Identificeren van DEMO fases in de VISI transactie:
 
-![DEMO phases identified in original VISI pattern](https://github.com/bimloket/visi/blob/b7d92e1a3dfc09abfb6beccfb4bcc053a570e9d5/WIKI%20docs/Wijziging_transactie_UAV2012_origineel.jpg)
+![DEMO phases identified in original VISI pattern](https://github.com/bimloket/visi/blob/b7d92e1a3dfc09abfb6beccfb4bcc053a570e9d5/WIKI%20docs/Wijziging_transactie_UAV2012_met_DEMO_transacties.jpg)
 
 Opmerkingen bij het identificeren van DST fases in bestaande UAV2012 wijzigingen transacties:
 -	De hoofdtransactie bestaat uit meerdere DEMO transacties
