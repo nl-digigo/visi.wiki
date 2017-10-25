@@ -1,13 +1,12 @@
 ## 3.1 Inleiding
 
-VISI gaat uit van de situatie dat er een opdrachtgever (de ‘vragende partij’) is en een of meer opdrachtnemers (de ‘leverende’ partij(en)) waarvoor communicatie ingericht moet worden. Van de situatie waarom het gaat, wordt een DEMO model gemaakt volgens de in hoofdstuk  2 beschreven wijze. VISI beschrijft hoe de communicatie over de resultaten tussen partijen ingericht en vervolgens uitgevoerd wordt met behulp van digitale berichten. Om de inrichting zo te doen, dat in de uitvoering op alle situaties correct gereageerd kan worden, is het nodig om een model te maken van alle communicatie die nodig is. De resultaten kunnen in twee soorten onderscheiden worden:
+In dit hoofdstuk wordt beschreven hoe een DEMO model gemodeleerd kan worden in een VISI 1.6 raamwerk. 
 
-1.	De resultaten waarom het gaat (voorbeeld: een infrastructureel object, ontwerp van een brug, een diagnose) 
+Binnen VISI worden berichten om en om door initiator en executor verzonden. Een deelnemer in een transactie zal dus nooit 2x achter elkaar een bericht verzenden. In de systematiek is dit vastgelegd door bij ieder bericht binnen een transactie (MITT) een waarde InitiatorToExecutor op True of False te zetten.
+ 
+Een DEMO transactie heeft altijd een vast patroon. Daarbij valt op dat zowel de PROMISE als de STATE worden gedaan door de executor. Door bij zowel MITT van de Promise als bij de MITT van de STATE de waarde InitiatorToExecutor op False te zetten kan het DEMO transactie partroon binnen de huidige VISI systematiek worden vastgelegd. Dit kan in theorie al met de eerste versie van de systematiek maar in dit document wordt steeds uitgegaan van systematiek 1.6
 
-2.	Resultaten die afgesproken zijn over de manier hoe een en ander tot stand komt (voorbeeld: projectplan, voortgangsrapportage, onderhoudsplan). 
-
-In het vorige hoofdstuk is geschreven over transactieboom en objectenboom. Alleen van de businessproducten kan een objectenboom gemaakt worden. In dit hoofdstuk wordt beschreven wat een raamwerk is. Daarbij wordt DEMO toegepast zoals in hoofdstuk  2 beschreven is. VISI gaat er daarbij van uit dat alleen de communicatie tussen de partijen die een formele status heeft, volgens de VISI standaard moet verlopen. Dat betekent dat er ook buiten VISI gecommuniceerd wordt.
-
+![Default transaction pattern](https://camo.githubusercontent.com/6837ea4dc091c850253d73f61d787bf399efb46e/68747470733a2f2f7777772e636f6465706c65782e636f6d2f446f776e6c6f61642f4174746163686d656e74446f776e6c6f61642e617368783f50726f6a6563744e616d653d7669736926576f726b4974656d49643d343738392646696c654174746163686d656e7449643d34303238)
 ## 3.2. VISI raamwerk
 
 In de vorige paragraaf  Inleiding is al geschreven dat een raamwerk een DEMO-model is zoals in hoofdstuk  2 DEMO theorie is beschreven. Een voorbeeld wordt in  Figuur 7 gegeven. In het voorbeeld zien we transacties die tussen opdrachtgever en opdrachtnemer gaan en transacties die geheel binnen opdrachtnemer liggen. Er kunnen ook transacties geheel binnen de opdrachtgever liggen. Voor het vervolg gaan we daar onderscheid tussen maken. In de basis versie van VISI bestaat een raamwerk alleen uit een of meer transactiesoorten waarvan de ene actor van de opdrachtgever is en de andere actor van een van de opdrachtnemers. In de uitgebreide versie bestaat een raamwerk ook uit transacties die uitgevoerd worden geheel binnen de opdrachtgever of geheel binnen de opdrachtnemer. Het onderscheid tussen basis en uitgebreide versie wordt gemaakt om de drempel voor softwareontwikkelaars om VISI software te ontwikkelen niet hoog te maken en ook om het voor nieuwe gebruikers niet te moeilijk te maken.
