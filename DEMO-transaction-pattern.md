@@ -12,6 +12,22 @@ The sequence of actions request, promise, state and accept leads to a successful
 
 After the action request or a state the flow is extended with two discussions. The actions (events) are displayed by squares. The actions are: request, decline, quit, promise, state, reject, stop, accept.
 
+**Abbreviation	Action		State of Transaction**
+rq		Request		Requested
+pm		Promise		Promised
+st		State		Stated
+ac		Accept		Accepted
+dc		Decline		Declined
+qt		Quit		Quitted
+rj		Reject		Rejected
+sp		Stop		Stopped
+rv rq		Revoke Request	Revoked Request
+rv pm		Revoke Promise	Revoked Promise
+rv st		Revoke State	Revoked State
+rv ac		Revoke Accept	Revoked Accept
+al		Allow		Allowed
+rf		Refuse		Refused
+
 An action creates a fact, which is displayed with a circle. The transaction has reached a certain state: requested, declined, quitted, promised, stated, rejected, stopped, accepted.
 
 The executor may not be able to execute the request. The executor declines the request. The transaction is in a state of discussion in which the actors talk to each other to agree. (A discussion state is indicated by a white circle with double black border.)
