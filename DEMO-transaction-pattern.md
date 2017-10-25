@@ -24,16 +24,22 @@ Something comparable happens after a state by the executor. The initiator may no
 Usually the actors agree, and this results into a (modified) state and a accept.
 When no agreement is reached the executor stops the transaction. The transaction has reached a final state, but failed.
 
-IMAGE
+![DEMO transaction pattern with revokes](https://github.com/bimloket/visi/blob/master/WIKI%20docs/DEMO-transaction-pattern-with-revokes.gif)
 
 A complete transaction pattern arises when we also take into account the fact that actors can revoke their primary actions (request, promise, state, accept). The initiator can declare a revoke request and revoke accept. The executor can always declare a revoke promise and revoke state. A revoke must be followed by an allow or a refuse. An allow changes the state of the transaction. An allow of a revoke request changes the state of the transaction into "initiated". An allow of a revoke promise changes the state of the transaction into "requested". An allow of a revoke state changes the state of the transaction into "promised". An allow of a revoke accept changes the state of the transaction into "stated".
 
 A refuse doesn't change the state of the transaction.
 
-Four examples illustrate this.
 
-The result has already been accepted and then a shortcoming is detected. If the transaction is already accepted and the acceptance is revoked, because something is not true to the result (and the revocation is allowed), the transaction will be rejected via the state declared in the discussion state. It may therefore be that the transaction still fails and stops in the state, but much more often, the players agree on a modified result. Formally, the state is also revoked and allowed, so that the trafficking action is promised in the state and the executor will create a customized result. If the revocation is not allowed, the transaction will continue to be accepted.
+An examples to illustrate.
 
-The result has already been accepted and the initiator thinks he wants something else. If the transaction is already accepted and the initiator thinks he wants something else and the revocation is allowed, the transaction will be completely reversed and the initiator will make a custom request.
+The result was accepted by the initiator, and then the initiator detects an error. The action accept is revoked, because the result is not according to the request. The executor receives the revoke accept and can allow or refuse it. A negotiation may start between the actors about the error on the result. The actors can agree on a modified result. In that case the action "state" is also revoked (and allowed). The executor creates a customized result and states it.
 
-The transaction is promised and the executor thinks that he / she can not / can meet the request. If the transaction is promised in the state and the executor revokes the promise and this is allowed, an altered request is made to resubmit through the discussion state. If the actors cannot agree, the initiator revokes his request and the transaction has failed.
+If the revoke is refused, the state of the transaction doesn't change (and is accepted).
+
+
+Another examples to illustrate.
+
+The result has already been accepted, but the initiator wants something else. The action request is revoked, because a different result is requested. The executor receives the revoke request and can allow or refuse it. A negotiation may start between the actors about a different result. The actors can agree on a different result. In that case the action "request" is revoked (and allowed). The initiator sends a different request to the executor. The executor promises and states. The initiator accepts the different result which is according to the different request.
+
+If the revoke is refused, the state of the transaction doesn't change (and is accepted).
