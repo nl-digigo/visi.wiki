@@ -1,7 +1,0 @@
-# 5.1. Inleiding
-
-In het vorige hoofdstuk is beschreven hoe vanuit een DEMO Constructiemodel een VISI-raamwerk gemaakt kan worden. Bedoeling is dat voor standaardsituaties standaard 9stukken) raamwerk worden beschreven. Het zal altijd voorkomen dat een situatie voor het eerst optreedt en er dus geen raamwerk voor is. Voor die situatie is dit hoofdstuk bedoeld. In dit hoofdstuk worden de concrete stappen benoemd die de raamwerkbouwer doorloopt. Het DEMO Constructiemodel vormt hierbij de basis.
-
-# 5.2. Onderkennen transactie- en actortypes
-
-Belangrijk is dat transactietypes gaan over de resultaten die worden opgeleverd, dus die de initiator nodig heeft van de executor. Vaak is er sprake van een levering (transactietype 1) waar tegenover een betaling (transactietype 2) staat. De rollen die daarbij horen zijn de opdrachtgevende (initiator van transactietype 1 en executor van transactietype 2) en de opdrachtnemende (executor van transactietype 1 en initiator van transactietype 2). Vervolgens zal de opdrachtnemende een of meer resultaten nodig hebben om de levering te kunnen doen. Dit leidt tot een of meer nieuwe transactietypes die weergeven uit welke resultaten de levering bestaat. Bij levering van concrete producten volgt de transactiestructuur de productstructuur (bill of material, product break down, objectenboom). Daarbij moet bedacht worden over welke ‘dingen’ men iets wil weten, dat zijn de objecten en feiten voor het fact model.
