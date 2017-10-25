@@ -6,10 +6,7 @@ De happy flow in het DEMO standaard transactiepatroon (afgekort als DST) bestaat
 ![Happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/blob/c0fad203da77771c021ab281af497c01a4af0512/WIKI%20docs/DEMO_Standaard_Transactiepatroon_kort.jpg)
 
 Daarnaast bestaan er 4 opties om van de happy flow af te wijken.
-- Decline (na Request)
-- Quit (na Decline)
-- Reject (na State)
-- Stop (na Reject)
+![Exceptions from happy flow phases of DEMO transaction pattern](https://github.com/bimloket/visi/blob/d1a153b02672aa80dc1655060df0cb2ffc541080/WIKI%20docs/DEMO_Geen_happy_flow.jpg)
 
 En bestaat er voor iedere happy flow status een Revoke fase, waarop altijd gereageerd moet worden met een Accept of Refuse. NB: In deze toepassing van het DST zijn de Allow en Refuse berichten altijd hetzelfde, ongeacht voor welke Revoke ze worden gebruikt.
 - Revoke Request
