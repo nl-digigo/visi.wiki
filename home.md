@@ -1,7 +1,7 @@
 # Beheerorganisatie
 [Werkwijze]
 
-[keurmerk jump](https://github.com/bimloket/visi/wiki#Keurmerk Test)
+* [keurmerk jump](https://github.com/bimloket/visi/wiki#keurmerk-test)
 
 [Functieprofiel Product Manager]
 
