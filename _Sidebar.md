@@ -5,7 +5,7 @@
 **Functional specification Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
 
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
-* [DEMO theory](https://github.com/bimloket/visi/wiki/DEMO-Theory)
+* [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
 * [Definition of a framework](https://github.com/bimloket/visi/wiki/Definition-of-Framework)
 * [VISI framework](https://github.com/bimloket/visi/wiki/Definition-of-Framework#32-visi-raamwerk)
 * [State of a transaction](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3212toestand-van-een-transactie)
