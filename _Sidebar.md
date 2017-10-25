@@ -7,7 +7,7 @@
 * [Introduction](https://github.com/bimloket/visi/wiki)
 * [DEMO theory](https://github.com/bimloket/visi/wiki)
 * [Definition of a framework](https://github.com/bimloket/visi/wiki)
-* [VISI raamwerk](https://github.com/bimloket/visi/wiki)
+* [VISI framework](https://github.com/bimloket/visi/wiki)
 * [State of a transaction](https://github.com/bimloket/visi/wiki)
 * [Crossing messages and order of events](https://github.com/bimloket/visi/wiki)
 * [Aditional requirements](https://github.com/bimloket/visi/wiki)
