@@ -6,7 +6,7 @@
 
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
 * [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
-* [Definition of a framework](https://github.com/bimloket/visi/wiki/Definition-of-Framework)
+* [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
 * [VISI framework](https://github.com/bimloket/visi/wiki/Definition-of-Framework#32-visi-raamwerk)
 * [State of a transaction](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3212toestand-van-een-transactie)
 * [Crossing messages and order of events](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3213kruisende-berichten-en-volgorde-van-gebeurtenissen)
