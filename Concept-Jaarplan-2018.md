@@ -8,6 +8,7 @@ ontwikkeld in lijn met de initiële doelstellingen, te weten:
 • het vastleggen en faciliteren van communicatie binnen (tijdelijke) samenwerkingen;
 • het inrichten van procedures en werkafspraken;
 • het beter beheersbaar maken van samenwerkingen.
+
 VISI wordt al veel gebruikt (meer dan 800 organisaties met ruim 11.000 accounts verrichten per jaar meer dan
 100.000 transacties, en versturen meer dan 300.000 berichten met totaal meer dan 250.000 bijlagen).
 
