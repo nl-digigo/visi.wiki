@@ -66,8 +66,6 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijeenkomsten, inventarisatie wensen, behoeften c.q. in de systematiek op te lossen issues |Gebruikerscommissie leden|Q1 – Q4|
 |Uitvoeren gebruikersbijeenkomsten|Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief, voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
 |Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers, BIM Loket|Q1 – Q4|
-
-
 |Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
 |**Activiteiten ontwikkelingen (ingediend als project)**|
 |Uitwerken en documenteren Technische specificaties VISI 2.0|Concept technische specificaties VISI 2.0|Expertcommissie, TNO, Productmanager|Q4|
