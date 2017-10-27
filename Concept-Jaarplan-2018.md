@@ -30,7 +30,8 @@ Voor de Product Manager VISI betekend dit dat hij/zij alle werkzaamheden die nu 
 Belangrijk is dat de Product Manager met onverdeelde aandacht en focus met het product VISI bezig kan zijn. 
 
 Voorgesteld wordt om een Product Manager aan te stellen met een contract voor één jaar dat bij gebleken geschiktheid verlengd kan worden. Een eerste aanzet voor een functieprofiel is hier beschreven: [Functieprofiel Product Manager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
-Product Manager geen extra budget vereisen ten opzichte van de huidige uitgaven.
+
+Werken met een Product Manager zal geen extra budget vereisen ten opzichte van de huidige uitgaven.
 
 ## Werkzaamheden
 Voor 2018 worden de volgende werkzaamheden onderscheiden:
@@ -88,5 +89,5 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 ## Begroting:
 | Omschrijving|Kostenraming|
 |---|---:|
-|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc|120.000|
-|Diverse uitgaven voor bijeenkomsten en technische ondersteuning door Product Manager te bepalen en te verantwoorden|30.000|
+|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc|110.000|
+|Diverse uitgaven voor bijeenkomsten en technische ondersteuning door Product Manager te bepalen en te verantwoorden|40.000|
