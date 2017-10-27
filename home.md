@@ -1,11 +1,12 @@
 # Beheerorganisatie
 [Werkwijze]
-
-* [keurmerk jump](https://github.com/bimloket/visi/wiki#keurmerk-test)
+[Werkwijze]
 
 [Functieprofiel Product Manager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 
 [Beheerstructuur]
+
+[Jaarplannen](https://github.com/bimloket/visi/wiki/Jaarplannen)
 
 # Leidraad
 [Leidraad VISI-systematiek]
