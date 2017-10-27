@@ -67,9 +67,9 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 |**Communicatie/kennisoverdracht**||||
 |Uitvoeren gebruikersbijeenkomsten|Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief, voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
 |Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
+
+
 |Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
-
-
 |**Activiteiten ontwikkelingen (ingediend als project)**|
 |Uitwerken en documenteren Technische specificaties VISI 2.0|Concept technische specificaties VISI 2.0|Expertcommissie, TNO, Productmanager|Q4|
 |Projectleiding VISI 2.0 begeleiden rapporteur|Concept Leidraad VISI 2.0, synergie met COINS|Inqa, VISI Expertcommissie (werksessies), Ad hoc: Beheercommissie, Gebruikerscommissie|Q1 – Q2|
