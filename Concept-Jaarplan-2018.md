@@ -42,7 +42,7 @@ internationaal opzicht gezien;
 * Minimaal 2 gebruikersbijeenkomst gezamenlijk met VISI/COINS.
 * Leveranciersbijeenkomst VISI voor onderzoek en terugkoppeling verbeter mogelijkheden implementatie.
 
-|   |   |   |   |
+| Activiteiten | Resultaat | Betrokken partijen | Planning |
 |---|---|---|---|
 |Coördinatie overleg (NL)|Afgestemde input in NEN normcommissie en CEN-werkgroepen; tzt idem voor ISO|Vertegenwoordigers van BIM Loket in CEN|Q1 – Q4|
 Internationaal overleg Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen activiteiten in 2017; gereviewde ISO 29481-1 is in 2016 vastgesteld)|TNO, Expertcommissie |Q1 – Q4|
@@ -54,7 +54,7 @@ Afstemming tussen beide standaarden.
 ## Activiteiten Productmanagement:
 
 | Activiteiten | Resultaat | Betrokken partijen | Planning |
-|---|---|---|---|
+|----|----|----|----|
 |Beheer en actualisatie VISI Open Standaard|
 |Beheren van de Product|Backlog in Github|Beheerde backlog met items Gebruikerscommissie, Expertcommissie|Q1|
 |Inventariseren en analyseren van de wensen en behoeften|Openbare consultatie voor VISI 2.0|Gebruikers, stakeholders, commissies|Q3|
@@ -75,35 +75,11 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 |Uitvoeren gebruikersbijeenkomsten Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief,
 voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
 |Beantwoorden helpdeskvragen Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
-Publiceren van informatie,
-documenten
-Ad hoc; actuele website (tekst)
-met diverse downloads,
-verslagen, flyers/blogs.
-CROW, Webmaster,
-TNO, bureau BIM
-Loket
-Q1 – Q4
-Activiteiten ontwikkelingen
-(ingediend als project) Resultaat Betrokken partijen Planning
-Uitwerken en documenteren
-Technische specificaties VISI 2.0
-Concept technische
-specificaties VISI 2.0
-Expertcommissie,
-TNO,
-Productmanager
-Q4
-Projectleiding VISI 2.0
-begeleiden rapporteur
-Concept Leidraad VISI 2.0,
-synergie met COINS
-Inqa, VISI Expertcommissie
-(werksessies),
+|Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
+|Activiteiten ontwikkelingen (ingediend als project) |
+| Activiteiten | Resultaat | Betrokken partijen | Planning |
+|----|----|----|----|
+|Uitwerken en documenteren Technische specificaties VISI 2.0|Concept technische specificaties VISI 2.0|Expertcommissie, TNO, Productmanager|Q4|
+|Projectleiding VISI 2.0 begeleiden rapporteur|Concept Leidraad VISI 2.0, synergie met COINS|Inqa, VISI Expertcommissie (werksessies), Ad hoc: Beheercommissie, Gebruikerscommissie|Q1 – Q2|
 
-Ad hoc: Beheercommissie,
-Gebruikerscommissie
-Q1 – Q2
-(*) N.B. VISI-leverancier infostrait is in 2017 bij een fusie opgegaan in ‘Technia Transcad’.
-CONCEPT v.0.3 (ook verzonden als concept aan bureau BIM Loket) TC1710-07
-Pagina 4 van 4
+(*) N.B. VISI-leverancier infostrait is in 2017 bij een fusie opgegaan in ‘Technia Transcat’.
