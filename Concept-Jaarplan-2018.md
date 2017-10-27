@@ -89,5 +89,5 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 ## Begroting:
 | Omschrijving|Kostenraming|
 |---|---:|
-|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc|110.000|
+|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc)|110.000|
 |Diverse uitgaven voor bijeenkomsten en technische ondersteuning door Product Manager te bepalen en te verantwoorden|40.000|
