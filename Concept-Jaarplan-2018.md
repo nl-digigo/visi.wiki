@@ -20,7 +20,7 @@ en/of koppelingen met andere standaarden);
 * het stimuleren van de toepassing van VISI voor en door softwarebouwers.
 Terugkeer naar de basis die DEMO biedt is hierbij van wezenlijk belang.
 
-##Werkzaamheden
+## Werkzaamheden
 Voor 2018 worden de volgende werkzaamheden onderscheiden:
 * Faciliteren van de (open) besluitvorming in verschillende gremia/commissies;
 * Beschikbaar houden van de actuele VISI standaard (documentatie, actualisering, informatie), ook in
