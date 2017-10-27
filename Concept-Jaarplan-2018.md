@@ -45,7 +45,7 @@ internationaal opzicht gezien;
 | Activiteiten | Resultaat | Betrokken partijen | Planning |
 |---|---|---|---|
 |Coördinatie overleg (NL)|Afgestemde input in NEN normcommissie en CEN-werkgroepen; tzt idem voor ISO|Vertegenwoordigers van BIM Loket in CEN|Q1 – Q4|
-Internationaal overleg Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen activiteiten in 2017; gereviewde ISO 29481-1 is in 2016 vastgesteld)|TNO, Expertcommissie |Q1 – Q4|
+Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen activiteiten in 2017; gereviewde ISO 29481-1 is in 2016 vastgesteld)|TNO, Expertcommissie |Q1 – Q4|
 
 ##Kansen voor samenwerking / raakvlakken met andere open standaarden
 Verdere uitbreiding van de samenwerking van VISI- met de COINS-beheerorganisatie.
@@ -55,8 +55,8 @@ Afstemming tussen beide standaarden.
 
 | Activiteiten | Resultaat | Betrokken partijen | Planning |
 |----|----|----|----|
-|Beheer en actualisatie VISI Open Standaard|
-|Beheren van de Product|Backlog in Github|Beheerde backlog met items Gebruikerscommissie, Expertcommissie|Q1|
+|**Beheer en actualisatie VISI Open Standaard**|
+|Beheren van de Product Backlog in Github|Beheerde backlog met items|Gebruikerscommissie, Expertcommissie|Q1|
 |Inventariseren en analyseren van de wensen en behoeften|Openbare consultatie voor VISI 2.0|Gebruikers, stakeholders, commissies|Q3|
 |Opstellen en presenteren van rapportages|Q-rapportages op Financieel, Tempo, Kwaliteit, Proces en Gebruik|BIM loket, commissies, Forum Standaardisatie|Q1 t/m 4|
 |Zorg voor alignment in de beheerorganisatie|Heldere product visie, doelstellingen en strategie incl. roadmap|BIM loket, CROW,commissies|Q2|
