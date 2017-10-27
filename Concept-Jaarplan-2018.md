@@ -58,8 +58,6 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 |Zorg voor alignment in de beheerorganisatie|Heldere product visie, doelstellingen en strategie incl. roadmap|BIM loket, CROW,commissies|Q2|
 |Coördineren met de andere productmanagers|Inbreng ervaringen en expertise tot verbetering van het productmanagement binnen het BIM Loket|BIM loket| Elk kwartaal|
 |Documenteren en vaststellen VISI 1.6|Documentatie en testscenario’s Release Candidate VISI 1.6|BIM loket, commissies|Q3|
-
-
 |Organiseren en begeleiden Keurmerktests|VISI-leveranciers met VISI Keurmerk (momenteel twee leveranciers; er zijn enkele prospects)|Momenteel alleen Bakker&Spees en Technia Transcat(*), TNO doet keurmerktest|Q4 (cfm. releasecyclus, maar vwb v.1.6 wellicht eerder)|
 |Bezoeken aan gebruikers|Relatiebeheer en werving|Productmanager, M&C adviseur BIM loket|Q1 t/m Q4|
 |**Faciliteren open besluitvorming**|
@@ -68,6 +66,8 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijeenkomsten, inventarisatie wensen, behoeften c.q. in de systematiek op te lossen issues |Gebruikerscommissie leden|Q1 – Q4|
 |**Communicatie/kennisoverdracht**|
 |Uitvoeren gebruikersbijeenkomsten|Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief, voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
+
+
 |Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
 |Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
 |**Activiteiten ontwikkelingen (ingediend als project)**|
