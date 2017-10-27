@@ -42,148 +42,39 @@ internationaal opzicht gezien;
 * Minimaal 2 gebruikersbijeenkomst gezamenlijk met VISI/COINS.
 * Leveranciersbijeenkomst VISI voor onderzoek en terugkoppeling verbeter mogelijkheden implementatie.
 
+|   |   |   |   |
+|---|---|---|---|
+|Coördinatie overleg (NL)|Afgestemde input in NEN normcommissie en CEN-werkgroepen; tzt idem voor ISO|Vertegenwoordigers van BIM Loket in CEN|Q1 – Q4|
+Internationaal overleg Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen activiteiten in 2017; gereviewde ISO 29481-1 is in 2016 vastgesteld)|TNO, Expertcommissie |Q1 – Q4|
 
-
-
-Internationaal
-Coördinatie overleg
-(NL)
-Afgestemde input in NEN
-normcommissie en CEN-werkgroepen;
-tzt idem voor ISO
-Vertegenwoordigers van BIM
-Loket in CEN
-Q1 – Q4
-Internationaal overleg Geborgd VISI-gedachtengoed in
-CEN/ISO 29481-2 (geen activiteiten in
-2017; gereviewde ISO 29481-1 is in 2016
-vastgesteld)
-TNO, Expertcommissie Q1 – Q4
-Kansen voor samenwerking / raakvlakken met andere open standaarden
+##Kansen voor samenwerking / raakvlakken met andere open standaarden
 Verdere uitbreiding van de samenwerking van VISI- met de COINS-beheerorganisatie.
 Afstemming tussen beide standaarden.
-Activiteiten Productmanagement:
-Activiteiten Resultaat Betrokken partijen Planning
-Beheer en actualisatie VISI Open Standaard
-Beheren van de Product
-Backlog in Github
-Beheerde backlog met items Gebruikerscommissie,
-Expertcommissie
-Q1
-Inventariseren en analyseren
-van de wensen en behoeften
-Openbare consultatie voor
-VISI 2.0
-Gebruikers,
-stakeholders,
-commissies
-Q3
-Opstellen en presenteren van
-rapportages
-Q-rapportages op Financieel,
-Tempo, Kwaliteit, Proces en
-Gebruik
-BIM loket,
-commissies, Forum
-Standaardisatie
-Q1 t/m 4
-Zorg voor alignment in de
-beheerorganisatie
-Heldere product visie,
-doelstellingen en strategie incl.
-roadmap
-BIM loket, CROW,
-commissies
-Q2
-Coördineren met de andere
-productmanagers
-Inbreng ervaringen en expertise
-tot verbetering van het
-productmanagement binnen het
-BIM Loket
-BIM loket Elk
-kwartaal
-Documenteren en vaststellen
-VISI 1.6
-Documentatie en testscenario’s
-Release Candidate VISI 1.6
-BIM loket, commissies Q3
-Organiseren en begeleiden
-Keurmerktests
-VISI-leveranciers met VISI Keurmerk
-(momenteel twee leveranciers;
-er zijn enkele prospects)
-Momenteel alleen
-Bakker&Spees en
-Technia Transcad(*);
-TNO doet keurmerktest
-Q4 (cfm.
-releasecyclus,
 
-maar vwb
-v.1.6
-wellicht
-eerder)
-Bezoeken aan gebruikers Relatiebeheer en werving Productmanager,
-M&C adviseur BIM
-loket
-Q1 t/m Q4
-Faciliteren open besluitvorming
-Beheercommissie, en
-Expertcommissie
-(3xpj)
-actueel programmadossier;
-vastgestelde prioriteitenlijst
-m.b.t. ontwikkeling van versies.
-Vastgestelde VISI-systematiek
-Beheercommissie +
-BIM Loket (agenda,
-notulen);
-Expertcommissie
-Q1 – Q4
-CONCEPT v.0.3 (ook verzonden als concept aan bureau BIM Loket) TC1710-07
-Pagina 3 van 4
-Werksessies van de
-Expertcommissie
-(6xpj)
-Technisch uitgewerkte issues in
-de systematiek (1.6, over 2.0)
-Input van belangstellende
-gebruikers.
-Expertcommissie,
-TNO
-Belangstellende
-gebruikers
-Q1 – Q4
-Gebruikerscommissie
-VISI/COINS
-(4xpj)
-Programmering en invulling
-gebruikersbijeenkomsten,
-inventarisatie wensen,
-behoeften c.q. in de
-systematiek op te lossen issues
-Gebruikerscommissie
-leden
-Q1 – Q4
-Communicatie/kennisoverdracht
-Uitvoeren gebruikersbijeenkomsten
-Min. 2 bijeenkomsten,
-inmiddels samen met COINS
-georganiseerd; informatief,
-voorlichting, best practices,
-netwerken
-Gebruikerscommissie,
-sprekers, gebruikers,
-VISI softwareleveranciers,
-BIM Loket
-Q1 – Q4
-Beantwoorden helpdeskvragen Ad hoc; gebruikersvragen
-beantwoorden; op weg helpen
-Gebruikers, potentiële
-softwareleveranciers,
-BIM Loket
-Q1 – Q4
+## Activiteiten Productmanagement:
+
+| Activiteiten | Resultaat | Betrokken partijen | Planning |
+|---|---|---|---|
+|Beheer en actualisatie VISI Open Standaard|
+|Beheren van de Product|Backlog in Github|Beheerde backlog met items Gebruikerscommissie, Expertcommissie|Q1|
+|Inventariseren en analyseren van de wensen en behoeften|Openbare consultatie voor VISI 2.0|Gebruikers, stakeholders, commissies|Q3|
+|Opstellen en presenteren van rapportages|Q-rapportages op Financieel, Tempo, Kwaliteit, Proces en Gebruik|BIM loket, commissies, Forum Standaardisatie|Q1 t/m 4|
+|Zorg voor alignment in de beheerorganisatie|Heldere product visie, doelstellingen en strategie incl. roadmap|BIM loket, CROW,commissies|Q2|
+|Coördineren met de andere productmanagers|Inbreng ervaringen en expertise tot verbetering van het productmanagement binnen het BIM Loket|BIM loket| Elk kwartaal|
+|Documenteren en vaststellen VISI 1.6|Documentatie en testscenario’s Release Candidate VISI 1.6|BIM loket, commissies|Q3|
+|Organiseren en begeleiden Keurmerktests| VISI-leveranciers met VISI Keurmerk (momenteel twee leveranciers;
+er zijn enkele prospects)|Momenteel alleen Bakker&Spees en Technia Transcat(*) TNO doet keurmerktest|Q4 (cfm.
+releasecyclus, maar vwb v.1.6 wellicht eerder)|
+|Bezoeken aan gebruikers|Relatiebeheer en werving|Productmanager, M&C adviseur BIM loket|Q1 t/m Q4|
+|Faciliteren open besluitvorming|
+|Beheercommissie, en Expertcommissie (3xpj)|actueel programmadossier; vastgestelde prioriteitenlijst m.b.t. ontwikkeling van versies. Vastgestelde VISI-systematiek|Beheercommissie + BIM Loket (agenda,
+notulen); Expertcommissie|Q1 – Q4|
+|Werksessies van de Expertcommissie (6xpj)|Technisch uitgewerkte issues in de systematiek (1.6, over 2.0) Input van belangstellende gebruikers.|Expertcommissie, TNO Belangstellende gebruikers|Q1 – Q4|
+Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijeenkomsten, inventarisatie wensen, behoeften c.q. in de systematiek op te lossen issues Gebruikerscommissie leden|Q1 – Q4|
+|Communicatie/kennisoverdracht|
+|Uitvoeren gebruikersbijeenkomsten Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief,
+voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
+|Beantwoorden helpdeskvragen Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
 Publiceren van informatie,
 documenten
 Ad hoc; actuele website (tekst)
