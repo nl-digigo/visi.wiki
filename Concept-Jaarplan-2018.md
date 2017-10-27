@@ -1,6 +1,6 @@
-# Concept Jaarplan 2018 v0.3
+# Concept Jaarplan 2018 v0.4
 
-Gebaseerd op versie 0.3 door Jan-Pieter Eelants en Paul Jansen. De bedragen uit dat voorstel zijn nog niet overgenomen
+Gebaseerd op versie 0.3 door Jan-Pieter Eelants en Paul Jansen. De bedragen uit dat voorstel zijn niet overgenomen maar nieuw opgezet aan het eind van deze pagina.
 
 VISI is dé bouwbrede standaard voor digitale communicatie- en informatieoverdracht in de bouwsector,
 waardoor integratie in de keten, en transparant samenwerken in de bouw wordt bevorderd. VISI heeft zich
@@ -13,12 +13,21 @@ VISI wordt al veel gebruikt (meer dan 800 organisaties met ruim 11.000 accounts 
 
 ## Gebruikersbehoeften en speerpunten 2018
 De strategie om het gebruik van VISI te bevorderen in (primaire) werkprocessen omvat:
+* meer focus op het managen van het 'product' VISI door het aanstellen van een Product Manager;
 * het uniformeren en versimpelen van raamwerken;
 * het geven van voorlichting over toepassing en best practices in gebruikersbijeenkomsten;
 * verlagen drempel voor implementatie in software (verbeterde/geactualiseerde documentatie, integratie
 en/of koppelingen met andere standaarden);
 * het stimuleren van de toepassing van VISI voor en door softwarebouwers.
 Terugkeer naar de basis die DEMO biedt is hierbij van wezenlijk belang.
+
+## Aanstellen Product Manager
+De ontwikkeling en promotie van VISI heeft een grotere focus nodig. Er worden op dit vlak veel inspanning verricht door Stuurgroep, Gebruikersgroep en Technische Comitée. Voor de leden van deze werkgroepen blijven dit echter werkzaamheden die zij incidenteel naast hun dagelijkse werk en zonder vergoeding uitvoeren. Er is echter behoefte aan structurele aandacht en sturing om VISI daadwerkelijk tot een grote (inter)nationale BIM Standaard te maken. Binnen het bedrijfsleven wordt vaak gewerkt met Product Managers die alle aspecten van een product beheren. Hij/zij fungeert als de CEO van het product; zorgt dat de visie en productfilosofie terug te vinden zijn in het product, overlegt intensief met alle stakeholders, bedenkt en communiceert een visie en een roadmap voor het product. Zorgt voor voldoende financiering en inkind bijdragen voor het product, coördineert uit te voeren werkzaamheden, representeert de VISI organisatie op bijeenkomsten, beurzen en bij bijzondere gebeurtenissen / activiteiten van stakeholders.
+Voor de Product Manager VISI betekend dit dat hij/zij alle werkzaamheden die nu door het CROW worden verricht zal uitvoeren, de overige tijd wordt ingezet voor de hierboven aangeven aandachtsgebieden.
+Belangrijk is dat de Product Manager met onverdeelde aandacht en focus met het product VISI bezig kan zijn. 
+Omdat diverse betaalde werkzaamheden die nu door verschillende organisaties worden verricht vervallen zal de 
+Voorgesteld wordt om een Product Manager aan te stellen met een contract voor één jaar dat bij gebleken geschiktheid verlengd kan worden. Een eerste aanzet voor een functieprofiel is hier beschreven: [Functieprofiel Product Manager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
+Product Manager geen extra budget vereisen ten opzichte van de huidige uitgaven.
 
 ## Werkzaamheden
 Voor 2018 worden de volgende werkzaamheden onderscheiden:
@@ -72,3 +81,9 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 |Projectleiding VISI 2.0 begeleiden rapporteur|Concept Leidraad VISI 2.0, synergie met COINS|Inqa, VISI Expertcommissie (werksessies), Ad hoc: Beheercommissie, Gebruikerscommissie|Q1 – Q2|
 
 (*) N.B. VISI-leverancier infostrait is in 2017 bij een fusie opgegaan in ‘Technia Transcat’.
+
+## Begroting:
+| Omschrijving|Kostenraming|
+|---|---|
+|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc|120.000|
+|Diverse uitgaven voor bijeenkomsten en technische ondersteuning door Product Manager te bepalen en te verantwoorden|30.000|
