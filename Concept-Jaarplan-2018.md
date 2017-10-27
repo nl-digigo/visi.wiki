@@ -1,6 +1,6 @@
-# Concept Jaarplan 2018 v0.4
+# Concept Jaarplan 2018 v0.3
 
-Gebaseerd op versie 0.3 door Jan-Pieter Eelants en Paul Jansen.
+Gebaseerd op versie 0.3 door Jan-Pieter Eelants en Paul Jansen. De bedragen uit dat voorstel zijn nog niet overgenomen
 
 VISI is dé bouwbrede standaard voor digitale communicatie- en informatieoverdracht in de bouwsector,
 waardoor integratie in de keten, en transparant samenwerken in de bouw wordt bevorderd. VISI heeft zich
