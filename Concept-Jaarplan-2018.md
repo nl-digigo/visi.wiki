@@ -62,12 +62,12 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 |Bezoeken aan gebruikers|Relatiebeheer en werving|Productmanager, M&C adviseur BIM loket|Q1 t/m Q4|
 |**Faciliteren open besluitvorming**|
 |Beheercommissie, en Expertcommissie (3xpj)|actueel programmadossier; vastgestelde prioriteitenlijst m.b.t. ontwikkeling van versies. Vastgestelde VISI-systematiek|Beheercommissie + BIM Loket (agenda, notulen); Expertcommissie|Q1 – Q4|
+
+
 |Werksessies van de Expertcommissie (6xpj)|Technisch uitgewerkte issues in de systematiek (1.6, over 2.0) Input van belangstellende gebruikers.|Expertcommissie, TNO Belangstellende gebruikers|Q1 – Q4|
 Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijeenkomsten, inventarisatie wensen, behoeften c.q. in de systematiek op te lossen issues |Gebruikerscommissie leden|Q1 – Q4|
 |**Communicatie/kennisoverdracht**|
 |Uitvoeren gebruikersbijeenkomsten|Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief, voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
-
-
 |Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
 |Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
 |**Activiteiten ontwikkelingen (ingediend als project)**|
