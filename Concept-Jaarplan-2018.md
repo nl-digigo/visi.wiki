@@ -55,7 +55,7 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 |Beheren van de Product Backlog in Github|Beheerde backlog met items|Gebruikerscommissie, Expertcommissie|Q1|
 |Inventariseren en analyseren van de wensen en behoeften|Openbare consultatie voor VISI 2.0|Gebruikers, stakeholders, commissies|Q3|
 |Opstellen en presenteren van rapportages|Q-rapportages op Financieel, Tempo, Kwaliteit, Proces en Gebruik|BIM loket, commissies, Forum Standaardisatie|Q1 t/m 4|
-|Zorg voor alignment in de beheerorganisatie|Heldere product visie, doelstellingen en strategie incl. roadmap|BIM loket, CROW,commissies|Q2|
+|Zorg voor alignment in de beheerorganisatie|Heldere product visie, doelstellingen en strategie incl. roadmap|BIM loket, CROW, commissies|Q2|
 |Coördineren met de andere productmanagers|Inbreng ervaringen en expertise tot verbetering van het productmanagement binnen het BIM Loket|BIM loket| Elk kwartaal|
 |Documenteren en vaststellen VISI 1.6|Documentatie en testscenario’s Release Candidate VISI 1.6|BIM loket, commissies|Q3|
 |Organiseren en begeleiden Keurmerktests|VISI-leveranciers met VISI Keurmerk (momenteel twee leveranciers; er zijn enkele prospects)|Momenteel alleen Bakker&Spees en Technia Transcat(*), TNO doet keurmerktest|Q4 (cfm. releasecyclus, maar vwb v.1.6 wellicht eerder)|
@@ -65,7 +65,7 @@ Internationaal overleg| Geborgd VISI-gedachtengoed in CEN/ISO 29481-2 (geen acti
 |Werksessies van de Expertcommissie (6xpj)|Technisch uitgewerkte issues in de systematiek (1.6, over 2.0) Input van belangstellende gebruikers.|Expertcommissie, TNO Belangstellende gebruikers|Q1 – Q4|
 Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijeenkomsten, inventarisatie wensen, behoeften c.q. in de systematiek op te lossen issues |Gebruikerscommissie leden|Q1 – Q4|
 |Uitvoeren gebruikersbijeenkomsten|Min. 2 bijeenkomsten, inmiddels samen met COINS georganiseerd; informatief, voorlichting, best practices, netwerken|Gebruikerscommissie, sprekers, gebruikers, VISI softwareleveranciers, BIM Loket|Q1 – Q4|
-|Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers,BIM Loket|Q1 – Q4|
+|Beantwoorden helpdeskvragen|Ad hoc; gebruikersvragen beantwoorden; op weg helpen|Gebruikers, potentiële softwareleveranciers, BIM Loket|Q1 – Q4|
 
 
 |Publiceren van informatie, documenten|Ad hoc; actuele website (tekst) met diverse downloads, verslagen, flyers/blogs.|CROW, Webmaster, TNO, bureau BIM Loket|Q1 – Q4|
