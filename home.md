@@ -3,7 +3,7 @@
 
 * [keurmerk jump](https://github.com/bimloket/visi/wiki#keurmerk-test)
 
-[Functieprofiel Product Manager]
+[Functieprofiel Product Manager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 
 [Beheerstructuur]
 
