@@ -34,6 +34,8 @@ Voorgesteld wordt om een Product Manager aan te stellen met een contract voor é
 
 Werken met een Product Manager zal geen extra budget vereisen ten opzichte van de huidige uitgaven.
 
+Zie [Motivatie aanstellen Product Manager](https://github.com/bimloket/visi/wiki/Motivatie-Aanstellen-Product-Manager) voor uitgebreidere motivatie
+
 ## Werkzaamheden
 Voor 2018 worden de volgende werkzaamheden onderscheiden:
 * Faciliteren van de (open) besluitvorming in verschillende gremia/commissies;
