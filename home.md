@@ -2,11 +2,13 @@
 [Werkwijze]
 [Werkwijze]
 
-[Functieprofiel Product Manager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
-
-[Beheerstructuur]
+[Functieprofiel Productmanager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 
 [Jaarplannen](https://github.com/bimloket/visi/wiki/Jaarplannen)
+
+[Motivatie aanstellen Productmanager](https://github.com/bimloket/visi/wiki/Motivatie-Aanstellen-Product-Manager)
+
+[Beheerstructuur]
 
 # Leidraad
 [Leidraad VISI-systematiek]
