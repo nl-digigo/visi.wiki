@@ -1,6 +1,4 @@
 # Beheerorganisatie
-[Werkwijze]
-[Werkwijze]
 
 [Functieprofiel Productmanager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 
@@ -9,6 +7,8 @@
 [Motivatie aanstellen Productmanager](https://github.com/bimloket/visi/wiki/Motivatie-Aanstellen-Product-Manager)
 
 [Beheerstructuur]
+
+[Werkwijze]
 
 # Leidraad
 [Leidraad VISI-systematiek]
