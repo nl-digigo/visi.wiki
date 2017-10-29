@@ -4,7 +4,7 @@
 
 [Jaarplannen](https://github.com/bimloket/visi/wiki/Jaarplannen)
 
-[Motivatie aanstellen Productmanager](https://github.com/bimloket/visi/wiki/Motivatie-Aanstellen-Product-Manager)
+[Motivatie aanstellen Productmanager](https://github.com/bimloket/visi/wiki/Motivatie-Product-Manager)
 
 [Beheerstructuur]
 
