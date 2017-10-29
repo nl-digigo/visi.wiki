@@ -38,25 +38,24 @@ Zie [Motivatie aanstellen Product Manager](https://github.com/bimloket/visi/wiki
 
 ## Werkzaamheden
 Voor 2018 worden de volgende werkzaamheden onderscheiden:
-* Faciliteren van de (open) besluitvorming in verschillende gremia/commissies;
-* Beschikbaar houden van de actuele VISI standaard (documentatie, actualisering, informatie), ook in
-internationaal opzicht gezien;
-* Mogelijkheden voor ‘revoke’ (herroepen van een bericht, c.q. een rol kan direct achtereenvolgend;
-* meerdere berichten versturen; dit zowel in versie 1.6 als in versie 2.0-i.o.);
-* Verbetering van de aansluiting op DEMO (de basis theorie waarop VISI is gebaseerd);
+* Realiseren van de open besluitvorming en verslaglegging;
+* Actualiseren en verbeteren van de gepubliceerde documentatie van de VISI Standaard;
+* Publiceren van de documentatie van alle VISI standaard (gratis!), ook Engelstalig i.v.m. 
+internationale aansluiting;
+* Realiseren van herroepen van een bericht;
+* Specificeren van de aansluiting op DEMO (de basis theorie waarop VISI is gebaseerd);
 * Verlagen drempel voor implementatie door softwarebedrijven;
-* Onderzoeken mogelijkheden voor laagdrempelige documentatie;
-* Actualisering en verbetering van de documentatie van de VISI-systematiek.
+* Onderzoeken mogelijkheden voor laagdrempelige * Actualiseren en verbeteren van de documentatie van de VISI-systematiek.
 
 ## Ontwikkelingen
-* Uitwerking Release Candidate VISI 1.6;.
-* Uitwerking VISI 2.0 in technische specificaties.
-* Verdere samenwerking in VISI/COINS beheerorganisatie.
-* Integratie van standaarden VISI en COINS op de relevante raakvlakken.
+* Uitwerken Release Candidate VISI 1.6;
+* Afronden van functionele specificaties van "VISI 2.0";
+* Integreren van de beheerorganisatie van de COINS en VISI Standaard;
+* Bewerkstelligen van integratie van standaarden VISI en COINS op de raakvlakken 'transactie' en 'feitenbank';
 
 ## Voorlichting en gebruikersbijeenkomsten
-* Minimaal 2 gebruikersbijeenkomst gezamenlijk met VISI/COINS.
-* Leveranciersbijeenkomst VISI voor onderzoek en terugkoppeling verbeter mogelijkheden implementatie.
+* Organiseren van minimaal twee gebruikersbijeenkomst gezamenlijk met VISI/COINS.
+* Organiseren leveranciersbijeenkomst VISI voor onderzoek en terugkoppeling verbeter mogelijkheden implementatie.
 
 ## Kansen voor samenwerking / raakvlakken met andere open standaarden
 * Verdere uitbreiding van de samenwerking van VISI- met de COINS-beheerorganisatie.
