@@ -86,10 +86,10 @@ Gebruikerscommissie VISI/COINS (4xpj)|Programmering en invulling gebruikersbijee
 |Uitwerken en documenteren Technische specificaties VISI 2.0|Concept technische specificaties VISI 2.0|Expertcommissie, TNO, Productmanager|Q4|
 |Projectleiding VISI 2.0 begeleiden rapporteur|Concept Leidraad VISI 2.0, synergie met COINS|Inqa, VISI Expertcommissie (werksessies), Ad hoc: Beheercommissie, Gebruikerscommissie|Q1 – Q2|
 
-(*) N.B. VISI-leverancier infostrait is in 2017 bij een fusie opgegaan in ‘Technia Transcat’.
+(*) N.B. VISI-leverancier infostrait is in 2017 bij een fusie opgegaan in ‘TechniaTranscat’.
 
 ## Begroting:
 | Omschrijving|Kostenraming|
 |---|---:|
-|Salaris en overige kosten Product Manager (mobiliteitsbudget, werkplek etc)|110.000|
-|Diverse uitgaven voor bijeenkomsten en technische ondersteuning door Product Manager te bepalen en te verantwoorden|40.000|
+|Salaris en overige kosten Product Manager, 1FTE, 210 dagen (mobiliteit, werkplek, etc)|110.000|
+|Budget voor bijeenkomsten en ondersteuning, functioneel / technisch (door Product Manager te bepalen en te verantwoorden)|40.000|
