@@ -6,7 +6,7 @@
 
 [De belangrijkste wijzigingen in de VISI-systematiek](https://github.com/bimloket/visi/issues)
 
-[Doelstellingen, grondbeginselen en begrippenkader van VISI](https://github.com/bimloket/visi/wiki/Doelstellingen,-grondbeginselen-en-begrippenkader-van-VISI)
+[Doelstellingen, grondbeginselen en begrippenkader van VISI](https://github.com/bimloket/visi/wiki/Doelstellingen,-Grondbeginselen-en-Begrippenkader-van-VISI-uitgebreid)
 
 [Implementatie a.d.h.v. een voorbeeld](https://github.com/bimloket/visi/wiki/Implementatie-a.d.h.v.-een-voorbeeld)
 
