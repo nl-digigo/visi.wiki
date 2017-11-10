@@ -11,7 +11,7 @@
 **Bijlagen**
 
 1. [Doelstellingen, Grondbeginselen en Begrippenkader van VISI - uitgebreid]
-2. [Metaraamwerk]
+2. [Metaraamwerk](https://github.com/bimloket/visi/wiki/Metaraamwerk)
 3. [Richtlijn voor VISI-communicatie op basis van SOAP](https://github.com/bimloket/visi/wiki/Richtlijn-voor-VISI-communicatie-op-basis-van-SOAP)
 4. [Volgordelijkheid van berichten]
 5. [Richtlijn voor het archiveren en weer activeren van VISI-projecten]
