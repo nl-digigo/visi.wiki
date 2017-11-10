@@ -1,7 +1,6 @@
 <div class="wikidoc">
 <h1>Voorwoord</h1>
-<p><span>De VISI Standaard is een open standaard met als doel om gestructureerd, digitaal samenwerken en communiceren te ondersteunen. Voor meer informatie wordt verwezen naar de VISI-website
-<a href="http://bimloket.nl/VISI">http://bimloket.nl/VISI</a>.</span></p>
+<p><span>De VISI Standaard is een open standaard met als doel om gestructureerd, digitaal samenwerken en communiceren te ondersteunen. Voor meer informatie wordt verwezen naar de VISI-website <a href="http://bimloket.nl/VISI">http://bimloket.nl/VISI</a>.</span></p>
 <p><span>Open standaarden vereenvoudigen de communicatie tussen partijen doordat zij:</span></p>
 <ul>
 <li><span>de digitale uitwisseling van informatie, oftewel de interoperabiliteit bevorderen;&nbsp;</span>
@@ -319,7 +318,7 @@ http://www.coinsweb.nl/wiki/index.php/De_relatie_tussen_VISI,_IDM_en_COINS</a></
 <p><span>De specificatie van de taal die wordt gebruikt om VISI-raamwerken te beschrijven en VISI-berichten te maken. De VISI-systematiek bestaat uit twee delen: Deel 1 is voor VISI-raamwerken, en Deel 2 is voor VISI-berichten</span><span>.</span></p>
 <p><span>&nbsp;</span></p>
 <p><strong><span>VISI-website</span></strong></p>
-<p><span><a href="http://www.crow.nl/visi">www.crow.nl/visi</a></span></p>
+<p><a href="http://bimloket.nl/VISI">http://bimloket.nl/VISI</a></p>
 <p><span>&nbsp;</span></p>
 <p><strong><span>W3C</span></strong></p>
 <p><span>World Wide Web Consortium (W3C) dat standaardformaten voor data-uitwisseling levert (zoals XML, XSD en XSLT), waarvan VISI gebruik maakt.</span></p>
