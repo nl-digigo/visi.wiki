@@ -77,7 +77,7 @@ rolverdeling</em>. Partijen kunnen bijvoorbeeld de rol van &lsquo;initiatiefneme
 <h3>1.2.2&nbsp; Transactie</h3>
 <p><span>Wanneer twee partijen met elkaar overeenkomen dat er werk moet worden gedaan, of dat er iets anders moet gebeuren, is er sprake van een &lsquo;transactie&rsquo;. Elke transactie kent een
 <em>initiator</em> (de rol die de transactie start) en een <em>executor</em> (de rol die de transactie uitvoert). Figuur 2 laat een transactie zien. De pijl loopt altijd van de initiator naar de executor.</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Bij%20een%20transactie%20zijn%20altijd%20twee%20rollen%20betrokken%20nooit%20meer%2C%20nooit%20minder.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Bij%20een%20transactie%20zijn%20altijd%20twee%20rollen%20betrokken%20nooit%20meer%2C%20nooit%20minder.png"></p>
 <p><span>Figuur 2. Bij een transactie zijn altijd twee rollen betrokken: nooit meer, nooit minder</span><span>&nbsp;</span></p>
 <p><span>Als voorbeeld kan dienen de situatie waarbij een gemeente aan een ingenieursbureau vraagt een viaduct te ontwerpen. De gemeente vervult hierbij de rol van opdrachtgevende en is initiator van de transactie; zij start immers de transactie . Het ingenieursbureau
  bekleedt de rol van ontwerpende; het voert de transactie uit, en is dus executor.</span></p>
@@ -94,10 +94,9 @@ rolverdeling</em>. Partijen kunnen bijvoorbeeld de rol van &lsquo;initiatiefneme
 <p><span>Een (VISI-)interactiekaart is de schematische weergave van een raamwerk. Het is bedoeld om de
 <em>relevante</em> rollen en transacties voor een bestaand proces in kaart te brengen. VISI maakt, als gezegd, onderscheid tussen rollen die een transactie starten (initiator) en rollen die een transactie uitvoeren (executor). Een transactie heeft slechts &eacute;&eacute;n
  initiator en &eacute;&eacute;n executor. </span></p>
-<p><img src="
-https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Legenda%20voor%20een%20transactiekaart.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Legenda%20voor%20een%20transactiekaart.png"></p>
 <p><span>Figuur 3. Legenda voor een transactiekaart.</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20de%20interactiekaart.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20de%20interactiekaart.png"></p>
 <p><span>Figuur 4. Voorbeeld van de interactiekaart van een vereenvoudigd ontwerpkantoor</span></p>
 <p><span>De toegevoegde waarde van een transactiekaart is dat die is gefocust op de
 <em>raakvlakken</em> tussen rollen. Er wordt dan nog niet ingegaan op de details van de interacties tussen die rollen. Dat komt later. Ook de veelal complexe processen binnen een rol blijven buiten beschouwing. Door het gebruik van &lsquo;abstracte&rsquo; rollen
@@ -121,7 +120,7 @@ https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Gro
 <span>Het overzicht met berichten dat in het kader van een transactie kan worden ver&shy;stuurd, wordt een transactieschema genoemd. Het transactieschema bevat uiteraard de naam, de beschrijving en het gewenste resultaat van de transactie.</span></p>
 <p><span>Als voorbeeld van een transactieschema (in UML-notatie) wordt in figuur 5 de vraag om een 3D model behandeld. De transactie kan uitsluitend worden gestart door rol R1 met het bericht &lsquo;Request for 3D model&rsquo;. De 3D engineer (rol R3) kan antwoorden
  met het bericht &lsquo;Work done and request for approval&rsquo;. Na het bericht &lsquo;Work approved&rsquo; or &lsquo;Work not approved&rsquo; is de transactie afgerond.</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20een%20transactieschema.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20een%20transactieschema.png"></p>
 <p><span>Figuur 5. Voorbeeld van een transactieschema</span><span style="font-size:10pt">.</span></p>
 <p><span>De volgorde van berichten is zodanig dat met elkaar samenhangende berichten, voor zover mogelijk, in een logische volgorde zijn geplaatst &nbsp;Zo dient bijvoorbeeld, voordat een bevestiging van de opdrachtverlening kan worden verstuurd, eerst een
  opdracht te zijn verstrekt.</span></p>
@@ -146,7 +145,7 @@ https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Gro
  van de transactie wordt &lsquo;verzocht&rsquo;. Met het versturen van een opdrachtbevestiging (2) door de executor verandert de toestand in &lsquo;beloofd / executie&rsquo;. Binnen &lsquo;beloofd / executie&rsquo; zijn verschillende berichten (3) beschikbaar
  voor bijvoorbeeld het doorgeven van</span></p>
 <p><span>wijzigingen en afwijkingen, het afleveren van voortgangsrapportages alsmede verzoeken tot en terug&shy;koppeling van kwaliteitstoetsen (figuur 6).</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_De%20verschillende%20transactietoestanden.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_De%20verschillende%20transactietoestanden.png"></p>
 <p><span>Figuur 6. De verschillende transactietoestanden</span></p>
 <p><span>Met het melden van opdrachtwijzigingen (door de initiator) of afwijkingen en consequenties (door de executor) gaat de transactietoestand over in &lsquo;wijziging / hold&rsquo; (4). Wanneer de initiator een wijziging heeft gemeld, kan de executor hierop
  reageren door de consequenties van de opdrachtwijziging te melden (5). De initiator kan dit afkeuren (6) of goedkeuren met een aanvullende opdracht (7) die vervolgens weer door de executor wordt bevestigd (2). In beide gevallen komt de transactie weer in de
@@ -165,7 +164,7 @@ Een bericht bevat de gegevensstructuur die in het VISI-raamwerk is voorgeschreve
  van het bericht bevindt zich de over te dragen infor&shy;matie bestaande uit ingevulde gegevenselementen, aangehangen documenten en referenties naar docu&shy;menten.</span></p>
 <p><span>Aan een bericht kunnen bijlagen (attachments) met data worden gekoppeld. De inhoud van een bericht (cq. attachment) kan bijdragen aan het BIM van een project.</span></p>
 <p><span>Door met VISI te werken, wordt die informatieoverdracht in de (formele) procescontext gebracht.</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20een%20bericht" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Voorbeeld%20van%20een%20bericht"></p>
 <p><span style="font-size:10pt">Figuur 7.&nbsp;</span><span style="font-size:10pt">Voorbeeld van een bericht uit een transactieschema.</span></p>
 <p><strong><em><span>Samenvattend</span></em></strong></p>
 <ul>
