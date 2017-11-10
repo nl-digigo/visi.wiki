@@ -20,10 +20,10 @@
 [VISI promotor software changelog]
 
 # Keurmerk Test
-[Testscenario's - raamwerk]
+[Testscenario's - raamwerk](https://github.com/bimloket/visi/wiki/Testscenario's)
 
-[Testscenario's - metaraamwerk]
+[Testscenario's - metaraamwerk](https://github.com/bimloket/visi/wiki/Testscenario's)
 
-[Testscenario - archiveren en weer activeren van projecten]
+[Testscenario - archiveren en weer activeren van projecten](https://github.com/bimloket/visi/wiki/Testscenario's)
 
 [Testchecklist/-formulier]
