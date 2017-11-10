@@ -7,7 +7,7 @@
 <p><span>Omdat bouwprojecten steeds complexer worden, zal ook de complexiteit van communicatie en informatie-uitwisseling in de toekomst alleen maar toenemen. Extra complicerende factor is dat samenwerkingsverbanden tussen bouwprojecten zelden hetzelfde zijn.
  Zij veranderen per bouwproject, zowel in samenstelling als in te vervullen rollen door betrokken partijen.</span></p>
 <p><span>Bouwpartners ervaren al decennia dat gebrekkige communicatie een groot knelpunt is in de bouw&shy;praktijk. Begin 1998 kwam een aantal grote organisaties uit de bouwsector tot het plan om afspraken te maken over communicatie tussen partners in bouwprojecten,
- zodat bouwpartners kunnen snel en flexibel samenwerkingsverbanden kunnen aangaan, en eenduidige communicatie- en informatie&shy;structuren kunnen opzetten. Dit plan vormde de start van wat nu in de bouwsector bekend staat als &lsquo;VISI&rsquo;</span><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftn1"><span lang="FR"><span lang="FR">[1]</span></span></a><span>.</span></p>
+ zodat bouwpartners kunnen snel en flexibel samenwerkingsverbanden kunnen aangaan, en eenduidige communicatie- en informatie&shy;structuren kunnen opzetten. Dit plan vormde de start van wat nu in de bouwsector bekend staat als &lsquo;VISI&rsquo;</span><a href="https://github.com/bimloket/visi/wiki/Inleiding-en-leeswijzer/#1"><span lang="FR"><span lang="FR">[1]</span></span></a><span>.</span></p>
 <p><span>De VISI-standaard is een open standaard met als doel om gestructureerd, digitaal samenwerken en communiceren te ondersteunen. De toepassing van open standaarden vergroot de interoperabiliteit tussen verschillende systemen en vermindert de afhankelijkheid
  van (software)leveranciers. Sectorbrede uitgangspunten voor communicatie en informatieoverdracht vormen de basis. VISI ondersteunt deze uitgangs&shy;punten, die ook belangrijk zijn om via het internet projectgegevens te kunnen uitwisselen. Door communicatie
  met VISI-protocollen kunnen berichten veilig en vertrouwd door de verschillende VISI-compatible systemen worden verwerkt. Betere communicatie betekent ook minder faalkosten.</span></p>
@@ -19,11 +19,11 @@
 <p><span>De VISI-systematiek is de <em>formele</em> specificatie van de &lsquo;taal&rsquo; die wordt gebruikt om VISI-raamwerken te beschrijven en VISI-berichten op te stellen. Dit is vastgelegd in 2 delen:
 </span></p>
 <ul>
-<li><span>VISI-Systematiek Deel 1 Raamwerken (oorspronkelijk: Systematiek I)</span><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftn2"><span><span>[2]</span></span></a><span>
+<li><span>VISI-Systematiek Deel 1 Raamwerken (oorspronkelijk: Systematiek I)</span><a href="https://github.com/bimloket/visi/wiki/Inleiding-en-leeswijzer/#2"><span><span>[2]</span></span></a><span>
  met de specificaties die specifiek van toepassing zijn op VISI-Raamwerken (zie bijlage 2).
 </span></li><li><span>VISI-Systematiek Deel 2 Berichten (oorspronkelijk: Systematiek II)<sup>2</sup> &nbsp;met de specificaties die specifiek van toepassing zijn op VISI-Berichten (zie bijlage 3).</span>
 </li></ul>
-<p><span>Elementen van deze taal zijn bijvoorbeeld: RolType, TransactieType, ProjectType, BerichtType, enzovoort</span><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftn3"><span lang="FR"><span lang="FR">[3]</span></span></a><span>.
+<p><span>Elementen van deze taal zijn bijvoorbeeld: RolType, TransactieType, ProjectType, BerichtType, enzovoort</span><a href="https://github.com/bimloket/visi/wiki/Inleiding-en-leeswijzer/#3"><span lang="FR"><span lang="FR">[3]</span></span></a><span>.
  Raamwerken maken hier gebruik van. De systematiek bevat bijvoorbeeld het element &lsquo;Bericht&shy;Type&rsquo;. Als dat in een raamwerk wordt gebruikt, vinden we de toepassing hiervan dan in de vorm van &lsquo;Opdracht&rsquo;.</span></p>
 <p><span>Bij de VISI-Systematiek hoort een aantal aanvullende eisen en richtlijnen (sommige normatief, andere informatief), die belangrijk zijn voor een eenduidige interpretatie en implementatie. Deze zijn in de bijlagen bij de Leidraad gevoegd en zijn integraal
  onderdeel van de VISI-standaard. Al deze documenten zijn te verkrijgen via de VISI-website.</span></p>
@@ -45,17 +45,17 @@
 <div><br>
 <hr size="1">
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftnref1"><span lang="FR"><span lang="FR">[1]</span></span></a><span> De term
+<p><h1>[1]</h1><span> De term
 <em>&lsquo;VISI&rsquo;</em> is oorspronkelijk de afkorting van <em>&ldquo;Voorwaarden scheppen voor de Invoering van Standaar&shy;disatie van ICT in de bouw&rdquo;</em>. Het is uitgegroeid tot het acroniem voor het door de Nederlandse bouwsector geaccepteerd
  afsprakenstelsel voor de digitale uitwisseling van formele communicatie.</span></p>
 </div>
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftnref2"><sup><span lang="FR">[2]</span></sup></a><span lang="FR">
+<p><h1>[2]</h1><span lang="FR">
 </span><span>&lsquo;Systematiek I&rsquo; heet nu &lsquo;Systematiek Deel 1; Raamwerken&rsquo; en &lsquo;Systematiek II&rsquo; heet nu &lsquo;Systematiek Deel 2; Berichten&rsquo;. Dit omdat is gebleken dat de vroegere benaming de suggestie gewekte dat Systematiek
  II de opvolger van Systematiek I zou zijn. Dat is niet het geval. Het zijn twee verschillende, elkaar aanvullende specificaties van de VISI-systematiek. Daarom zijn die benamingen vanaf nu gewijzigd in &lsquo;Deel 1&rsquo; en &lsquo;Deel 2&rsquo;.</span></p>
 </div>
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftnref3"><sup><span lang="FR">[3]</span></sup></a><span lang="FR"> De formele specificatie hanteert alleen de Engelstalige
+<p><h1>[3]</h1><span lang="FR"> De formele specificatie hanteert alleen de Engelstalige
  benamingen. De Nederlandstalige benamingen worden alleen in toelichtingen gebruikt.</span></p>
 </div>
 </div>
