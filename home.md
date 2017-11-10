@@ -13,7 +13,7 @@
 # Leidraad
 [Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad&20VISI-systematiek)
 
-# Uitleg CodePlex
+# Uitleg GitHub
 [Uitleg CodePlex omgeving VISI]
 
 # Promotor
