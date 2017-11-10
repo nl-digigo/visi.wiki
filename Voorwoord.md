@@ -23,7 +23,7 @@
 <div><br>
 <hr size="1">
 <div>
-<p><h1>[1]</h1>
+<p><h3>[1]</h3>
 <span>De vaststelling van VISI als open standaard door het College Standaardisatie wordt verwacht in mei 2012.</span></p>
 </div>
 </div>
