@@ -498,7 +498,7 @@ http://www.w3.org/TR/soap12-mtom/</a></p>
 <div><br>
 <hr size="1">
 <div>
-<p><h1>[1]</h1> MTOM staat voor &lsquo;Message
+<p><h3>[1]</h3> MTOM staat voor &lsquo;Message
  Transmission Optimization Mechanism&rsquo;. Dit is een W3C-standaardmethode om op effici&euml;nte wijze binaire data naar en van webservices te versturen. Het maakt gebruik van XML-binary Optimized Packaging (XOP) om binaire data over te brengen en is bedoeld
  om zowel MIME- als DIME-bijlagen te vervangen (MIME staat voor &lsquo;Multipurpose Internet Mail Extensions&rsquo;, een internetstandaard voor e-mail die de structuur en codering van e-mailberichten vastlegt. DIME staat voor &lsquo;Direct Internet Message
  Encapsulation).</p>
