@@ -14,7 +14,7 @@
 [Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad&20VISI-systematiek)
 
 # Uitleg GitHub
-[Uitleg CodePlex omgeving VISI]
+[Uitleg GitHub omgeving VISI](https://github.com/bimloket/visi/wiki/Uitleg-GitHub)
 
 # Promotor
 [VISI promotor software changelog](https://github.com/bimloket/visi/wiki/VISI-promotor-software-changelog)
