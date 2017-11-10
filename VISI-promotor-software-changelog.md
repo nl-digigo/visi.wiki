@@ -79,10 +79,15 @@ List of fixes
 * A Complex Element with id=”Xyz” will be promoted in a way that instances can be created as Xyz called by its owner using 
 
 xyz:
+|
 <xyz>
+|
 <Xyz>…</Xyz>
+|
 …
+|
 <Xyz>…</Xyz>
+|
 </xyz>
 
 The problem starts when an id of an complex element starts with a lower case letter. Nevertheless this sometimes happens, in these cases we upgrade the first letter to upper case. This means that id=”xyz” and id=”Xyz” will both result in the same use in the promoted schema. It is not allowed to both have existing id=”xyz” and id=”Xyz” in the same raamwerk.
