@@ -1,9 +1,12 @@
-**Wiki**
+**RELEASES**
+* [1.4 - 20140930]
+* [1.3 - 20110819]
+* [1.2 - 20071218]
 
-* [Home](https://github.com/bimloket/visi/wiki)
+**DOCUMENTATION**
+* [1.6 - 20160930](https://github.com/bimloket/visi/wiki)
 
 **Functional specification Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
-
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
 * [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
 * [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
