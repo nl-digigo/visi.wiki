@@ -17,7 +17,7 @@
 [Uitleg CodePlex omgeving VISI]
 
 # Promotor
-[VISI promotor software changelog]
+[VISI promotor software changelog](https://github.com/bimloket/visi/wiki/VISI-promotor-software-changelog)
 
 # Keurmerk Test
 [Testscenario's - raamwerk](https://github.com/bimloket/visi/wiki/Testscenario's)
