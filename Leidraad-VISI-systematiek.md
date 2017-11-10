@@ -13,6 +13,6 @@
 1. [Doelstellingen, Grondbeginselen en Begrippenkader van VISI - uitgebreid]
 2. [Metaraamwerk](https://github.com/bimloket/visi/wiki/Metaraamwerk)
 3. [Richtlijn voor VISI-communicatie op basis van SOAP](https://github.com/bimloket/visi/wiki/Richtlijn-voor-VISI-communicatie-op-basis-van-SOAP)
-4. [Volgordelijkheid van berichten]
+4. [Volgordelijkheid van berichten](https://github.com/bimloket/visi/wiki/Volgordelijkheid-van-berichten)
 5. [Richtlijn voor het archiveren en weer activeren van VISI-projecten]
 6. [Richtlijn voor implementatie van het complete DEMO transactie patroon (met VISI Standaard versie 1.6)]
