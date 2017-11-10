@@ -4,7 +4,7 @@
 
 [Inleiding en leeswijzer](https://github.com/bimloket/visi/wiki/Inleiding-en-leeswijzer)
 
-[De belangrijkste wijzigingen in de VISI-systematiek]
+[De belangrijkste wijzigingen in de VISI-systematiek](https://github.com/bimloket/visi/issues)
 
 [Doelstellingen, grondbeginselen en begrippenkader van VISI]
 
