@@ -76,7 +76,7 @@ compatibele software ook kan worden getoetst op de doorgevoerde verbeterpunten. 
 <br>
 <strong>Planning</strong> <br>
 Het globaal tijdschema voor de jaarlijkse release-cycli ziet er als volgt uit:</p>
-<p><a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=748609" target="_blank">TC130929-02 Beheerstructuur VISI-systematiek (vastgesteld 7 juni 2013).pdf</a></p>
+<p><a href="https://github.com/bimloket/visi/blob/master/WIKI%20docs/TC130929-02%20Beheerstructuur%20VISI-systematiek%20(vastgesteld%207%20juni%202013).pdf" target="_blank">TC130929-02 Beheerstructuur VISI-systematiek (vastgesteld 7 juni 2013).pdf</a></p>
 <p>&nbsp;</p>
 <h3>Backwards compatibility</h3>
 <p>Backwards compatibility heeft betrekking op de functionaliteit/werking van de VISI Standaard (en/of raamwerken volgens deze standaard).<br>
