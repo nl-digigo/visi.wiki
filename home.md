@@ -24,6 +24,6 @@
 
 [Testscenario's - metaraamwerk](https://github.com/bimloket/visi/wiki/Testscenario's---metaraamwerk)
 
-[Testscenario - archiveren en weer activeren van projecten]
+[Testscenario - archiveren en weer activeren van projecten](https://github.com/bimloket/visi/wiki/Testscenario---archiveren-en-weer-activeren-van-projecten)
 
 [Testchecklist/-formulier]
