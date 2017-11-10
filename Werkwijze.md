@@ -37,8 +37,8 @@ Voor bovenstaand proces geldt het principe van timeboxing. Er zijn vaste oplever
 De werkgroep draagt bij aan de bouwbrede ontwikkeling van de VISI-systematiek en zorgt voor de aansluiting van de systematiek op de wensen van de Stakeholders. Stakeholders kunnen doorlopend hun wensen en behoeften kenbaar maken. 
 
 De taken van de werkgroep zijn niet-sector-gebonden en bestaan uit:
-Technisch uitwerken, documenteren (eisen, richtlijnen) en implementeren van wensen van Stakeholders in de VISI Standaard.
-Technisch adviseren over ontwikkeling en beheer van de VISI Standaard.
+* Technisch uitwerken, documenteren (eisen, richtlijnen) en implementeren van wensen van Stakeholders in de VISI Standaard.
+* Technisch adviseren over ontwikkeling en beheer van de VISI Standaard.
 
 De output van de werkgroep bestaat uit aanpassingen van de Standaard (systematiek, eisen en/of richtlijnen) die, door de Software Leveranciers worden geïmplementeerd in hun software. Nadat deze Standaard in de software geïmplementeerd is, en de software gecertificeerd is, wordt door de Product Manager de Standaard officieel vastgesteld en formeel gepubliceerd,
 De Product Manager hanteert op verzoek van de Stakeholders een jaarlijkse releasecyclus voor de ontwikkeling van de VISI Standaard, waarbij de scope flexibel is, maar de deadlines strikt in acht worden genomen. Op deze manier zijn de verwachtingen voor de Stakeholders duidelijk.
@@ -53,7 +53,7 @@ De werkomgeving biedt per Versie inzicht in de verbeterpunten, functionele en te
 ## Planning
 Een globaal tijdschema voor een jaarlijkse release ziet er als volgt uit.
 
-
+![Jaarlijkse Release Cyclus](https://github.com/bimloket/visi/blob/master/WIKI%20docs/Werkwijze_jaarlijkse-release-cycle.png)
 
 Onderstaande tabel biedt een inzicht op meer detail van de verschillende stappen binnen een Versie.
 
