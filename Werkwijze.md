@@ -57,21 +57,19 @@ Een globaal tijdschema voor een jaarlijkse release ziet er als volgt uit.
 
 Onderstaande tabel biedt een inzicht op meer detail van de verschillende stappen binnen een Versie.
 
-Gereed Verantwoordelijk Werkzaamheden, acties
-
-1 april Product Manager - Samenstellen van geprioriteerde lijst met verbeterpunten van Stakeholders voor komende Versie
-31 mei werkgroep - Bespreken, opknippen, complexiteit bepalen van lijst met verbeterpunten
-- Actualiseren van lijst
-1 juni Product Manager - Openbare consultatie Stakeholders over door te voeren verbeteringen
-30 september werkgroep - Uitwerken van verbeterpunten tot functionele specificaties, ontwerpen en technische oplossingen
-1 oktober werkgroep - Publiceren van afgehandelde verbeterpunten tot Release Candidate 1
-31 maart werkgroep - Uitwerken van verbeterpunten tot functionele specificaties, ontwerpen en technische oplossingen
-31 maart werkgroep - Publiceren van afgehandelde verbeterpunten tot Release Candidate 2
-31 augustus Software Leveranciers - Aanpassen end user software en raamwerk editor software overeenkomstig Release Candidate 2
-- Terugkoppelen van bevindingen per verbeterpunt
-31 augustus Adviseurs - Aanpassen raamwerk editor software overeenkomstig Release Candidate 2
-- Terugkoppelen van bevindingen per verbeterpunt
-1 september werkgroep - Samenstellen van advies aan Beheerder voor definitieve Versie
-30 september Product Manager - Publiceren van formele Versie
-30 september Software Leveranciers - Verkrijgen van VISI-keurmerk overeenkomstig de testprocedure voor het VISI-keurmerk (door keuringsinstantie)
-30 september groep van Stakeholders - In gebruik nemen van formele Versie
+| Gereed | Verantwoordelijk | Werkzaamheden, acties |
+|---|---|---|
+|1 april|Product Manager | Samenstellen van geprioriteerde lijst met verbeterpunten van Stakeholders voor komende Versie|
+|31 mei werkgroep | Bespreken, opknippen, complexiteit bepalen van lijst met verbeterpunten - Actualiseren van lijst|
+|1 juni Product Manager | Openbare consultatie Stakeholders over door te voeren verbeteringen|
+|30 september werkgroep | Uitwerken van verbeterpunten tot functionele specificaties, ontwerpen en technische oplossingen|
+|1 oktober werkgroep | Publiceren van afgehandelde verbeterpunten tot Release Candidate 1|
+|31 maart werkgroep | Uitwerken van verbeterpunten tot functionele specificaties, ontwerpen en technische oplossingen|
+|31 maart werkgroep | Publiceren van afgehandelde verbeterpunten tot Release Candidate 2|
+|31 augustus Software Leveranciers | Aanpassen end user software en raamwerk editor software overeenkomstig Release Candidate 2|
+| Terugkoppelen van bevindingen per verbeterpunt|
+|31 augustus Adviseurs | Aanpassen raamwerk editor software overeenkomstig Release Candidate 2 - Terugkoppelen van bevindingen per verbeterpunt|
+|1 september werkgroep | Samenstellen van advies aan Beheerder voor definitieve Versie|
+|30 september Product Manager | Publiceren van formele Versie|
+|30 september Software Leveranciers | Verkrijgen van VISI-keurmerk overeenkomstig de testprocedure voor het VISI-keurmerk (door keuringsinstantie)|
+|30 september groep van Stakeholders | In gebruik nemen van formele Versie|
