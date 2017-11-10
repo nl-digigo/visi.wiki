@@ -1,3 +1,4 @@
+Inhoud
 [Versiebeheer](https://github.com/bimloket/visi/wiki/Versiebeheer)
 
 [Voorwoord](https://github.com/bimloket/visi/wiki/Voorwoord)
