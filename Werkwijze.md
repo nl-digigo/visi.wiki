@@ -12,21 +12,21 @@ De Stakeholders bestaan uit vertegenwoordigers van organisaties die de VISI Stan
 
 ## Proces
 Voor de totstandkoming van een nieuwe Versie van de VISI Standaard zijn de volgende stappen afgesproken:
-De Product Manager verzamelt en registreert verbeterpunten van Stakeholders (Adviseurs, Gebruikers, Software Leveranciers) in een centraal en openbaar overzicht.
-Stakeholders kunnen verbeterpunten rechtstreeks melden bij de Product Manager.
-De groep van Stakeholders kanaliseert de wensen en behoeften van alle Stakeholders.
-In samenspraak met de Stakeholders stelt de Product Manager een subset samen van de gemelde verbeterpunten. In deze subset is een prioritering aangebracht, zodanig dat er onderscheid is in belangrijkheid tussen alle verbeterpunten van de subset.
-De Product Manager brengt deze geprioriteerde subset in bij de werkgroep met het verzoek de verbeterpunten uit te werken tot een nieuwe versie van de VISI Standaard.
-De werkgroep categoriseert en indien noodzakelijk herprioriteert deze lijst, en bekijkt of de punten passen binnen de kennis en kunde van de werkgroep, en/of gesplitst moeten worden in kleinere verbeterpunten. De werkgroep geeft een expliciete terugkoppeling aan de Product Manager van de uiteindelijke werklijst met verbeterpunten.
-De werkgroep werkt de verbeterpunten één voor één af in volgorde van prioriteit. Een verbeterpunt is pas afgerond indien de documentatie van de VISI Standaard geactualiseerd is, inclusief technische documentatie (exp, xsd).
-De voortgang van de werkgroep is inzichtelijk voor de Product Manager en Stakeholders.
-De werkgroep bundelt na een half jaar de afgeronde verbeterpunten tot Release Candidate 1.
-De Product Manager koppelt de inhoud van Release Candidate 1 terug aan de Stakeholders.
-De werkgroep bundelt na een jaar alle afgeronde verbeterpunten tot Release Candidate 2.
-De Product Manager koppelt de inhoud van Release Candidate 2 terug aan de Stakeholders.
-De Software Leveranciers implementeren binnen een half jaar Release Candidate 2, en doorstaan binnen deze periode succesvol een keuring door de toetsende instantie. De bevindingen bij het implementeren van de verbeterpunten worden door de Software Leveranciers per punt teruggekoppeld aan de werkgroep en Product Manager.
-De werkgroep bespreekt de bevindingen en adviseert de Product Manager welke verbeterpunten opgenomen kunnen worden in de formele Versie.
-De Product Manager stelt de formele Versie vast, en koppelt de inhoud van de formele Versie terug aan de Stakeholders.
+* De Product Manager verzamelt en registreert verbeterpunten van Stakeholders (Adviseurs, Gebruikers, Software Leveranciers) in een centraal en openbaar overzicht.
+* Stakeholders kunnen verbeterpunten rechtstreeks melden bij de Product Manager.
+* De groep van Stakeholders kanaliseert de wensen en behoeften van alle Stakeholders.
+* In samenspraak met de Stakeholders stelt de Product Manager een subset samen van de gemelde verbeterpunten. In deze subset is een prioritering aangebracht, zodanig dat er onderscheid is in belangrijkheid tussen alle verbeterpunten van de subset.
+* De Product Manager brengt deze geprioriteerde subset in bij de werkgroep met het verzoek de verbeterpunten uit te werken tot een nieuwe versie van de VISI Standaard.
+* De werkgroep categoriseert en indien noodzakelijk herprioriteert deze lijst, en bekijkt of de punten passen binnen de kennis en kunde van de werkgroep, en/of gesplitst moeten worden in kleinere verbeterpunten. De werkgroep geeft een expliciete terugkoppeling aan de Product Manager van de uiteindelijke werklijst met verbeterpunten.
+* De werkgroep werkt de verbeterpunten één voor één af in volgorde van prioriteit. Een verbeterpunt is pas afgerond indien de documentatie van de VISI Standaard geactualiseerd is, inclusief technische documentatie (exp, xsd).
+* De voortgang van de werkgroep is inzichtelijk voor de Product Manager en Stakeholders.
+* De werkgroep bundelt na een half jaar de afgeronde verbeterpunten tot Release Candidate 1.
+* De Product Manager koppelt de inhoud van Release Candidate 1 terug aan de Stakeholders.
+* De werkgroep bundelt na een jaar alle afgeronde verbeterpunten tot Release Candidate 2.
+* De Product Manager koppelt de inhoud van Release Candidate 2 terug aan de Stakeholders.
+* De Software Leveranciers implementeren binnen een half jaar Release Candidate 2, en doorstaan binnen deze periode succesvol een keuring door de toetsende instantie. De bevindingen bij het implementeren van de verbeterpunten worden door de Software Leveranciers per punt teruggekoppeld aan de werkgroep en Product Manager.
+* De werkgroep bespreekt de bevindingen en adviseert de Product Manager welke verbeterpunten opgenomen kunnen worden in de formele Versie.
+* De Product Manager stelt de formele Versie vast, en koppelt de inhoud van de formele Versie terug aan de Stakeholders.
 
 
 
