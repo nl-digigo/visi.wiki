@@ -22,8 +22,8 @@
 # Keurmerk Test
 [Testscenario's - raamwerk](https://github.com/bimloket/visi/wiki/Testscenario's)
 
-[Testscenario's - metaraamwerk](https://github.com/bimloket/visi/wiki/Testscenario's)
+[Testscenario's - metaraamwerk]
 
-[Testscenario - archiveren en weer activeren van projecten](https://github.com/bimloket/visi/wiki/Testscenario's)
+[Testscenario - archiveren en weer activeren van projecten]
 
 [Testchecklist/-formulier]
