@@ -5,7 +5,7 @@ In de afgelopen jaren heeft de VISI Standaard zich ontwikkeld tot een volwassen,
 
 ![Rolverdeling](https://github.com/bimloket/visi/blob/master/WIKI%20docs/Werkwijze_werkwijze-rollen.png)
 
-Door de Stakeholders gemelde verbeterpunten aan de VISI Standaard worden verzameld door de Product Manager. In samenspraak met de Stakeholders stelt de Product Manager een subset samen van de gemelde verbeterpunten. Deze subset wordt door een werkgroep (Technische Commissie) uitgewerkt tot een nieuwe versie van de VISI Standaard. Voor deze werkgroep geldt een om niet deelname door deskundigen van de VISI Standaard (o.a. van VISI-gecertificeerde softwareleveranciers en adviesbureaus). De Product Manager faciliteert de werkgroep.
+Door de Stakeholders gemelde verbeterpunten aan de VISI Standaard worden verzameld door de Product Manager. In samenspraak met de Stakeholders stelt de Product Manager een geprioteerde subset samen van de gemelde verbeterpunten. Deze subset wordt door een werkgroep van deskundigen uitgewerkt tot een nieuwe versie van de VISI Standaard. Voor deze werkgroep geldt een om niet deelname door deskundigen van de VISI Standaard. De Product Manager faciliteert de werkgroep.
 
 De Stakeholders bestaan uit vertegenwoordigers van organisaties die de VISI Standaard vol overtuiging toepassen, organisaties die op VISI gebaseerde producten en diensten leveren (m.a.w. advies / consultancy, software). De groep van Stakeholders opereert niet-sector gebonden, en zorgt voor uitwisseling van kennis tussen de verschillende stakeholders van de VISI Standaard. De groep van Stakeholders kanaliseert wensen en behoeften van alle stakeholders, die uiteindelijk gebundeld worden neergelegd bij de Product Manager. 
 
