@@ -1,4 +1,4 @@
-#Inhoud
+**Inhoud**
 
 1. [Versiebeheer](https://github.com/bimloket/visi/wiki/Versiebeheer)
 2. [Voorwoord](https://github.com/bimloket/visi/wiki/Voorwoord)
@@ -8,7 +8,7 @@
 6. [Implementatie a.d.h.v. een voorbeeld](https://github.com/bimloket/visi/wiki/Implementatie-a.d.h.v.-een-voorbeeld)
 7. [VISI-keurmerk](https://github.com/bimloket/visi/wiki/VISI-keurmerk)
 
-#Bijlagen
+**Bijlagen**
 
 1. [Doelstellingen, Grondbeginselen en Begrippenkader van VISI - uitgebreid]
 2. [Metaraamwerk]
