@@ -1,14 +1,14 @@
 <div class="wikidoc">
 <h1>Voorwoord</h1>
-<p><span>De VISI-standaard is een open standaard met als doel om gestructureerd, digitaal samenwerken en communiceren te ondersteunen. Voor meer informatie wordt verwezen naar de VISI-website
-<a href="http://www.crow.nl/visi">www.crow.nl/visi</a>.</span></p>
+<p><span>De VISI Standaard is een open standaard met als doel om gestructureerd, digitaal samenwerken en communiceren te ondersteunen. Voor meer informatie wordt verwezen naar de VISI-website
+<a href="http://bimloket.nl/VISI">http://bimloket.nl/VISI</a>.</span></p>
 <p><span>Open standaarden vereenvoudigen de communicatie tussen partijen doordat zij:</span></p>
 <ul>
 <li><span>de digitale uitwisseling van informatie, oftewel de interoperabiliteit bevorderen;&nbsp;</span>
 </li></ul>
 <p><span>Het programmabureau Nederland Open in Verbinding (NOiV) onder de vleugels van Stichting ICT Uitvoeringsorganisatie (ICTU) heeft het Beheer- en Ontwikkelmodel voor Open Standaarden (BOMOS) samengesteld. Open standaarden&nbsp;die voor de publieke sector
  van toepassing zijn, komen op de &lsquo;pas toe of leg uit&rsquo;-lijst die door het College Standaardisatie wordt beheerd. Het is inmiddels regeringsbeleid dat overheden gebruik maken van de open standaarden op deze lijst. Ook de VISI-systematiek is aan het
- College Standaardisatie voorgedragen voor erkenning als open standaard, en dus voor plaatsing op deze lijst</span><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20Bijlage%201%20Doelstellingen%20Grondbeginselen%20Begrippenkader%20VISI%20CC-BY-NC-SA.doc#_ftn1">[1]</a><span>.</span></p>
+ College Standaardisatie voorgedragen voor erkenning als open standaard, en dus voor plaatsing op deze lijst</span><a href="#number1">[1]</a><span>.</span></p>
 <p><span>De bouwsector is eigenaar van de VISI-systematiek als open-standaard. CROW treedt namens de sector op als beheerder van VISI (overeenkomstig het BOMOS-model) . De VISI-Stuurgroep samen met de Bouwinformatieraad of diens opvolgers voeren namens de sector
  de regie over de open-standaard. CROW faciliteert voor hen beheer- en adviesorganen en draagt zorg voor een transparante besluitvorming waar belangen door het collectief worden uitgeoefend, en niet door individuele stakeholders. Met gebruikers van VISI wil
  CROW overeenkomsten afsluiten. In het kader van deze overeenkomsten leveren VISI-gebruikers financi&euml;le bijdragen om continu&iuml;teit en ontwikkeling van de VISI-standaard te borgen.</span></p>
@@ -49,8 +49,7 @@
 <p><span>Belangrijke begrippen in de VISI-systematiek zijn:</span></p>
 <ul>
 <li><span>Rol</span> </li><li><span>Transactie</span> </li><li><span>Interactiekaart</span> </li><li><span>Transactieschema</span> </li><li><span>Transactietoestand</span> </li><li><span>Bericht</span> </li><li><span>Gegevenselement</span> </li><li><span>Bijlage</span> </li></ul>
-<p><span>Het</span><span> bouwproces kan worden weergegeven als een netwerk van samenhangende rollen waartussen &nbsp;transacties plaatsvinden. De schematische weergave van dit netwerk, in feite het &lsquo;raamwerk&rsquo;, wordt ook wel &lsquo;interactiekaart&rsquo;
- genoemd </span><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20Bijlage%201%20Doelstellingen%20Grondbeginselen%20Begrippenkader%20VISI%20CC-BY-NC-SA.doc#_ftn2"><span lang="FR"><span lang="FR">[2]</span></span></a><span>.
+<p><span>Het</span><span> bouwproces kan worden weergegeven als een netwerk van samenhangende rollen waartussen &nbsp;transacties plaatsvinden. De schematische weergave van dit netwerk, in feite het &lsquo;raamwerk&rsquo;, wordt ook wel &lsquo;interactiekaart&rsquo; genoemd </span><a href="#number2">[2]</a><span>.
  Hier wordt in paragraaf 3.2.3. dieper op ingegaan.</span></p>
 <p><span>Het blijkt mogelijk om een patroon van transacties te onderscheiden dat toe te passen is voor alle bouwprojecten in een bepaald toepassinggebied. Zo kan voor elke toepassing een specifiek VISI-raamwerk worden gemaakt. Er bestaan enkele standaard raamwerken
  (zoals bijvoorbeeld UAV, UAVgc, beheer &amp; onderhoud) die als uitgangspunt kunnen worden gebruikt. Deze generieke raam&shy;werken kunnen worden toegesneden op een specifiek project.</span><span>&nbsp;</span></p>
@@ -65,7 +64,7 @@ rolverdeling</em>. Partijen kunnen bijvoorbeeld de rol van &lsquo;initiatiefneme
  dezelfde partij bovendien verschillende rollen vervullen.</span></p>
 <p><span>Op basis van de rolverdeling tussen partijen kunnen zo taken en verantwoordelijkheden worden verdeeld. Voorbeelden van rollen zijn &lsquo;opdrachtgevende&rsquo; en &lsquo;bouwende&rsquo;. Hiermee wordt dan de partij bedoeld die de specifieke taak heeft
  van, in dit geval, het &lsquo;opdrachtgeven&rsquo; of &lsquo;bouwen&rsquo;.</span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_rollen.png" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_rollen.png" alt="rollen.png"></p>
 <p><span>Figuur 1. Een partij kan verschillende rollen vervullen in een bouwproject</span><span>&nbsp;</span></p>
 <p><strong><em><span>Samenvattend</span></em></strong></p>
 <ul>
@@ -336,13 +335,13 @@ http://www.coinsweb.nl/wiki/index.php/De_relatie_tussen_VISI,_IDM_en_COINS</a></
 <div><br>
 <hr size="1">
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20Bijlage%201%20Doelstellingen%20Grondbeginselen%20Begrippenkader%20VISI%20CC-BY-NC-SA.doc#_ftnref1"><span lang="FR"><span lang="FR">[1]</span></span></a>
+<p><a name="number1">[1]</a>
 <span>De vaststelling van VISI als open standaard door het College Standaardisatie wordt verwacht in mei 2012.</span></p>
 </div>
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20Bijlage%201%20Doelstellingen%20Grondbeginselen%20Begrippenkader%20VISI%20CC-BY-NC-SA.doc#_ftnref2"><span lang="FR"><span lang="FR">[2]</span></span></a>
+<p><a name="number2">[2]</a>
 <span>De notatie van de VISI-interactiekaart is gebaseerd op het model van prof. Dietz. De notatie wijkt af van de &lsquo;Business Process Modeling Notation&rsquo; (BPMN, een standaard voor procesmodellering), enerzijds om interactie&shy;kaarten zo simpel mogelijk
  te houden en, anderzijds, omdat het concept &lsquo;transactie&rsquo; niet is gedefinieerd binnen BPMN.</span></p>
 </div>
 </div>
-</div><div class="ClearBoth"></div>
+</div>
