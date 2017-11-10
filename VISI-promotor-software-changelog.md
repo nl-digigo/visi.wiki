@@ -25,10 +25,10 @@ _List of known bugs_
 **Versie 0.61 d.d. 22 febr. 2012**
 
 _List of Fixes_
-‘version’ in URI aangepast in ‘namespace’ + afvangen URI == NULL.
+* ‘version’ in URI aangepast in ‘namespace’ + afvangen URI == NULL.
 
 _List of known bugs_
-In some rare cases schemas can loose there simple elements within complex elements completely (PLEASE SEND AN EXAMPLE RAAMWERK IF YOU FIND THIS ERROR)
+* In some rare cases schemas can loose there simple elements within complex elements completely (PLEASE SEND AN EXAMPLE RAAMWERK IF YOU FIND THIS ERROR)
 
 **Versie 0.6 d.d. 21 febr. 2012**
 
