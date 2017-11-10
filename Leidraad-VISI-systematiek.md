@@ -13,7 +13,7 @@
 
 [VISI-keurmerk](https://github.com/bimloket/visi/wiki/VISI-keurmerk)
 
-[Bijlagen]
+# Bijlagen
 
 [Doelstellingen, Grondbeginselen en Begrippenkader van VISI - uitgebreid]
 
