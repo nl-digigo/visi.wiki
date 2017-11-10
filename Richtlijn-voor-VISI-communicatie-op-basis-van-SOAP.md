@@ -101,7 +101,7 @@ http://www.w3.org/TR/soap12-mtom/</a></p>
 <p><strong>Architectuur:</strong></p>
 <p>&nbsp;</p>
 <p>Figuur 1 Architectuur</p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731802" alt="Figuur 1 Architectuur" width="776" height="547"></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Richtlijn%20voor%20VISI-communicatie%20op%20basis%20van%20SOAP_Figuur%201%20Architectuur.png" alt="Figuur 1 Architectuur" width="776" height="547"></p>
 <p><strong>Scenario</strong></p>
 <p>In dit geschetste scenario zijn de volgende objecten te vinden:</p>
 <p>-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Het Informatie Systeem (<strong>IS</strong>), dit is de applicatie die VISI berichten verwerkt en genereert en daarnaast de user interface is naar de eindgebruiker .</p>
@@ -284,7 +284,7 @@ http://www.w3.org/TR/soap12-mtom/</a></p>
  &lt;empty&gt;</p>
 <p>&nbsp;</p>
 <p>Figuur 2</p>
-<p>&nbsp;<img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731804" alt="Figuur 2" width="569" height="482"></p>
+<p>&nbsp;<img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Richtlijn%20voor%20VISI-communicatie%20op%20basis%20van%20SOAP_Figuur%202.png" alt="Figuur 2" width="569" height="482"></p>
 <p>De volgorde van berichtuitwisseling:&nbsp;</p>
 <p>&nbsp;</p>
 <p>1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Het VISI bericht wordt opgemaakt door het versturende IS op basis van het ontvangen bericht (in geval van een nieuwe transactie wordt de informatie uit het projectspecifieke bericht gehaald).<br>
