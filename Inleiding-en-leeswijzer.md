@@ -45,7 +45,7 @@
 <div><br>
 <hr size="1">
 <div>
-<p><h1>[1]</h1><span> De term
+<p><h3>[1]</h3><span> De term
 <em>&lsquo;VISI&rsquo;</em> is oorspronkelijk de afkorting van <em>&ldquo;Voorwaarden scheppen voor de Invoering van Standaar&shy;disatie van ICT in de bouw&rdquo;</em>. Het is uitgegroeid tot het acroniem voor het door de Nederlandse bouwsector geaccepteerd
  afsprakenstelsel voor de digitale uitwisseling van formele communicatie.</span></p>
 </div>
