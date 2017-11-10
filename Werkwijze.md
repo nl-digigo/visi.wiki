@@ -66,8 +66,7 @@ Onderstaande tabel biedt een inzicht op meer detail van de verschillende stappen
 |1 oktober |werkgroep | Publiceren van afgehandelde verbeterpunten tot Release Candidate 1|
 |31 maart |werkgroep | Uitwerken van verbeterpunten tot functionele specificaties, ontwerpen en technische oplossingen|
 |31 maart |werkgroep | Publiceren van afgehandelde verbeterpunten tot Release Candidate 2|
-|31 augustus |Software Leveranciers | Aanpassen end user software en raamwerk editor software overeenkomstig Release Candidate 2|
-| Terugkoppelen van bevindingen per verbeterpunt|
+|31 augustus |Software Leveranciers | Aanpassen end user software en raamwerk editor software overeenkomstig Release Candidate 2 - Terugkoppelen van bevindingen per verbeterpunt|
 |31 augustus |Adviseurs | Aanpassen raamwerk editor software overeenkomstig Release Candidate 2 - Terugkoppelen van bevindingen per verbeterpunt|
 |1 september |werkgroep | Samenstellen van advies aan Beheerder voor definitieve Versie|
 |30 september |Product Manager | Publiceren van formele Versie|
