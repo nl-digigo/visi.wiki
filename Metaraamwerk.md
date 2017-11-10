@@ -56,10 +56,10 @@ Omdat het voorstel voor een nieuw of gewijzigd raamwerk echter al unaniem was ge
 Indien het ingangsdatum-voorstel unaniem is geaccepteerd kan met dit bericht de ingangsdatum worden bevestigd. In het geval van een gewijzigd raamwerk zal de software transacties volgens het voorgaande raamwerk na de bevestigde ingangsdatum niet meer toestaan.</p>
 <h3>2.4. Meta-raamwerk in XML</h3>
 <p><span>Het meta-raamwerk is als volgt gedefinieerd in XML.</span></p>
-<p><a href="https://visi.codeplex.com/SourceControl/changeset/25442" style="font-size:10pt">meta-raamwerk</a></p>
+<p><a href="https://github.com/bimloket/visi/blob/master/metaproject/metaraamwerk.xml" style="font-size:10pt">meta-raamwerk</a></p>
 <h3>2.5. Meta-projectspecifiek bericht in XML</h3>
 <p><span>Het meta-projectspecifiek bericht is niet universeel, maar zal per partij/organisatie verschillen. Hieronder staat als voorbeeld het meta-projectspecifiek bericht van de test voor certificering.</span></p>
-<p><span><a href="https://visi.codeplex.com/SourceControl/changeset/25452">meta-projectspecifiek bericht</a></span></p>
+<p><span><a href="https://github.com/bimloket/visi/blob/master/metaproject/project_specifiek_bericht.xml">meta-projectspecifiek bericht</a></span></p>
 <h3>3. <span>Scenario voor het gebruik van meta-raamwerk en meta-projectspecifiek bericht</span></h3>
 <h3>3.1. Inleiding</h3>
 <p><span>Om de werking van het meta-raamwerk en meta-projectspecifiek bericht tussen de verschillende organisaties te verduidelijken is scenario uitgewerkt.</span></p>
