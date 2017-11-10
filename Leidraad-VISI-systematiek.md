@@ -8,7 +8,7 @@
 
 [Doelstellingen, grondbeginselen en begrippenkader van VISI](https://github.com/bimloket/visi/wiki/Doelstellingen,-grondbeginselen-en-begrippenkader-van-VISI)
 
-[Implementatie a.d.h.v. een voorbeeld]
+[Implementatie a.d.h.v. een voorbeeld](https://github.com/bimloket/visi/wiki/Implementatie-a.d.h.v.-een-voorbeeld)
 
 [VISI-keurmerk]
 
