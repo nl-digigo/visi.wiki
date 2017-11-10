@@ -10,7 +10,7 @@
  op Wikipedia en komt zelf met een antwoord/advies op de proppen. Om misverstanden tussen het bedienend personeel en de keuken te voorkomen, is afgesproken dat de ober bestellingen bij koks op een formele wijze plaatst. De kok die als eerste akkoord gaat met
  een bestelling, dient de bestelling uit te voeren. Als alle Koks de bestelling weigeren zal de klant door de ober worden medegedeeld dat de bestelling in de huidige vorm niet mogelijk is. De klant dient de bestelling dan opnieuw in te dienen bij de ober.
 </span></p>
-<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Interactiekaart%20Top%20Kok%20specialiteitenrestaurant.png alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Interactiekaart%20Top%20Kok%20specialiteitenrestaurant.png" alt=""></p>
 <p><em>Figuur 1 Interactiekaart Top Kok specialiteitenrestaurant.</em><em><span>&nbsp;</span></em></p>
 <p><span>In dit voorbeeld wordt de afhandeling van een bestelling vertaald in VISI-communicatie. De volgende rollen en transacties zijn nodig voor de afhandeling van de bestelling.</span></p>
 <p><em>Tabel </em><em>1&nbsp;</em><em>Rollen</em></p>
