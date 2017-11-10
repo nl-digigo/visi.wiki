@@ -1,21 +1,3 @@
-Skip to content
-This repository
-Search
-Pull requests
-Issues
-Marketplace
-Explore
- @JanaxLooij
- Sign out
- Watch 1
-  Star 0  Fork 0 bimloket/visi
- Code  Issues 1  Pull requests 0  Projects 1  Wiki  Insights  Settings
-Branch: master Find file Copy pathvisi/WIKI docs/Testscenario's.html
-6e0ff44  28 days ago
-@JanaxLooij JanaxLooij Rename Testscenario's.html to WIKI docs/Testscenario's.html
-1 contributor
-RawBlameHistory     
-520 lines (519 sloc)  31.1 KB
 <div class="wikidoc">
 <p>De figuren van onderstaande scenario's zijn opgesteld in Microsoft Visio 2003. Het bronbestand is:
 <a href="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenarios_vsd.zip">
