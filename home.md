@@ -11,7 +11,7 @@
 [Werkwijze](https://github.com/bimloket/visi/wiki/Werkwijze)
 
 # Leidraad
-[Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad&20VISI-systematiek)
+[Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad-VISI-systematiek)
 
 # Uitleg GitHub
 [Uitleg GitHub omgeving VISI](https://github.com/bimloket/visi/wiki/Uitleg-GitHub)
