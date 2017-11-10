@@ -50,12 +50,12 @@
  afsprakenstelsel voor de digitale uitwisseling van formele communicatie.</span></p>
 </div>
 <div>
-<p><h1>[2]</h1><span lang="FR">
+<p><h3>[2]</h3><span lang="FR">
 </span><span>&lsquo;Systematiek I&rsquo; heet nu &lsquo;Systematiek Deel 1; Raamwerken&rsquo; en &lsquo;Systematiek II&rsquo; heet nu &lsquo;Systematiek Deel 2; Berichten&rsquo;. Dit omdat is gebleken dat de vroegere benaming de suggestie gewekte dat Systematiek
  II de opvolger van Systematiek I zou zijn. Dat is niet het geval. Het zijn twee verschillende, elkaar aanvullende specificaties van de VISI-systematiek. Daarom zijn die benamingen vanaf nu gewijzigd in &lsquo;Deel 1&rsquo; en &lsquo;Deel 2&rsquo;.</span></p>
 </div>
 <div>
-<p><h1>[3]</h1><span lang="FR"> De formele specificatie hanteert alleen de Engelstalige
+<p><h3>[3]</h3><span lang="FR"> De formele specificatie hanteert alleen de Engelstalige
  benamingen. De Nederlandstalige benamingen worden alleen in toelichtingen gebruikt.</span></p>
 </div>
 </div>
