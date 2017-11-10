@@ -23,7 +23,7 @@
 <div><br>
 <hr size="1">
 <div>
-<p><a href="file:///C:/visi/_______VISI-svn-2013-04-16/VISI%201.3%20documentatie/VISI%20syst.1.3%20LEIDRAAD%20Hoofddocument%20CC-BY-NC-SA.doc#_ftnref1"><span lang="FR"><span lang="FR">[1]</span></span></a>
+<p><h1>[1]</h1>
 <span>De vaststelling van VISI als open standaard door het College Standaardisatie wordt verwacht in mei 2012.</span></p>
 </div>
 </div>
