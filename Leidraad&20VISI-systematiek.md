@@ -1,6 +1,6 @@
 [Versiebeheer](https://github.com/bimloket/visi/wiki/Versiebeheer)
 
-[Voorwoord]
+[Voorwoord](https://github.com/bimloket/visi/wiki/Voorwoord)
 
 [Inleiding en leeswijzer]
 
