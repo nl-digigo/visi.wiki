@@ -58,7 +58,7 @@ Een globaal tijdschema voor een jaarlijkse release ziet er als volgt uit.
 Onderstaande tabel biedt een inzicht op meer detail van de verschillende stappen binnen een Versie.
 
 | Gereed | Verantwoordelijk | Werkzaamheden, acties |
-|---|---|---|
+|---:|---|---|
 |1 april|Product Manager | Samenstellen van geprioriteerde lijst met verbeterpunten van Stakeholders voor komende Versie|
 |31 mei |werkgroep | Bespreken, opknippen, complexiteit bepalen van lijst met verbeterpunten - Actualiseren van lijst|
 |1 juni |Product Manager | Openbare consultatie Stakeholders over door te voeren verbeteringen|
