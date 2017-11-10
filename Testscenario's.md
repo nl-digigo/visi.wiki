@@ -18,7 +18,7 @@ RawBlameHistory
 520 lines (519 sloc)  31.1 KB
 <div class="wikidoc">
 <p>De figuren van onderstaande scenario's zijn opgesteld in Microsoft Visio 2003. Het bronbestand is:
-<a href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731985">
+<a href="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenarios_vsd.zip">
 Scenarios_vsd.zip</a></p>
 <h2>VISI-raamwerk</h2>
 <p><span style="font-size:10pt">Het raamwerk bevat vier transactietypen:</span></p>
@@ -27,7 +27,7 @@ Scenarios_vsd.zip</a></p>
 - t3_OpdrachtKok;<br>
 - t4_VraagKokAanKeukenhulp.</p>
 <p>En vier rollen: Klant, Ober, Kok en Keukenhulp.</p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=748581" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Raamwerkmetkeukenhulp.jpg" alt=""></p>
 <p>&nbsp;</p>
 <h2>&nbsp;</h2>
 <h2>Scenario 1</h2>
@@ -37,7 +37,7 @@ a) het starten van een transactie<br>
 b) het beantwoorden van een bericht<br>
 c) het gebruik van verschillende soorten gegevensvelden</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731881" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_1.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong></p>
 <ul>
@@ -79,7 +79,7 @@ Einde</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor a) het starten van een (sub)transactie en b) het terugkeren naar een (hoofd)transactie.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731883" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_2a_-_serie.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -102,7 +102,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor a) het starten van twee (sub)transactie en b) het terugkeren van 1 (sub)transactie naar de (hoofd)transactie.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731884" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_2c_-_parallel.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -124,7 +124,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor het starten van een bepaald type (sub)transactie, terugkeren naar de (hoofd)transactie, en weer starten van hetzelfde type (sub)transactie.</p>
 <p><strong>Figuur:</strong></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731886" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_3a_-_serie.gif" alt=""></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
 <br>
@@ -151,7 +151,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor het starten van een bepaald type (sub)transactie, terugkeren naar de (hoofd)transactie, meerdere berichten in de hoofdtransactie, en weer starten van hetzelfde type (sub)transactie.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731887" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_3b_-_serie.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -182,7 +182,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731888" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_4a_-_no_loop.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -205,7 +205,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731889" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_4b_-_loop.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -233,7 +233,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731890" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_4c_-_loop.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -266,7 +266,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions &amp; openSecondaryTransactionsAllowed.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731892" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_5a_-_serie.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -293,7 +293,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions &amp; openSecondaryTransactionsAllowed.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731893" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_5b_-_parallel_-_no_loop.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -322,7 +322,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions &amp; openSecondaryTransactionsAllowed.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731894" alt=""><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_5c_-_parallel_-_loop.gif" alt=""><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -362,7 +362,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor ElementConditions &amp; openSecondaryTransactionsAllowed.</p>
 <p><strong>Figuur:</strong></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731896" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_5d_-_parallel_-_loop.gif" alt=""></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
 <br>
@@ -401,7 +401,7 @@ Einde.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor een (hoofd)transactie met twee lagen van (sub)transacties.</p>
 <p><strong>Figuur:</strong></p>
-<p><strong><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=748588" alt="" width="1060" height="682"><br>
+<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_6A_drie_lagen_diep.jpg" alt="" width="1060" height="682"><br>
 </strong></p>
 <p><strong>Beschrijving:</strong><br>
 Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
@@ -481,7 +481,7 @@ Ter plekke kan een zip bestand worden aangemaakt.</p>
 <p><strong>Doel:</strong></p>
 <p>Testen op de functionaliteit voor het verplicht bijvoegen van een bijlage voor een berichttype (appendixMandatory).</p>
 <p><strong>Figuur:</strong></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=1561663" alt="Scenario 9 - bijlage verplicht" width="800" height="164"></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_9_-_bijlage_verplicht.gif" alt="Scenario 9 - bijlage verplicht" width="800" height="164"></p>
 <p><strong>Beschrijving:</strong></p>
 <p>Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
 <br>
