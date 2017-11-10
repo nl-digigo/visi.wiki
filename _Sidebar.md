@@ -1,9 +1,9 @@
-**RELEASES**
-* [1.4 - 20140930]
-* [1.3 - 20110819]
-* [1.2 - 20071218]
+**RELEASED**
+* [1.4 - 20140930](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/LEIDRAAD-VISI-systematiek-versie-1-4-compleet-CC-BY-NC-SA.zip)
+* [1.3 - 20110819](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.3-20110819.zip)
+* [1.2 - 20071218](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.2-20071218.zip)
 
-**DOCUMENTATION**
+**IN PROGRESS**
 * [1.6 - 20160930](https://github.com/bimloket/visi/wiki)
 
 **Functional specification Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
