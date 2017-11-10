@@ -26,4 +26,4 @@
 
 [Testscenario - archiveren en weer activeren van projecten](https://github.com/bimloket/visi/wiki/Testscenario---archiveren-en-weer-activeren-van-projecten)
 
-[Testchecklist/-formulier]
+[Testchecklist/-formulier](https://github.com/bimloket/visi/wiki/VISI-Keurmerk-Test)
