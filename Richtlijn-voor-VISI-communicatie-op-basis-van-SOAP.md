@@ -10,7 +10,7 @@
 <p>De voorliggende richtlijn is een licht aangepaste versie (1.2) van de eerste versie (1.0). Wijzigingen ten opzichte van versie 1.1 zijn geel gemarkeerd. In&nbsp;versie 1.6 is&nbsp;de grootte van bijlagen 10Gb aangepast naar 10 GB.&nbsp;</p>
 <p>&nbsp;</p>
 <p>De maximale grootte van een VISI-bericht (inclusief attachments) is 10&nbsp;GB. Deze oplossing is gebaseerd op de MTOM-SOAP
-<a href="ftn1">
+<a href="https://github.com/bimloket/visi/wiki/Richtlijn-voor-VISI-communicatie-op-basis-van-SOAP/#ftn1">
 <sup><sup>[1]</sup></sup></a> implementatie van XOP (XML-binary Optimized Packaging) Zie ook:
 <a href="http://www.w3.org/TR/soap12-mtom/">http://www.w3.org/TR/soap12-mtom/</a>. Dit wordt voor verdere optimalisatie gecombineerd met &lsquo;chunking&rsquo;, een methode om bestanden in kleine stukken te versturen en vervolgens weer samen te voegen.<br>
 Tot versie 1.2 was de maximale&nbsp;berichtgrootte 24MB, tot versie 1.6 was de maximale berichtgrootte 120MB.</p>
@@ -498,7 +498,7 @@ http://www.w3.org/TR/soap12-mtom/</a></p>
 <div><br>
 <hr size="1">
 <div>
-<p><a href="_ftn1"><sup><sup>[1]</sup></sup></a> MTOM staat voor &lsquo;Message
+<p><a href="https://github.com/bimloket/visi/wiki/Richtlijn-voor-VISI-communicatie-op-basis-van-SOAP/ftn1"><sup><sup>[1]</sup></sup></a> MTOM staat voor &lsquo;Message
  Transmission Optimization Mechanism&rsquo;. Dit is een W3C-standaardmethode om op effici&euml;nte wijze binaire data naar en van webservices te versturen. Het maakt gebruik van XML-binary Optimized Packaging (XOP) om binaire data over te brengen en is bedoeld
  om zowel MIME- als DIME-bijlagen te vervangen (MIME staat voor &lsquo;Multipurpose Internet Mail Extensions&rsquo;, een internetstandaard voor e-mail die de structuur en codering van e-mailberichten vastlegt. DIME staat voor &lsquo;Direct Internet Message
  Encapsulation).</p>
