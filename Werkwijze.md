@@ -1,6 +1,6 @@
-Werkwijze VISI Standaard
+# Werkwijze VISI Standaard
 
-Inleiding
+## Inleiding
 In de afgelopen jaren heeft de VISI Standaard zich ontwikkeld tot een volwassen, operationele Open Standaard. Daarbij hoort een vraag gestuurde aanpak voor de doorontwikkeling, het beheer en het onderhoud. Deze aanpak is vanaf 2009 ingevoerd overeenkomstig het BOMOS model. De Product Manager van de VISI Standaard bewaakt deze vraag gestuurde aanpak.
 
 
@@ -10,7 +10,7 @@ Door de Stakeholders gemelde verbeterpunten aan de VISI Standaard worden verzame
 De Stakeholders bestaan uit vertegenwoordigers van organisaties die de VISI Standaard vol overtuiging toepassen, organisaties die op VISI gebaseerde producten en diensten leveren (m.a.w. advies / consultancy, software). De groep van Stakeholders opereert niet-sector gebonden, en zorgt voor uitwisseling van kennis tussen de verschillende stakeholders van de VISI Standaard. De groep van Stakeholders kanaliseert wensen en behoeften van alle stakeholders, die uiteindelijk gebundeld worden neergelegd bij de Product Manager. 
 
 
-Proces
+## Proces
 Voor de totstandkoming van een nieuwe Versie van de VISI Standaard zijn de volgende stappen afgesproken:
 De Product Manager verzamelt en registreert verbeterpunten van Stakeholders (Adviseurs, Gebruikers, Software Leveranciers) in een centraal en openbaar overzicht.
 Stakeholders kunnen verbeterpunten rechtstreeks melden bij de Product Manager.
@@ -33,7 +33,7 @@ De Product Manager stelt de formele Versie vast, en koppelt de inhoud van de for
 Voor bovenstaand proces geldt het principe van timeboxing. Er zijn vaste opleverdata, die jaarlijks terugkomen.
 
 
-Beheer, ontwikkeling en documentatie
+## Beheer, ontwikkeling en documentatie
 De werkgroep draagt bij aan de bouwbrede ontwikkeling van de VISI-systematiek en zorgt voor de aansluiting van de systematiek op de wensen van de Stakeholders. Stakeholders kunnen doorlopend hun wensen en behoeften kenbaar maken. 
 
 De taken van de werkgroep zijn niet-sector-gebonden en bestaan uit:
@@ -50,7 +50,7 @@ Alle verbeterpunten worden bijgehouden in een centrale, publiekelijk toegankelij
 De werkomgeving biedt per Versie inzicht in de verbeterpunten, functionele en technische documentatie (o.a. leidraad, wiki), en bronbestanden (exp, xsd).
 
 
-Planning
+## Planning
 Een globaal tijdschema voor een jaarlijkse release ziet er als volgt uit.
 
 
@@ -58,6 +58,7 @@ Een globaal tijdschema voor een jaarlijkse release ziet er als volgt uit.
 Onderstaande tabel biedt een inzicht op meer detail van de verschillende stappen binnen een Versie.
 
 Gereed Verantwoordelijk Werkzaamheden, acties
+
 1 april Product Manager - Samenstellen van geprioriteerde lijst met verbeterpunten van Stakeholders voor komende Versie
 31 mei werkgroep - Bespreken, opknippen, complexiteit bepalen van lijst met verbeterpunten
 - Actualiseren van lijst
