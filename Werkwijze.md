@@ -28,7 +28,7 @@ Voor de totstandkoming van een nieuwe Versie van de VISI Standaard zijn de volge
 * De werkgroep bespreekt de bevindingen en adviseert de Product Manager welke verbeterpunten opgenomen kunnen worden in de formele Versie.
 * De Product Manager stelt de formele Versie vast, en koppelt de inhoud van de formele Versie terug aan de Stakeholders.
 
-
+![Release Cyclus](https://github.com/bimloket/visi/blob/master/WIKI%20docs/Werkwijze_release-cycle.png)
 
 Voor bovenstaand proces geldt het principe van timeboxing. Er zijn vaste opleverdata, die jaarlijks terugkomen.
 
