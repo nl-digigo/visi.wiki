@@ -8,7 +8,7 @@
 
 [Beheerstructuur](https://github.com/bimloket/visi/wiki/Beheerstructuur)
 
-[Werkwijze]
+[Werkwijze](https://github.com/bimloket/visi/wiki/Werkwijze)
 
 # Leidraad
 [Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad&20VISI-systematiek)
