@@ -6,7 +6,7 @@
 
 [Motivatie Productmanager](https://github.com/bimloket/visi/wiki/Motivatie-Productmanager)
 
-[Beheerstructuur]
+[Beheerstructuur](https://github.com/bimloket/visi/wiki/Beheerstructuur)
 
 [Werkwijze]
 
