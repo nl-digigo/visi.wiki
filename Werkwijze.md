@@ -3,7 +3,7 @@
 ## Inleiding
 In de afgelopen jaren heeft de VISI Standaard zich ontwikkeld tot een volwassen, operationele Open Standaard. Daarbij hoort een vraag gestuurde aanpak voor de doorontwikkeling, het beheer en het onderhoud. Deze aanpak is vanaf 2009 ingevoerd overeenkomstig het BOMOS model. De Product Manager van de VISI Standaard bewaakt deze vraag gestuurde aanpak.
 
-
+![Rolverdeling](https://github.com/bimloket/visi/blob/master/WIKI%20docs/Werkwijze_werkwijze-rollen.png)
 
 Door de Stakeholders gemelde verbeterpunten aan de VISI Standaard worden verzameld door de Product Manager. In samenspraak met de Stakeholders stelt de Product Manager een subset samen van de gemelde verbeterpunten. Deze subset wordt door een werkgroep (Technische Commissie) uitgewerkt tot een nieuwe versie van de VISI Standaard. Voor deze werkgroep geldt een om niet deelname door deskundigen van de VISI Standaard (o.a. van VISI-gecertificeerde softwareleveranciers en adviesbureaus). De Product Manager faciliteert de werkgroep.
 
