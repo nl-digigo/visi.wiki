@@ -1,12 +1,12 @@
 **RELEASED**
-* [1.4 - 20140930](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/LEIDRAAD-VISI-systematiek-versie-1-4-compleet-CC-BY-NC-SA.zip)
-* [1.3 - 20110819](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.3-20110819.zip)
-* [1.2 - 20071218](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.2-20071218.zip)
+* [version 1.4 - 20140930](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/LEIDRAAD-VISI-systematiek-versie-1-4-compleet-CC-BY-NC-SA.zip)
+* [version 1.3 - 20110819](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.3-20110819.zip)
+* [version 1.2 - 20071218](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.2-20071218.zip)
 
 **IN PROGRESS**
-* [1.6 - 20160930](https://github.com/bimloket/visi/wiki)
+* [version 1.6 - 20160930](https://github.com/bimloket/visi/wiki)
 
-**Functional specification Implementation of complete DEMO transaction pattern (with VISI Standaard version 1.6)**
+**IN PROGRESS - Functional Specification of DEMO transaction pattern (with version 1.6)**
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
 * [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
 * [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
