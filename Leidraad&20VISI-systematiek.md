@@ -2,7 +2,7 @@
 
 [Voorwoord](https://github.com/bimloket/visi/wiki/Voorwoord)
 
-[Inleiding en leeswijzer]
+[Inleiding en leeswijzer](https://github.com/bimloket/visi/wiki/Inleiding-en-leeswijzer)
 
 [De belangrijkste wijzigingen in de VISI-systematiek]
 
