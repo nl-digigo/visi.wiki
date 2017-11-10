@@ -4,9 +4,10 @@
 * [version 1.2 - 20071218](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.2-20071218.zip)
 
 **IN PROGRESS**
-* [version 1.6 - 20160930](https://github.com/bimloket/visi/wiki)
+* [version 1.6 - 20160930](https://github.com/bimloket/visi/labels/1.6%20-%2020160331)
+* [DEMO transaction pattern (with version 1.6)](https://github.com/bimloket/visi/issues/60)
 
-**IN PROGRESS - Functional Specification of DEMO transaction pattern (with version 1.6)**
+**Functional Specification of DEMO transaction pattern (with version 1.6)**
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
 * [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
 * [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
