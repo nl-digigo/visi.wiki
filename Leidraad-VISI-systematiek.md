@@ -10,7 +10,7 @@
 
 [Implementatie a.d.h.v. een voorbeeld](https://github.com/bimloket/visi/wiki/Implementatie-a.d.h.v.-een-voorbeeld)
 
-[VISI-keurmerk]
+[VISI-keurmerk](https://github.com/bimloket/visi/wiki/VISI-keurmerk)
 
 [Bijlagen]
 
