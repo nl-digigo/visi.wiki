@@ -65,7 +65,7 @@ rolverdeling</em>. Partijen kunnen bijvoorbeeld de rol van &lsquo;initiatiefneme
  dezelfde partij bovendien verschillende rollen vervullen.</span></p>
 <p><span>Op basis van de rolverdeling tussen partijen kunnen zo taken en verantwoordelijkheden worden verdeeld. Voorbeelden van rollen zijn &lsquo;opdrachtgevende&rsquo; en &lsquo;bouwende&rsquo;. Hiermee wordt dan de partij bedoeld die de specifieke taak heeft
  van, in dit geval, het &lsquo;opdrachtgeven&rsquo; of &lsquo;bouwen&rsquo;.</span></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731810" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_rollen.png" alt=""></p>
 <p><span>Figuur 1. Een partij kan verschillende rollen vervullen in een bouwproject</span><span>&nbsp;</span></p>
 <p><strong><em><span>Samenvattend</span></em></strong></p>
 <ul>
@@ -77,9 +77,9 @@ rolverdeling</em>. Partijen kunnen bijvoorbeeld de rol van &lsquo;initiatiefneme
 </li><li><span>Aan rollen worden verantwoordelijkheden en bevoegdheden toegekend.</span>
 </li></ul>
 <h3>1.2.2&nbsp; Transactie</h3>
-<p><span>Wanneer twee partijen met elkaar overeenkomen dat er werk moet worden gedaan, of dat er iets anders moet gebeuren, is er sprake van een &lsquo;transactie&rsquo;. Elke transacti</span><span>e kent een
+<p><span>Wanneer twee partijen met elkaar overeenkomen dat er werk moet worden gedaan, of dat er iets anders moet gebeuren, is er sprake van een &lsquo;transactie&rsquo;. Elke transactie kent een
 <em>initiator</em> (de rol die de transactie start) en een <em>executor</em> (de rol die de transactie uitvoert). Figuur 2 laat een transactie zien. De pijl loopt altijd van de initiator naar de executor.</span></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731816" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Doelstellingen%2C%20Grondbeginselen%20en%20Begrippenkader%20van%20VISI%20-%20uitgebreid_Bij%20een%20transactie%20zijn%20altijd%20twee%20rollen%20betrokken%20nooit%20meer%2C%20nooit%20minder.png" alt=""></p>
 <p><span>Figuur 2. Bij een transactie zijn altijd twee rollen betrokken: nooit meer, nooit minder</span><span>&nbsp;</span></p>
 <p><span>Als voorbeeld kan dienen de situatie waarbij een gemeente aan een ingenieursbureau vraagt een viaduct te ontwerpen. De gemeente vervult hierbij de rol van opdrachtgevende en is initiator van de transactie; zij start immers de transactie . Het ingenieursbureau
  bekleedt de rol van ontwerpende; het voert de transactie uit, en is dus executor.</span></p>
