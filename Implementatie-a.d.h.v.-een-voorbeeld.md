@@ -104,13 +104,13 @@
 </tbody>
 </table>
 <p><strong style="font-size:10pt"><em>Communicatie</em></strong></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731796" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Transactieschema%20T1%20Opname%20bestelling.png" alt=""></p>
 <p><em>Figuur 2 Transactieschema T1: Opname bestelling.</em></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731797" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Transactieschema%20T2%20Vraag%20ober%20aan%20kok.png" alt=""></p>
 <p><em>Figuur 3 Transactieschema T2: Vraag ober aan kok.</em></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731798" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Transactieschema%20T3%20Opdracht%20aan%20kok.png" alt=""></p>
 <p><em>Figuur 4 Transactieschema T3: Opdracht aan kok.</em></p>
-<p><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=visi&DownloadId=731799" alt=""></p>
+<p><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Implementatie%20a.d.h.v.%20een%20voorbeeld_Transactieschema%20T4%20Vraag%20kok%20aan%20keukenhulp.png" alt=""></p>
 <p><em>Figuur 5 Transactieschema T4: Vraag kok aan keukenhulp.</em></p>
 <p>&nbsp;</p>
 <p><span>Op basis van de bovenstaande rollen en transacties kan de communicatie als volgt verlopen:</span></p>
