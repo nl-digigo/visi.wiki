@@ -14,7 +14,5 @@ Dat betekent de volgende vragen/opmerkingen aan de gebruikerscommissie:
 Gaarne antwoord van de gebruikerscommissie.
 
 Namens de VISI-expertcommissie
-
 Niek Pluijmert (voorzitter)
-
 Ede, 12 januari 2018
