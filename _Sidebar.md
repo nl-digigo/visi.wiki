@@ -11,6 +11,7 @@
 * [Introduction](https://github.com/bimloket/visi/wiki/Introduction)
 * [DEMO transaction pattern](https://github.com/bimloket/visi/wiki/DEMO-transaction-pattern)
 * [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
+* [3.1 Introduction](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework#31-inleiding)
 * [3.2 State of a transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-happy-flow-in-een-VISI-raamwerk#32-demo-happy-flow-vastleggen-in-een-visi-raamwerk)
 * [3.3 Revokes in a transaction-tree](https://github.com/bimloket/visi/wiki/3.3-DEMO-Herroepingen-vastleggen-in-een-VISI-raamwerk#33-demo-herroepingen-vastleggen-in-een-visi-raamwerk)
 * [Crossing messages and order of events](https://github.com/bimloket/visi/wiki/Definition-of-Framework#3213kruisende-berichten-en-volgorde-van-gebeurtenissen)
