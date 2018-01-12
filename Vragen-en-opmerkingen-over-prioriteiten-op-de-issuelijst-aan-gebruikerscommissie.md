@@ -12,3 +12,7 @@ Dat betekent de volgende vragen/opmerkingen aan de gebruikerscommissie:
 *	De expertcommissie wil het graag mogelijk maken dat VISI ook het DEMO transactiepatroon volledig ondersteunt en geeft daar zelf hoge prioriteit aan.
 
 Gaarne antwoord van de gebruikerscommissie.
+
+Namens de VISI-expertcommissie
+Niek Pluijmert (voorzitter)
+Ede, 12 januari 2018
