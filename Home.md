@@ -10,6 +10,8 @@
 
 [Werkwijze](https://github.com/bimloket/visi/wiki/Werkwijze)
 
+N.B. Nieuw issue aanmaken op basis van [template](https://github.com/bimloket/visi/blob/master/issue_template.md)
+
 # Leidraad
 [Leidraad VISI-systematiek](https://github.com/bimloket/visi/wiki/Leidraad-VISI-systematiek)
 
