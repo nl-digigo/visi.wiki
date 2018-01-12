@@ -9,6 +9,6 @@ De softwareleveranciers hebben aangegeven dat zij vanwege commerciële overwegin
 Dat betekent de volgende vragen/opmerkingen aan de gebruikerscommissie:
 *	Geef per onderwerp op de lijst _Mogelijke onderwerpen_ aan wat de rationale is voor het onderwerp volgens het aangeleverde standaardformulier;
 *	Voor nieuwe onderwerpen altijd het standaardformulier invullen;
-*	De expertcommissie wil het graag mogelijk maken dat VISI ook het DEMO transactiepatroon volledig ondersteunt en geeft dat zelf hoge prioriteit aan.
+*	De expertcommissie wil het graag mogelijk maken dat VISI ook het DEMO transactiepatroon volledig ondersteunt en geeft daar zelf hoge prioriteit aan.
 
 Gaarne antwoord van de gebruikerscommissie.
