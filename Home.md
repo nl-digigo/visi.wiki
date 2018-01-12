@@ -1,4 +1,5 @@
 # Beheerorganisatie
+[vragen aan gebruikerscommissie](https://github.com/bimloket/visi/wiki/Vragen-en-opmerkingen-over-prioriteiten-op-de-issuelijst-aan-gebruikerscommissie)
 
 [Functieprofiel Productmanager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 
