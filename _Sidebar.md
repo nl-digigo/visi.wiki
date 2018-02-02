@@ -15,7 +15,7 @@
 * [3.2 State of a transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-transaction-with-open-standard-VISI)
 * [3.3 Revokes in a transaction tree](https://github.com/bimloket/visi/wiki/3.3-DEMO-Herroepingen-vastleggen-in-een-VISI-raamwerk#33-demo-herroepingen-vastleggen-in-een-visi-raamwerk)
 * [3.4 Crossing messages and order of events](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-messages-and-order-of-events#34-crossing-messages-and-order-of-events)
-* [Delegation en mandating](https://github.com/bimloket/visi/wiki/delegatie-en-mandatering)
+* [Delegation en mandating](https://github.com/bimloket/visi/wiki/delegation-and-mandating)
 * [Data Model](https://github.com/bimloket/visi/wiki/Data-Model)
 * [Getting started with DEMO transaction pattern](https://github.com/bimloket/visi/wiki/Getting-started-with-DEMO-transaction-pattern)
 * [Bijlage A Translate VISI to DST method](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST-method)
