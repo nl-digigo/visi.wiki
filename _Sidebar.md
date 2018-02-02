@@ -17,6 +17,7 @@
 * [3.4 Crossing messages and order of events](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-messages-and-order-of-events#34-crossing-messages-and-order-of-events)
 * [Delegation en mandating](https://github.com/bimloket/visi/wiki/delegation-and-mandating)
 * [Data Model](https://github.com/bimloket/visi/wiki/Data-Model)
+* [Roadmap/Wish list](https://github.com/bimloket/visi/wiki/Roadmap)
 * [Getting started with DEMO transaction pattern](https://github.com/bimloket/visi/wiki/Getting-started-with-DEMO-transaction-pattern)
 * [Bijlage A Translate VISI to DST method](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST-method)
 * [Bijlage B Translate VISI to DST example](https://github.com/bimloket/visi/wiki/Bijlage-B---Translate-VISI-to-DST-example)
