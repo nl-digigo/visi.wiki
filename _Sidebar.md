@@ -13,7 +13,7 @@
 * [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
 * [3.1 Overview](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework#31-overview)
 * [3.2 State of a transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-transaction-with-open-standard-VISI)
-* [3.3 Revokes in a transaction tree](https://github.com/bimloket/visi/wiki/3.3-DEMO-Herroepingen-vastleggen-in-een-VISI-raamwerk#33-demo-herroepingen-vastleggen-in-een-visi-raamwerk)
+* [3.3 Revokes in a transaction tree](https://github.com/bimloket/visi/wiki/3.3-Revokes-in-a-transaction-tree)
 * [3.4 Crossing messages and order of events](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-messages-and-order-of-events#34-crossing-messages-and-order-of-events)
 * [Delegation en mandating](https://github.com/bimloket/visi/wiki/delegation-and-mandating)
 * [Data Model](https://github.com/bimloket/visi/wiki/Data-Model)
