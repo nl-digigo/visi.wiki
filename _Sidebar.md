@@ -15,7 +15,7 @@
 * [3.2 State of a Transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-transaction-with-open-standard-VISI)
 * [3.3 Revokes in a Transaction Tree](https://github.com/bimloket/visi/wiki/3.3-Revokes-in-a-transaction-tree)
 * [3.4 Crossing Messages (and order of events)](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-Messages-%28and-order-of-events%29/)
-* [4. Getting started with DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/Getting-started-with-DEMO-transaction-pattern)
+* [4. Getting started with DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/4.-Getting-started-with-DEMO-Transaction-Pattern)
 * [Appendix A Translate VISI to DST method](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST-method)
 * [Appendix B Translate VISI to DST example](https://github.com/bimloket/visi/wiki/Bijlage-B---Translate-VISI-to-DST-example)
 
