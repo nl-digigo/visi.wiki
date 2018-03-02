@@ -1,21 +1,21 @@
-Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die DEMO gebaseerd zijn. Er zijn 2 sets met regels, 1 set met regels waarbij wordt uitgegaan van passive berichten en 1 set met regels waarbij er geen passive berichten zijn omdat deze berichten niet in het raamwerk aanwezig zijn.
+Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die DEMO gebaseerd zijn. Er zijn 2 sets met regels, 1 set met regels waarbij wordt uitgegaan van een raamwerk met passive berichten en 1 set met regels voor raamwerken waarin er geen passive berichten zijn, omdat deze berichten niet in het raamwerk aanwezig zijn.
 
 ## uitgangspunten: 
-* een MITT bevat geen (startbericht), een of meer MITTPrevious
+* een MITT bevat geen (startbericht), een of meer MITT.previous
 * check alle MITT's
 
 ## 1. Met passive berichten
-* bekijk per MITT iedere MITTPrevious regel
-* controleer of alle typen van de MITT (request, decline etc) aanwezig zijn
-* kijk of alle volgende regels waar zijn
-* Als de MITT = Request en MITTPrevious = Decline
-* Als de MITT = Decline en MITTPrevious = Request
-* Als de MITT = Quit en MITTPrevious = Decline
-* Als de MITT = Promise en MITTPrevious = Request
-* Als de MITT = State en MITTPrevious = Promise
-* Als de MITT = Reject en MITTPrevious = State
-* Als de MITT = Stop en MITTPrevious = Reject
-* Als de MITT = Accept en MITTPrevious = State
+* controleer of per TransactionType of alle statussen (Request, Decline, etc) aanwezig zijn
+* controleer per MessageInTransactionType (MITT) of iedere MITT.previous een correcte waarde heeft
+* * doe dit door te controleren of beide voorwaarden per regel waar zijn of beide voorwaarden per regel onwaar zijn
+* * MITT = Request en MITT.previous = Decline
+* * MITT = Decline en MITT.previous = Request
+* * MITT = Quit en MITT.previous = Decline
+* * MITT = Promise en MITT.previous = Request
+* * MITT = State en MITT.previous = Promise
+* * MITT = Reject en MITT.previous = State
+* * MITT = Stop en MITT.previous = Reject
+* * MITT = Accept en MITT.previous = State
 
 ### regels om de Passive MITT's te controleren:
 * Er moet altijd minimaal 1 Active bericht zijn
