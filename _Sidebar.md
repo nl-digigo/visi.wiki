@@ -18,6 +18,7 @@
 * [4. Getting started with DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/4.-Getting-started-with-DEMO-Transaction-Pattern)
 * [Appendix A Translate VISI to DST method](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST-method)
 * [Appendix B Translate VISI to DST example](https://github.com/bimloket/visi/wiki/Bijlage-B---Translate-VISI-to-DST-example)
+* [Appendix C Validating a framework](https://github.com/bimloket/visi/wiki/Bijlage-C-Valideren-van-raamwerken)
 
 **Product Backlog of DEMO transaction pattern (with version 1.6)**
 * [Roadmap/Wish list](https://github.com/bimloket/visi/wiki/Roadmap)
