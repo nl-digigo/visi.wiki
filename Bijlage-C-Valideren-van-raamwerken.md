@@ -1,7 +1,7 @@
 Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die DEMO gebaseerd zijn. Er zijn 2 sets met regels, 1 set met regels waarbij wordt uitgegaan van passive berichten en 1 set met regels waarbij er geen passive berichten zijn omdat deze berichten niet in het raamwerk aanwezig zijn.
 
 ## uitgangspunten: 
-* een MITT bevat een of meer MITTPrevious
+* een MITT bevat geen (startbericht), een of meer MITTPrevious
 * check alle MITT's
 
 ## 1. Met passive berichten
