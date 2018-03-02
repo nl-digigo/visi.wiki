@@ -5,7 +5,7 @@ Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die 
 * check alle MITT's
 
 ## 1. Met passive berichten
-* controleer of per TransactionType of alle statussen (Request, Decline, etc) aanwezig zijn
+* controleer per TransactionType of alle statussen (Request, Decline, etc) aanwezig zijn
 * controleer per MessageInTransactionType (MITT) of iedere MITT.previous een correcte waarde heeft
 * * doe dit door te controleren of beide voorwaarden per regel waar zijn of beide voorwaarden per regel onwaar zijn
 * * MITT = Request en MITT.previous = Decline
