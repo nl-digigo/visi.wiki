@@ -18,13 +18,14 @@ Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die 
 * Als de MITT = Accept en MITTPrevious = State
 
 ### regels om de Passive MITT's te controleren:
-* Als de MITT = Quit dan moet de MITT van Decline Passive zijn
-* Als de MITT = Request en de Request heeft geen MITTPrevious binnen hetzelfde TransactieType dan moet de de MITT van Decline Passive zijn
+* Er moet altijd minimaal 1 actie bericht zijn
+
+* Als de MITT = Request passive is en de Request heeft geen MITTPrevious binnen hetzelfde TransactieType dan moet de de MITT van Decline Passive zijn
 * Als de MITT = Decline en MITTPrevious = Request en de Request heeft geen MITTPrevious binnen hetzelfde TransactieType dan moet de de MITT van Request Passive zijn
 
-* Als de MITT = Stop dan moet de MITT van Request Passive zijn
 * Als de MITT = State en de State als MITTPrevious niet Promise dan moet de de MITT van Reject Passive zijn
 * Als de MITT = Reject en MITTPrevious = State en de State heeft als MITTPrevious niet Promise dan moet de de MITT van Reject Passive zijn
+![alle berichten op passive](https://github.com/bimloket/visi/raw/master/WIKI%20docs/DEMO_passive_flow.jpg)
 
 ## 2. Zonder Passive berichten
 * bekijk per MITT iedere MITTPrevious regel
@@ -39,3 +40,5 @@ Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die 
 * Als de MITT = Reject en MITTPrevious = State
 * Als de MITT = Stop en MITTPrevious = Reject
 * Als de MITT = Accept en MITTPrevious = State
+
+![Alleen actieve berichten](https://raw.githubusercontent.com/bimloket/visi/6c8164ade647d5742a88f574f9ede2f7c90af3fa/WIKI%20docs/Verkort%20transactiepatroon%20zonder%20passive%20berichten.png)
