@@ -9,13 +9,13 @@
 
 **Functional Specification of DEMO transaction pattern (with version 1.6)**
 * [1. Introduction](https://github.com/bimloket/visi/wiki/1.-Introduction)
-* [2. DEMO transaction pattern](https://github.com/bimloket/visi/wiki/2.-DEMO-transaction-pattern)
-* [3. Definition of a framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
+* [2. DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/2.-DEMO-transaction-pattern)
+* [3. Definition of a Framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
 * [3.1 Overview](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework#31-overview)
-* [3.2 State of a transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-transaction-with-open-standard-VISI)
-* [3.3 Revokes in a transaction tree](https://github.com/bimloket/visi/wiki/3.3-Revokes-in-a-transaction-tree)
-* [3.4 Crossing messages and order of events](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-messages-and-order-of-events#34-crossing-messages-and-order-of-events)
-* [4. Getting started with DEMO transaction pattern](https://github.com/bimloket/visi/wiki/Getting-started-with-DEMO-transaction-pattern)
+* [3.2 State of a Transaction](https://github.com/bimloket/visi/wiki/3.2-DEMO-transaction-with-open-standard-VISI)
+* [3.3 Revokes in a Transaction Tree](https://github.com/bimloket/visi/wiki/3.3-Revokes-in-a-transaction-tree)
+* [3.4 Crossing Messages (and order of events)](https://github.com/bimloket/visi/wiki/3.4-DEMO-Crossing-messages-and-order-of-events#34-crossing-messages-and-order-of-events)
+* [4. Getting started with DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/Getting-started-with-DEMO-transaction-pattern)
 * [Appendix A Translate VISI to DST method](https://github.com/bimloket/visi/wiki/Bijlage-A---Translate-VISI-to-DST-method)
 * [Appendix B Translate VISI to DST example](https://github.com/bimloket/visi/wiki/Bijlage-B---Translate-VISI-to-DST-example)
 
