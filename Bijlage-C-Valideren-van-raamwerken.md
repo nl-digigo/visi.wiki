@@ -25,7 +25,7 @@ Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die 
 
 * Als de MITT = State en de State als MITTPrevious niet Promise dan moet de de MITT van Reject Passive zijn
 * Als de MITT = Reject en MITTPrevious = State en de State heeft als MITTPrevious niet Promise dan moet de de MITT van Reject Passive zijn
-![alle berichten op passive](https://github.com/bimloket/visi/raw/master/WIKI%20docs/DEMO_passive_flow.jpg)
+![Verkort transactiepatroon met passive berichten](https://github.com/bimloket/visi/blob/master/WIKI%20docs/Verkort_transactiepatroon_met_passive_berichten.png?raw=true)
 
 ## 2. Zonder Passive berichten
 * bekijk per MITT iedere MITTPrevious regel
