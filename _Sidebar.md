@@ -7,7 +7,7 @@
 * [version 1.6 - 20160930](https://github.com/bimloket/visi/labels/1.6%20-%2020160331)
 * [DEMO transaction pattern (with version 1.6)](https://github.com/bimloket/visi/issues/60)
 
-**Functional Specification of DEMO transaction pattern (with version 1.6)**
+**Functional Specification of DEMO Transaction Pattern (with version 1.6)**
 * [1. Introduction](https://github.com/bimloket/visi/wiki/1.-Introduction)
 * [2. DEMO Transaction Pattern](https://github.com/bimloket/visi/wiki/2.-DEMO-transaction-pattern)
 * [3. Definition of a Framework](https://github.com/bimloket/visi/wiki/3.-Definition-of-Framework)
