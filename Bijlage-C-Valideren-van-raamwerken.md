@@ -19,8 +19,8 @@ Deze bijlage bevat een aantal voorstellen voor het valideren van raamwerken die 
 
 ### regels om de Passive MITT's te controleren:
 * Als de MITT = Quit dan moet de MITT van Decline Passive zijn
-* Als de MITT = Request en de Request heeft geen MITTPrevious dan moet de de MITT van Decline Passive zijn
-* Als de MITT = Decline en MITTPrevious = Request en de Request heeft geen MITTPrevious dan moet de de MITT van Request Passive zijn
+* Als de MITT = Request en de Request heeft geen MITTPrevious binnen hetzelfde TransactieType dan moet de de MITT van Decline Passive zijn
+* Als de MITT = Decline en MITTPrevious = Request en de Request heeft geen MITTPrevious binnen hetzelfde TransactieType dan moet de de MITT van Request Passive zijn
 
 * Als de MITT = Stop dan moet de MITT van Request Passive zijn
 * Als de MITT = State en de State als MITTPrevious niet Promise dan moet de de MITT van Reject Passive zijn
