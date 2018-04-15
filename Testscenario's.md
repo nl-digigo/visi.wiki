@@ -57,28 +57,6 @@ c) het gebruik van verschillende soorten gegevensvelden</p>
 </li><li>Klant K beantwoordt de vraag met Nee.&nbsp; </li></ul>
 <p><br>
 Einde</p>
-<h2>Scenario 2</h2>
-<p><strong>Doel:</strong></p>
-<p>Testen op de functionaliteit voor a) het starten van een (sub)transactie en b) het terugkeren naar een (hoofd)transactie.</p>
-<p><strong>Figuur:</strong></p>
-<p><strong><img src="https://github.com/bimloket/visi/blob/master/WIKI%20docs/Testscenario's_Scenario_2c_-_parallel.gif" alt=""><br>
-</strong></p>
-<p><strong>Beschrijving:</strong><br>
-Ober A vraagt aan Klant K of hij/zij de kaart wil zien. Klant K beantwoordt de vraag met Ja, en geeft aan welke kaart hij/zij wil zien.
-<br>
-Ober A biedt de menukaart aan die Klant K gevraagd heeft. Ober A kan het menukaarttype
-<em>niet</em> wijzigen. Klant K krijgt de gevraagde menukaart. <br>
-Klant K plaatst een bestelling bij Ober A bestaande uit een tabel met per rij de naam van een gerecht en eventueel een bijbehorende opmerking.
-<br>
-Ober A plaatst dezelfde bestelling bij Kok X en bij Kok Y. Ober A kan de bestelling van Klant K niet aanpassen, en ook niet aanvullen.
-<br>
-Kok Y geeft Ober A een akkoord. Kok Y kan de bestelling van Ober A niet aanpassen, en ook niet aanvullen.
-<br>
-Ober A geeft Klant K een akkoord. Ober A kan het akkoord van Kok Y niet aanpassen, en ook niet aanvullen.
-<br>
-Nadat Ober A naar Klant K heeft communiceerd geeft Kok X alsnog een akkoord aan Ober A. Ober A kan met de ontvangen melding van Kok X
-<em>helemaal niets</em>, dus niet communiceren richting Kok x of Klant K. <br>
-Einde.</p>
 
 
 <h2>Scenario 3a</h2>
