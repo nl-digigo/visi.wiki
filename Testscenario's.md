@@ -176,8 +176,7 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft. Ober A kan het menukaa
 Klant K stelt een vraag aan Ober A. <br>
 Ober A beantwoordt de vraag van Klant K. (In de beantwoording kan Ober A de vraag van Klant K
 <em>niet</em> aanpassen.) <br>
-Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K de vraag
-<em>niet</em> invullen, omdat in het raamwerk de ElementCondition <em>geen</em> waarde voor condition heeft!!!)
+Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K een nieuwe vraag invullen, omdat in het raamwerk de ElementCondition Empty heeft!!!) 
 <br>
 Ober A beantwoordt de vraag van Klant K. (In de beantwoording kan Ober A de vraag van Klant K
 <em>niet</em> aanpassen.) <br>
@@ -204,8 +203,7 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft. Ober A kan het menukaa
 Klant K stelt een vraag aan Ober A. <br>
 Ober A beantwoordt de vraag van Klant K. (In de beantwoording kan Ober A de vraag van Klant K
 <em>niet</em> aanpassen.) <br>
-Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K de vraag
-<em>niet</em> invullen, omdat in het raamwerk de ElementCondition <em>geen</em> waarde voor condition heeft!!!)
+Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K een nieuwe vraag invullen, omdat in het raamwerk de ElementCondition Empty heeft!!!) 
 <br>
 Ober A beantwoordt de vraag van Klant K. (In de beantwoording kan Ober A de vraag van Klant K
 <em>niet</em> aanpassen.) <br>
@@ -297,8 +295,7 @@ Kok Y beantwoordt de vraag van Ober A. (In de beantwoording kan Kok Y de vraag v
 <em>niet</em> aanpassen.) <br>
 Ober A beantwoordt de vraag van Klant K. (In de beantwoording kan Ober A het antwoord van Kok Y
 <em>niet</em> aanpassen.) <br>
-Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K de vraag
-<em>niet</em> invullen, omdat in het raamwerk de ElementCondition <em>geen</em> waarde voor condition heeft!!!)
+Klant K stelt een tweede vraag aan Ober A. (In de vraagstelling kan Klant K een nieuwe vraag invullen, omdat in het raamwerk de ElementCondition Empty heeft!!!) 
 <br>
 Ober A stelt een tweede vraag aan Kok Y en Z. (In de vraagstelling kan Ober A de vraag
 <em>niet</em> aanpassen.) <br>
