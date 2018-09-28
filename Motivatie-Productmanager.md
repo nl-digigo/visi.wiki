@@ -8,4 +8,6 @@ De eerder genoemde stakeholders zien daarom de noodzaak voor een productmanager.
 ### Kosten
 De eerder genoemde stakeholders zouden graag zien dat het BIM-loket een betaalde productmanager (1FTE, 110.000 euro) met bovenstaand profiel aantrekt voor het managen van de VISI-standaard. Wij denken dat twee dagen per week nodig en voldoende is. Een voltijds productmanager voor de combinatie VISI en COINS kan zijn / haar werktijd verdelen tussen COINS / VISI. Dit idee is niet met stakeholders van de COINS Standaard besproken, maar al wel gedeeld met Jan Pieter Eelants (BIM Loket).
 
+### Functieprofiel
+[Functieprofiel Productmanager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
 Graag bespreken wij deze gedachten verder met als doel om snel tot actie te kunnen overgaan.
