@@ -10,4 +10,5 @@ De eerder genoemde stakeholders zouden graag zien dat het BIM-loket een betaalde
 
 ### Functieprofiel
 [Functieprofiel Productmanager](https://github.com/bimloket/visi/wiki/Functieprofiel-Product-Manager)
-Graag bespreken wij deze gedachten verder met als doel om snel tot actie te kunnen overgaan.
+
+
