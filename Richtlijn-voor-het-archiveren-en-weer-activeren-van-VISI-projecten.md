@@ -1,4 +1,3 @@
-In Bijlage 11 van VISI-Systematiek 1.3 wordt beschreven hoe VISI-projecten gearchiveerd kunnen worden. 
+In Bijlage 11 van [VISI Standaard versie 1.3](https://github.com/bimloket/visi/blob/master/RELEASED%20docs/documentatie-1.3-20110819.zip) wordt beschreven in welke formaat VISI-projecten gearchiveerd moeten worden. 
 
-Voor de 1.4 systematiek wordt als aanvullende eis gesteld dat het importeren van deze gearchiveerde projecten mogelijk moet zijn. Na import moet het VISI project weer geheel volgens de VISI-Systematiek functioneren.
-
+Voor versie 1.4 wordt als aanvullende eis gesteld dat het importeren van dit archiveringsformaat mogelijk moet zijn. Na import moet het VISI project weer in productie genomen kunnen worden. Met andere woorden de communicatie moet weer verlopen volgens de VISI Standaard.
