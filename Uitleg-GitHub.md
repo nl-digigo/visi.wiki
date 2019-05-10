@@ -3,7 +3,7 @@ De VISI Github omgeving is een werkomgeving waar gewerkt wordt aan de laatste VI
 
 ### Wat hoort waar?
 Technische bestanden (XML, EXP, XSD, etc.) en source code (promotor): Tab CODE.
-Volledige publicatie van een nieuwe VISI standaard: Tab ???.
+Volledige publicatie van een nieuwe VISI standaard: Tab WIKI.
 Actuele documentatie van de VISI standaard: Tab WIKI.
 Meldingen: Tab ISSUES.
 
