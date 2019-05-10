@@ -357,7 +357,37 @@ Ober A plaats de bestelling bij Kok X <br>
 Kok X vraagt Keukenhulp P of hij/zij het recept kan opzoeken. <br>
 Keukenhulp P zoekt het recept op en geeft antwoord aan Kok X <br>
 Kok X heeft nu het recept en kan akkoord geven aan Ober A <br>
-Ober A bevestigt de bestelling aan Klant K</p>
+Ober A bevestigt de bestelling aan Klant K <br>
+
+<strong>Te testen varianten (voorstel Michon Maas):</strong>
+<br>
+<strong>Variant 1 (initiatie met interne transactie binnen één partij)</strong> <br>
+Initiatie proces vanuit interne transactie. Dit kan worden bereikt door een specifieke verdeling van rollen tussen verschillende leveranciers/partijen. <br>
+
+Invulling rollen: <br>
+Rol Ober A ingevuld door leverancier X <br>
+Rol klant K ingevuld door leverancier X <br>
+Rol Kok Y ingevuld door leverancier X <br>
+Rol Keukenhulp N en O ingevuld door leverancier Y <br>
+
+<strong>Variant 2 (initiatie met interne transactie op raakvlak partij)</strong> <br>
+Initiatie proces vanuit raakvlak tussen leveranciers/partijen. <br> 
+
+Invulling rollen: <br>
+rol Ober A ingevuld door leverancier X <br>
+Rol klant K ingevuld door leverancier Y <br>
+Rol Kok Y ingevuld door leverancier Y <br>
+Rol Keukenhulp N en O ingevuld door leverancier Y <br>
+
+<strong>Variant 3 (initiatie met interne transactie over drie partijen)</strong> <br>
+Proces met meerdere gekoppelde transacties over drie leveranciers/partijen. <br>
+
+Invulling rollen: <br>
+rol Ober A ingevuld door leverancier X <br>
+Rol klant K ingevuld door leverancier Y <br>
+Rol Kok Y ingevuld door leverancier Y <br>
+Rol Keukenhulp N en O ingevuld door leverancier Z <br></p>
+
 <p>Einde</p>
 <h2>Scenario 7a</h2>
 <p><strong>Doel:</strong></p>
