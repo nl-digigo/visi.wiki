@@ -498,17 +498,15 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 </li></ul>
 </li></ul>
 </li></ul>
+<h2>Scenario 11</h2>
+<p><strong>Doel:</strong></p>
+<p>Testen op niet-ascii tekens in a) omschrijving van elementen (SimpleElementType, ComplexElementType, MessageType, TransactionType) en b) enumeratie (UserDefiniedTYpe).</p>
+<p>&nbsp;</p>
+<p><strong>Beschrijving:</strong></p>
+<p>Ober A start een nieuwe transactie en verstuurd een bericht naar Klant K. In het bericht vult Ober A voor element "Enumeration / Keuzelijst" de waarde "eaiou with circumflexes: êâîôû" in.</p>
+<p><strong>Resultaat:</strong></p>
+<p>Aan Ober A worden in het bericht elementen getoond met &gt; en &amp; en ‎€ in de omschrijving. Het element Enumeration / Keuzelijst toont een lijst met onder andere êâîôûëäïöü&lt;&quot;µ@ç€.</p>
+<p>Klant K ontvangt een bericht met voor element "Enumeration / Keuzelijst" de waarde "eaiou with circumflexes: êâîôû"</p>
 <p>Einde.</p>
-</div><div class="ClearBoth"></div>
-© 2017 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-API
-Training
-Shop
-Blog
-About
+</div>
+<div class="ClearBoth"></div>
