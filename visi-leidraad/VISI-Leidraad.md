@@ -39,4 +39,4 @@
 
  12. [(N) Optionele velden.](https://github.com/bimloket/visi/wiki/Bijlage-13-Verkleinen-van-raamwerken-m.b.v.-optionele-velden)
 
- 13. [(I) Logboek Pre-GitHub. (PDF Download)](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/faq/logboek.pdf)
+ 13. [(I) Logboek Pre-GitHub. (PDF Download)](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/faq/logboek.pdf)

@@ -49,7 +49,7 @@ over de partijen.
 
 Wanneer twee partijen met elkaar overeenkomen dat er werk moet worden gedaan, of dat er iets anders moet gebeuren, is er sprake van een ‘transactie’. Elke transactie kent een initiator (de rol die de transactie start) en een executor (de rol die de transactie uitvoert). Figuur 2 laat een transactie zien. De pijl loopt altijd van de initiator naar de executor.
 
-![Figuur 2. Bij een transactie zijn altijd twee rollen betrokken: nooit meer, nooit minder](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-2-transactie-rollen.png)
+![Figuur 2. Bij een transactie zijn altijd twee rollen betrokken: nooit meer, nooit minder](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-2-transactie-rollen.png)
 
 Als voorbeeld kan dienen de situatie waarbij een gemeente aan een ingenieursbureau vraagt een viaduct te ontwerpen. De gemeente vervult hierbij de rol van opdrachtgevende en is initiator van de transactie; zij start immers de transactie . Het ingenieursbureau bekleedt de rol van ontwerpende; het voert de transactie uit, en is dus executor.
 
@@ -68,10 +68,10 @@ Binnen een transactie zijn berichten opgenomen die nodig zijn om de formele comm
 
 Een (VISI-)interactiekaart is de schematische weergave van een raamwerk. Het is bedoeld om de relevante rollen en transacties voor een bestaand proces in kaart te brengen. VISI maakt, als gezegd, onderscheid tussen rollen die een transactie starten (initiator) en rollen die een transactie uitvoeren (executor). Een transactie heeft slechts één initiator en één executor.
 
-![Figuur 3. Legenda voor een transactiekaart.](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-3-legenda-transactiekaart.png)
+![Figuur 3. Legenda voor een transactiekaart.](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-3-legenda-transactiekaart.png)
 Figuur 3. Legenda voor een transactiekaart.
 
-![Figuur 4. Voorbeeld van de interactiekaart van een vereenvoudigd ontwerpkantoor](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-4-transactiekaart-voorbeeld.png)
+![Figuur 4. Voorbeeld van de interactiekaart van een vereenvoudigd ontwerpkantoor](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-4-transactiekaart-voorbeeld.png)
 Figuur 4. Voorbeeld van de interactiekaart van een vereenvoudigd ontwerpkantoor
 
 De toegevoegde waarde van een transactiekaart is dat die is gefocust op de raakvlakken tussen rollen. Er wordt dan nog niet ingegaan op de details van de interacties tussen die rollen. Dat komt later. Ook de veelal complexe processen binnen een rol blijven buiten beschouwing. Door het gebruik van ‘abstracte’ rollen is de transactiekaart toe te passen voor alle bouwprojecten, ongeacht het samenwerkingsconcept of de contractvorm. Het is een waardevolle tool om de essentiële elementen van het voortbrengingsproces te analyseren en definiëren.
@@ -99,7 +99,7 @@ De afhandeling van transacties vindt plaats doordat rollen elkaar berichten toes
 
 Als voorbeeld van een transactieschema (in UML-notatie) wordt in figuur 5 de vraag om een 3D model behandeld. De transactie kan uitsluitend worden gestart door rol R1 met het bericht ‘Request for 3D model’. De 3D engineer (rol R3) kan antwoorden met het bericht ‘Work done and request for approval’. Na het bericht ‘Work approved’ or ‘Work not approved’ is de transactie afgerond.
 
-![Figuur 5. Voorbeeld van een transactieschema](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-5-transactieschema.png)
+![Figuur 5. Voorbeeld van een transactieschema](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-5-transactieschema.png)
 Figuur 5. Voorbeeld van een transactieschema
 
 De volgorde van berichten is zodanig dat met elkaar samenhangende berichten, voor zover mogelijk, in een logische volgorde zijn geplaatst Zo dient bijvoorbeeld, voordat een bevestiging van de opdrachtverlening kan worden verstuurd, eerst een opdracht te zijn verstrekt.
@@ -133,7 +133,7 @@ De afhandeling van een transactie geschiedt door middel van berichten en volgens
 
 Een transactie komt in ‘start’ als een initiator een transactie toewijst aan een executor. Hieraan is uiteraard een (onderhandelings-)proces voorafgegaan. De initiator stuurt de executor een opdracht- verlening (1) waarmee de toestand van de transactie wordt ‘verzocht’. Met het versturen van een opdrachtbevestiging (2) door de executor verandert de toestand in ‘beloofd / executie’. Binnen ‘beloofd / executie’ zijn verschillende berichten (3) beschikbaar voor bijvoorbeeld het doorgeven van wijzigingen en afwijkingen, het afleveren van voortgangsrapportages alsmede verzoeken tot en terugkoppeling van kwaliteitstoetsen (figuur 6).
 
-![Figuur 6. De verschillende transactietoestanden](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-6-transactietoestanden.png)
+![Figuur 6. De verschillende transactietoestanden](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-6-transactietoestanden.png)
 Figuur 6. De verschillende transactietoestanden
 
 Met het melden van opdrachtwijzigingen (door de initiator) of afwijkingen en consequenties (door de executor) gaat de transactietoestand over in ‘wijziging / hold’ (4). Wanneer de initiator een wijziging heeft gemeld, kan de executor hierop reageren door de consequenties van de opdrachtwijziging te melden (5). De initiator kan dit afkeuren (6) of goedkeuren met een aanvullende opdracht (7) die vervolgens weer door de executor wordt bevestigd (2). In beide gevallen komt de transactie weer in de ‘beloofd / executie’-toestand.
@@ -154,7 +154,7 @@ Een bericht bevat de gegevensstructuur die in het VISI-raamwerk is voorgeschreve
 
 Door met VISI te werken, wordt die informatieoverdracht in de (formele) procescontext gebracht.
 
-![Figuur 7. Voorbeeld van een bericht uit een transactieschema](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-7-berichtvoorbeeld.png)
+![Figuur 7. Voorbeeld van een bericht uit een transactieschema](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/1-doelstellingen-grondbeginselen-begrippenkader/images/fig-7-berichtvoorbeeld.png)
 Figuur 7. Voorbeeld van een bericht uit een transactieschema
 
 ### Samenvattend

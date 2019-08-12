@@ -65,7 +65,7 @@ De systematiek zelf is vastgelegd in een tweetal zogenaamde Express schema’s1.
 De eerste file bevat het express schema van Systematiek Deel 1, waarin de spelregels die specifiek van toepassing zijn op VISI-raamwerken zijn vastgelegd. Een .xsd versie die we kunnen gebruiken bij het opstellen van een raamwerk is terug te vinden in de _3.xsd.
 De tweede file heeft betrekking op Systematiek Deel 2. Hierin zijn de aanvullende spelregels vastgelegd die specifiek van belang zijn voor VISI-berichten.
 
-![Figuur 1](images/fig-1.png)
+![Figuur 1](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-1.png)
 
 ###  1.1. Beschrijving voorbeeld (file “_7.xml”)
 
@@ -543,17 +543,17 @@ In het geval dat de Ober op basis van msgPlaatsingBestelling uit T1 transactie T
 Let ook op dat bij de eerste MessageInTransactionType T2 en T3 de voorgaande (previous) MITT uit T1 komt. Het veld previous geeft aan welke MITT vooraf dient te gaan aan een andere MITT. Dit veld is niet gekoppeld aan een specifieke transactie.\
 Let in het schema verder op de situatie die zich voordoet bij BerichtInTransactie6. Op basis van de richtlijn Transactiekoppeling die in versie 1.2 van de systematiek is doorgevoerd (zie ook de toelichting in paragraaf 1.2.1 van bijlage 5 bij de Leidraad), kan BerichtInTransactie6 worden verzonden ondanks dat BerichtInTransactie10 ook is verzonden. De Ober kan transactie T1 dus voortzetten zonder transactie T2 af te ronden.
 
-![Figuur 0](images/fig-2-0.png)
+![Figuur 0](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-2-0.png)
 
-![Figuur 2 Transactie T1 – Opname bestelling](images/fig-2-t1.png)
+![Figuur 2 Transactie T1 – Opname bestelling](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-2-t1.png)
 
-![Figuur 3 Transactie T2 – Vraag (ober aan kok)](images/fig-3-t2.png)
+![Figuur 3 Transactie T2 – Vraag (ober aan kok)](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-3-t2.png)
 
-![Figuur 4 Transactie T3 – Opdracht (ober aan kok)](images/fig-4-t3.png)
+![Figuur 4 Transactie T3 – Opdracht (ober aan kok)](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-4-t3.png)
 
-![Figuur 5 Transactie T4 – Vraag (kok aan keukenhulp)](images/fig-5-t4.png)
+![Figuur 5 Transactie T4 – Vraag (kok aan keukenhulp)](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-5-t4.png)
 
-![Figuur 6 BPMN diagram van het Testraamwerk](images/fig-6-bpmn.png)
+![Figuur 6 BPMN diagram van het Testraamwerk](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-6-bpmn.png)
 
 ```xml
 <MessageInTransactionType id="BerichtInTransactie1">
@@ -1900,7 +1900,7 @@ _UserDefinedType_ wordt gebruikt om aan te geven wat de gebruiker voor een bepaa
 
 In deze paragraaf staat het opstellen van de VISI berichten centraal. In het VISI-raamwerk uit para- graaf 1.1 worden de berichten beschreven die in een project gebruikt kunnen worden. De VISI- berichten zullen moeten voldoen aan een (berichten)schema dat is gebaseerd op het raamwerk. Het berichtenschema kan automatisch worden gegenereerd met een programma dat ‘Promotor’ genoemd wordt. De Promotor gebruikt een VISI-raamwerk en de VISI-systematiek Deel 1 en Deel 2 als invoer en produceert een schema (XSD) waarin alle mogelijke berichten inclusief toebehoren zijn vastgelegd. Het schema in de volgende figuur laat zien wat de plaats is van de Promotor in de totstandkoming van VISI-berichten.
 
-![Figuur 7](images/fig-7.png)
+![Figuur 7](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/4-uitgewerkt-voorbeeld/images/fig-7.png)
 
 De Promotor wordt vrij ter beschikking gesteld in de vorm van een Dynamically Linked Library (DLL), is een bibliotheek met functies die door meerdere applicaties gebruikt kunnen worden. Het is hierdoor mogelijk om de Promotor te integreren in andere software. De bestanden en aanvullende documentatie is te downloaden op de VISI-website www.crow.nl/visi.
 

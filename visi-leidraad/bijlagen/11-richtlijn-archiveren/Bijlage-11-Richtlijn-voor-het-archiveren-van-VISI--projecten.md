@@ -60,7 +60,7 @@ VISI-berichten worden in dit voorbeeld dus gestructureerd op datum. Eventueel ka
 
 Visueel voorbeeld:
 
-![Visueel Voorbeeld van Directory Structure](https://raw.githubusercontent.com/wiki/MiraiSubject/visi-doc/visi-leidraad/bijlagen/11-richtlijn-archiveren/fig-1-visueel-voorbeeld.png)
+![Visueel Voorbeeld van Directory Structure](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/11-richtlijn-archiveren/fig-1-visueel-voorbeeld.png)
 
 ## Voetnoten
 

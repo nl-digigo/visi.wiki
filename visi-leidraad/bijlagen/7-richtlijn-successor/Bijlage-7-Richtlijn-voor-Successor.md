@@ -76,7 +76,7 @@ When `C` becomes the successor of `B` and replies on behalf of `B`. The VISI xml
 
 Most simple case is when `B` is a successor of `A`. It can be displayed like this:
 
-![figuur 1](images/ex-1-fig-1.png)
+![figuur 1](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-1-fig-1.png)
 
 The following notation is used to show that `B` is a successor of `A`:
 
@@ -84,7 +84,7 @@ The following notation is used to show that `B` is a successor of `A`:
 
 `B` also can have a successor and the diagram will look like this:
 
-![figuur 2](images/ex-1-fig-2.png)
+![figuur 2](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-1-fig-2.png)
 
 This can be written like:
 
@@ -92,7 +92,7 @@ This can be written like:
 
 In common case the "successor predecessor" diagram can be displayed like:
 
-![figuur 3](images/ex-1-fig-3.png)
+![figuur 3](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-1-fig-3.png)
 
 Or: `A1 → A2 → … → An`\
 Where: `A1 ≠ A2 ≠ … ≠ An`
@@ -101,13 +101,13 @@ Where: `A1 ≠ A2 ≠ … ≠ An`
 
 `C` can become the successor of several persons (in role). In a diagram:
 
-![figuur 4](images/ex-2-fig-1.png)
+![figuur 4](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-2-fig-1.png)
 
 Or: `(A; B) → C`
 
 In common case the "successor predecessor" diagram can be displayed like:
 
-![figuur 5](images/ex-2-fig-2.png)
+![figuur 5](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-2-fig-2.png)
 
 Or: `(A1; A2; …; An) → B`\
 Where: `A1 ≠A2 ≠ … ≠ An`
@@ -116,7 +116,7 @@ Where: `A1 ≠A2 ≠ … ≠ An`
 
 A final example which shows how complex "successor predecessor" relations can be:
 
-![figuur 6](images/ex-3-fig-1.png)
+![figuur 6](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/7-richtlijn-successor/images/ex-3-fig-1.png)
 
 Or: `((A→B; C; D) → E; (F; G) → H → I) → J`
 

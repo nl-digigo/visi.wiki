@@ -30,6 +30,6 @@ Met het formulier op [deze website](https://www.crow.nl/thema-s/informatiemanage
 
 Raadpleeg voor het akkoord gaan met de verklaring eerst de volgende documenten:
 
-* [Leidraad VISI-Systematiek](https://github.com/MiraiSubject/visi-doc/wiki/VISI-Leidraad)
-* [Procedure voor aanvraag VISI-keurmerk](https://github.com/MiraiSubject/visi-doc/wiki/Procedure-voor-aanvraag-VISI-Keurmerk)
+* [Leidraad VISI-Systematiek](https://github.com/bimloket/visi/wiki/VISI-Leidraad)
+* [Procedure voor aanvraag VISI-keurmerk](https://github.com/bimloket/visi/wiki/Procedure-voor-aanvraag-VISI-Keurmerk)
 * [VISI Keurmerkovereenkomst (PDF)](https://www.crow.nl/getmedia/239f9b3a-f1fd-45af-bdcb-b6231cc56e22/MODEL-VISI-Keurmerkovereenkomst-COMPLEET.aspx)
