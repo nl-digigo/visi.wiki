@@ -110,7 +110,7 @@ steunen zonder tussenkomst van andere servers,
 - de verzender moet te weten kunnen komen of een bericht goed is aangekomen,
 - elke server moet in staat zijn zonder extra kennis meerdere projecten te kunnen ondersteunen.
 
-![Figuur 1 Architectuur](images/fig-1-architectuur.jpg)
+![Figuur 1 Architectuur](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/8-visi-soap-communicatie/images/fig-1-architectuur.jpg)
 
 **Scenario**
 
@@ -269,7 +269,7 @@ Bij de voorbeelden:
 - URL SOAP server ontvangende partij: http://192.168.0.138
 - URL SOAP central server: empty
 
-![Figuur 2](images/fig-2.jpg)
+![Figuur 2](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/8-visi-soap-communicatie/images/fig-2.jpg)
 
 De volgorde van berichtuitwisseling:
 
