@@ -52,11 +52,11 @@ Het meta raamwerk bevat twee transacties.
 
 #### Verspreiden van een initieel raamwerk en projectspecifiek bericht
 
-![VISI Project Initiatie](images/fig-1-init.jpg)
+![VISI Project Initiatie](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-1-init.jpg)
 
 #### Verspreiden van een gewijzigd raamwerk en/of projectspecifiek bericht
 
-![Nieuw of gewijzigd raamwerk of projectspecifiekbericht transactie](images/fig-2-raamwerk.jpg)
+![Nieuw of gewijzigd raamwerk of projectspecifiekbericht transactie](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-2-raamwerk.jpg)
 
 Een transactie om een nieuw of een gewijzigd raamwerk of projectspecifiek bericht aan de VISI communicatie toe te voegen. (‘i-->e’ betekent ‘initiator naar executor’; omgekeerd idem)
 
@@ -773,7 +773,7 @@ Organisatie R heeft VISI-software Z met SOAP server 8888. Deze partij heeft de b
 
 **STAP 1**
 
-![Stap 1](images/fig-3-stap-1.jpg)
+![Stap 1](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-3-stap-1.jpg)
 
 Organisatie B geeft door aan Organisatie A: SOAP server en de persoon die optreedt als VISI-communicatiemanager.
 
@@ -787,7 +787,7 @@ Organisatie B ontvangt in het meta-project de gegevens van het nieuwe VISI-proje
 
 **STAP 2**
 
-![Stap 2](images/fig-4-stap-2.jpg)
+![Stap 2](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-4-stap-2.jpg)
 
 Organisatie A past het raamwerk en/of projectspecifieke bericht van het VISI-project (p-A-555) aan, en verstuurt middels een bericht in het meta-project (m-p-A) het project-raamwerk (rw-A-555-1) en/of project-projectspecifieke bericht (psb-A-555-1) naar Organisatie B.
 
@@ -796,7 +796,7 @@ Organisatie B ontvangt in het meta-project de aangepaste gegevens van het VISI-p
 
 **STAP 3**
 
-![Stap 3](images/fig-5-stap-3.jpg)
+![Stap 3](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-5-stap-3.jpg)
 
 Organisatie C geeft door aan Organisatie A: SOAP server en de persoon die optreedt als VISI
 communicatiemanager.
@@ -809,7 +809,7 @@ Organisatie C ontvangt per e mail van Organisatie A het meta projectspecifiek be
 
 **STAP 4**
 
-![Stap 4](images/fig-6-stap-4.jpg)
+![Stap 4](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-6-stap-4.jpg)
 
 Organisatie A richt een VISI project (p A 777) in, en verstuurt middels een bericht in het metaproject het project raamwerk (rw A 777 0) en project projectspecifieke bericht (psb A 777 0) naar Organisatie C.
 
@@ -817,7 +817,7 @@ Organisatie C ontvangt in het meta project de gegevens van het nieuwe VISI proje
 
 **STAP 5**
 
-![Stap 5](images/fig-7-stap-5.jpg)
+![Stap 5](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-7-stap-5.jpg)
 
 Organisatie C geeft door aan Organisatie R: SOAP server en de persoon die optreedt als VISI communicatiemanager.
 
@@ -825,7 +825,7 @@ Organisatie R breidt het meta projectspecifiek bericht uit met o.a. de SOAP serv
 
 **STAP 6**
 
-![Stap 6](images/fig-8-stap-6.jpg)
+![Stap 6](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-8-stap-6.jpg)
 
 Organisatie C ontvangt per e mail van Organisatie R het meta projectspecifiek bericht (m psb R 1).\
 Organisatie B richt een meta project in met dit meta projectspecifiek bericht.
@@ -836,4 +836,4 @@ Organisatie C ontvangt in het meta project de gegevens van het nieuwe VISI proje
 
 **STAP 7**
 
-![Stap 7](images/fig-9-stap-7.jpg)
+![Stap 7](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/bijlagen/6-metaraamwerk/images/fig-9-stap-7.jpg)
