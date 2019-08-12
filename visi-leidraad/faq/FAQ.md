@@ -51,11 +51,11 @@ Zolang de VISI filosofie wordt gevolgd, waarin transacties altijd tussen twee ro
 
 De VISI systematiek gaat ervan uit dat een transactie altijd tussen twee rollen plaatsvindt. Bij het opstellen van een raamwerk waar de communicatie over meerdere transacties verloopt dient hier rekening mee gehouden te worden. Daarnaast hoort een proces dat over bijvoorbeeld drie transacties verloopt ook weer over dezelfde transacties terug te verlopen (belangrijk om communicatie ook in een later stadium traceerbaar te houden). Het onderstaande voorbeeld is fout, het is niet verstandig een raamwerk op een dergelijke wijze op te zetten.
 
-![Figuur 4](images/fig-4.jpg)
+![Figuur 4](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/faq/images/fig-4.jpg)
 
 De opzet hieronder is juist, de communicatie blijft traceerbaar.
 
-![Figuur 5](images/fig-5.jpg)
+![Figuur 5](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/faq/images/fig-5.jpg)
 
 Let bij het interpreteren van de schema’s op het volgende. De cirkeltjes aan het begin en het eind geven respectievelijk het begin en het einde van een transactie aan. De blokjes zijn rollen en de letters in de blokjes staan voor een specifieke rol. De codes in de pijlen staan voor MessageTypes. Voor de duidelijkheid is ook de transactie waar de MessageType toe behoort in de code verwerkt. M31T3 staat dus voor MessageType 31 uit transactie 3.
 
@@ -65,7 +65,7 @@ Sinds VISI Standaard versie 1.2 kan in een raamwerk een transactie in cascadevor
 
 In de praktijk is gebleken dat dit bijvoorbeeld onduidelijke situaties oplevert indien een transactie een subtransactie is van meer dan 1 transactie en op één enkel punt naar 2 of meer hoofdtransacties kan terugkeren. De groengekleurde transactie in figuur 6 hieronder voldoet aan deze voorwaarden.
 
-![Figuur 6](images/fig-6.jpg)
+![Figuur 6](https://raw.githubusercontent.com/wiki/bimloket/visi/visi-leidraad/faq/images/fig-6.jpg)
 
 Indien in de bovenstaande figuur de communicatie vanaf T1 (zwart) via T2 (rood) naar T4 (groen) is gelopen, en het laatste bericht van T4 (groen) verstuurd is, is er de keuze om terug te gaan naar T2 (rood) of vooruit te gaan en een nieuwe subtransactie T3 (blauw) te starten.
 In dit voorbeeld is het voor een mens visueel duidelijk te zien dat dit in dit geval niet de bedoeling is, maar voor software is dit niet mogelijk.
