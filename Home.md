@@ -1,4 +1,4 @@
-# Technische Documentatie van VISI
+# Technische Documentatie van VISI (1.6)
 
 De VISI Github omgeving is een werkomgeving waar gewerkt wordt aan de laatste VISI standaard. De verschillende releases worden vastgelegd. Source code en issues zijn expliciet gekoppeld aan VISI releases.
 
