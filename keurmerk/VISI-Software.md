@@ -1,3 +1,4 @@
+VISI versie 1.6
 # VISI-Software
 
 Om VISI efficiënt toe te passen, heeft u software nodig. CROW toetst VISI compatibele software op VISI functionaliteit en betrouwbare uitwisseling van VISI berichten. Goedgekeurde software krijgt het VISI Keurmerk. Een bewijs dat de applicatie voldoet aan de interoperabiliteit- en compatibiliteitseisen van VISI.
