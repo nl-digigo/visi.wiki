@@ -1,3 +1,4 @@
+VISI versie 1.6
 <!-- vscode-markdown-toc -->
 - [Promotor](#promotor)
   - [1. Actuele versie](#1-actuele-versie)
