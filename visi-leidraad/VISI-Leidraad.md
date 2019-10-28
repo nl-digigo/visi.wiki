@@ -1,3 +1,4 @@
+VISI versie 1.6
 # Inhoudsopgave
 
 ## Hoofddocument
