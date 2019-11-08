@@ -2,14 +2,14 @@
 ## Inleiding
 VISI is een open standaard die voorkomt op de pas toe of leg uit lijst van het Forum voor Standaardisatie (FvS). Een van de beheereisen van FvS is backwards compatibility. In de beheerstructuur van VISI is expliciet vermeld dat voor VISI geen backwards compatibility geldt en dat bewust al dan niet voor het backwards compatible zijn van een nieuwe versie besloten moet worden. In dit document wordt eerst beschreven wat dit voor VISI gebruikers betekent en vervolgens hoe het uitfaseren van oude versies geregeld is om te zorgen dat gebruikers van continuïteit verzekerd zijn en dat de beheerlast voor leveranciers van VISI-software redelijk blijft.
 ## Betekenis van het begrip ‘backwards compatible’
-In het [Wijzigingenlijst bij versie 1.4](https://github.com/bimloket/visi/wiki/2.-De-belangrijkste-wijzigingen-in-de-VISI-systematiek) wordt backwards compatibility als volgt gedefinieerd: 
+In de [Wijzigingenlijst bij versie 1.4](https://github.com/bimloket/visi/wiki/2.-De-belangrijkste-wijzigingen-in-de-VISI-systematiek) wordt backwards compatibility als volgt gedefinieerd: 
 Onder het "backwards compatible" zijn van een nieuwe VISI-standaard wordt verstaan, dat de werking van de nieuwe VISI-standaard (en/of een raamwerk volgens deze standaard) minimaal dezelfde werking heeft als de vorige versie van de VISI-standaard (en/of een raamwerk volgens deze standaard).
 Met andere worden indien er functionaliteit verloren gaat, of indien gedrag gewijzigd wordt, is er geen backwards compatibility.
 Bij VISI-software zijn twee onderdelen belangrijk, te weten het raamwerk en de engine. Voor beiden geldt dat ze opgezet resp. ontwikkeld zijn volgens een versie van de standaard.
 Wat backwards compatible zijn voor VISI betekent, werken we uit aan de hand van drie use cases:
-1.	De gebruiker gebruikt een combinatie van een raamwerk met de engine en beide betreffen een oude (en dezelfde) versie;
-2.	Een gebruiker wil de nieuwste versie van de VISI-standaard invoeren en moet daarvoor een bestaand raamwerk upgraden naar deze nieuwste versie van de VISI-standaard;
-3.	De gebruiker werkt met een oude versie van de VISI-standaard en alle raamwerken zijn volgens de nieuwe versie van de VISI-standaard
+1.	De gebruiker gebruikt een combinatie van een raamwerk met een engine en beide betreffen een oude (en dezelfde) versie;
+2.	Een gebruiker wil de nieuwste versie van de engine gebruiken en moet daarvoor een bestaand raamwerk upgraden naar deze nieuwste versie van de VISI-standaard;
+3.	De gebruiker werkt met een oude versie van de engine en alle raamwerken zijn volgens de nieuwe versie van de VISI-standaard
 ### Combinatie van raamwerk en engine volgens een oude versie van de VISI-standaard
 Hier is backwards compatible geen issue: deze raamwerken blijven gewoon draaien met diezelfde versie van de VISI-software.
 ### Bestaand raamwerk upgraden naar een raamwerk volgens de nieuwste versie van de VISI-standaard
