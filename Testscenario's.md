@@ -500,13 +500,14 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 <p>Testen op het inlezen van een bestand dat voldoet aan <a href="https://github.com/bimloket/visi/wiki/Bijlage-11-Richtlijn-voor-het-archiveren-van-VISI--projecten">de richtlijn voor het archiveren van VISI projecten</a></p>
 <p><strong>Beschrijving:</strong></p>
 <p>Het bestand wordt zonder handmatige voorbewerking ingelezen in de applicatie. Het staat vrij hoe dit ingelezen wordt en door wie.</p>
-<p>Met een nabewerking worden openstaande transacties worden geadresseerd aan...</p>
+<p>Met een nabewerking worden openstaande transacties worden geadresseerd aan </p>
 <p>Wat te doen met soap servers? Deze moeten eigenlijk aangepast worden om de communicatie verder te kunnen laten lopen.</p>
 <p><strong>Resultaat:</strong></p>
 <p>Het systeem heeft alle informatie uit het bestand ingelezen, te weten: a) transacties, berichten, bijlagen, b) raamwerken, c) projectspecifieke berichten.</p>
 <p>Het systeem kan openstaande transacties verder.</p>
 <p><strong>Test Data:</strong></p>
 <p>Bestanden zijn op te vragen bij Elisabeth Kloren.</p>
+
 <h2>Scenario Archiveren van VISI project</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op het aanmaken van een bestand dat voldoet aan <a href="https://github.com/bimloket/visi/wiki/Bijlage-11-Richtlijn-voor-het-archiveren-van-VISI--projecten">de richtlijn voor het archiveren van VISI projecten</a></p>
