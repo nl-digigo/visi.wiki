@@ -508,5 +508,16 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 <p>Aan Ober A worden in het bericht elementen getoond met &gt; en &amp; en ‎€ in de omschrijving. Het element Enumeration / Keuzelijst toont een lijst met onder andere êâîôûëäïöü&lt;&quot;µ@ç€.</p>
 <p>Klant K ontvangt een bericht met voor element "Enumeration / Keuzelijst" de waarde "eaiou with circumflexes: êâîôû"</p>
 <p>Einde.</p>
+
+<h2>Scenario 12</h2>
+<p><strong>Doel:</strong></p>
+<p>Testen op het inlezen van een bestand dat voldoet aan de [richtlijn](https://github.com/bimloket/visi/wiki/Bijlage-11-Richtlijn-voor-het-archiveren-van-VISI--projecten) voor het archiveren van VISI projecten</p>
+<p>&nbsp;</p>
+<p><strong>Beschrijving:</strong></p>
+<p>Het bestand wordt zonder handmatige voorbewerking ingelezen in de applicatie. Het staat vrij hoe dit ingelezen wordt en door wie.</p>
+<p><strong>Resultaat:</strong></p>
+<p>Het systeem heeft alle informatie uit het bestand ingelezen, te weten: a) transacties, berichten, bijlagen, b) raamwerken, c) projectspecifieke berichten.</p>
+<p><strong>Sample Data:</strong></p>
+<p>Bestanden zijn op te vragen bij Elisabeth Kloren.</p>
 </div>
 <div class="ClearBoth"></div>
