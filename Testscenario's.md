@@ -488,7 +488,6 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 <h2>Scenario 11</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op niet-ascii tekens in a) omschrijving van elementen (SimpleElementType, ComplexElementType, MessageType, TransactionType) en b) enumeratie (UserDefiniedTYpe).</p>
-<p>&nbsp;</p>
 <p><strong>Beschrijving:</strong></p>
 <p>Ober A start een nieuwe transactie en verstuurd een bericht naar Klant K. In het bericht vult Ober A voor element "Enumeration / Keuzelijst" de waarde "eaiou with circumflexes: êâîôû" in.</p>
 <p><strong>Resultaat:</strong></p>
@@ -499,17 +498,15 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 <h2>Scenario Inlezen van gearchiveerd VISI project</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op het inlezen van een bestand dat voldoet aan <a href="https://github.com/bimloket/visi/wiki/Bijlage-11-Richtlijn-voor-het-archiveren-van-VISI--projecten">de richtlijn voor het archiveren van VISI projecten</a></p>
-<p>&nbsp;</p>
 <p><strong>Beschrijving:</strong></p>
 <p>Het bestand wordt zonder handmatige voorbewerking ingelezen in de applicatie. Het staat vrij hoe dit ingelezen wordt en door wie.</p>
 <p><strong>Resultaat:</strong></p>
 <p>Het systeem heeft alle informatie uit het bestand ingelezen, te weten: a) transacties, berichten, bijlagen, b) raamwerken, c) projectspecifieke berichten.</p>
-<p><strong>Sample Data:</strong></p>
+<p><strong>Test Data:</strong></p>
 <p>Bestanden zijn op te vragen bij Elisabeth Kloren.</p>
 <h2>Scenario Archiveren van VISI project</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op het aanmaken van een bestand dat voldoet aan <a href="https://github.com/bimloket/visi/wiki/Bijlage-11-Richtlijn-voor-het-archiveren-van-VISI--projecten">de richtlijn voor het archiveren van VISI projecten</a></p>
-<p>&nbsp;</p>
 <p><strong>Beschrijving:</strong></p>
 <p>Een project wordt gearchiveerd (vanuit de applicatie). Het staat vrij hoe dit "archief" aangemaakt wordt en door wie.</p>
 <p>Het project moet over de volgende eigenschappen beschikken:</p>
@@ -522,29 +519,24 @@ Ober A biedt de menukaart aan die Klant K gevraagd heeft, ZONDER bijlage.</p>
 <h2>Scenario HTTPS</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op het afdwingen van beveiligde communicatie</p>
-<p>&nbsp;</p>
 <p><strong>Beschrijving:</strong></p>
 <p>1. Van een bestaand project wordt het projectspecifiek bericht aangepast. Het adres van de soap server wordt gewijzigd van https:// in http://.</p>
 <p>2. Het aangepaste projectspecifiek bericht wordt ingelezen in de applicatie.</p>
-<p>Verwachte resultaat:<br>
-De applicatie weigert het projectspecifieke bericht, en de xml-bestand wordt niet ingelezen / geactiveerd.</p>
-<p>Sample Data:<br>
-Het projectspecifiek bericht &quot;projectspecifiekberichttotenmetbericht_6.xml&quot;.</p>
-<p>&nbsp;</p>
+<p><strong>Verwachte resultaat:</strong></p>
+<p>De applicatie weigert het projectspecifieke bericht, en de xml-bestand wordt niet ingelezen / geactiveerd.</p>
+<p><strong>Test Data:</strong></p>
+<p>Het projectspecifiek bericht &quot;projectspecifiekberichttotenmetbericht_6.xml&quot;.</p>
 <h2>Scenario Bijlagen &gt;2GB</h2>
 <p><strong>Doel:</strong></p>
 <p>Testen op het verzenden en ontvangen van bijlagen groter dan 2GB en kleiner dan 10GB</p>
-<p>&nbsp;</p>
 <p><strong>Beschrijving:</strong></p>
 <p>1. Bij een nieuw bericht wordt een zip-bestand van 9,9 GB gevoegd. In het zip-bestand zit minimaal een pdf.</p>
 <p>2. Het bericht wordt verstuurd en gaat via het soap protocol naar een externe server.</p>
 <p>3. Het bericht wordt ontvangen op de externe server. En het bericht bevat het zip-bestand als de bijlage.</p>
-<p>Verwachte resultaat: <br>
-De bijlage is een zip-bestand en op de externe server uit te pakken. De bestandsgrootte op verzendende en ontvangende server zijn gelijk (in bytes). Het uit de zip gehaalde pdf-bestand heeft op beide servers dezelfde grootte (in bytes). Tevens is het pdf-bestand te openen op de ontvangende server met een applicatie, en is de inhoud overeenkomstig met het pdf-bestand op de verzendende server.</p>
-<p>Sample Data:<br>
-Voorafgaand aan het uitvoeren van het testscenario kan een zip-bestand worden samengesteld met minimaal 1 pdf-bestand.</p>
-<p>&nbsp;</p>
+<p><strong>Verwachte resultaat:</strong></p>
+<p>De bijlage is een zip-bestand en op de externe server uit te pakken. De bestandsgrootte op verzendende en ontvangende server zijn gelijk (in bytes). Het uit de zip gehaalde pdf-bestand heeft op beide servers dezelfde grootte (in bytes). Tevens is het pdf-bestand te openen op de ontvangende server met een applicatie, en is de inhoud overeenkomstig met het pdf-bestand op de verzendende server.</p>
+<p><strong>Test Data:</strong></p>
+<p>Voorafgaand aan het uitvoeren van het testscenario kan een zip-bestand worden samengesteld met minimaal 1 pdf-bestand.</p>
 
 </div>
-
 <div class="ClearBoth"></div>
