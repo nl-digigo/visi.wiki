@@ -422,7 +422,8 @@
 <tr>
 <td height="35">&nbsp;</td>
 <td width="138">Raamwerk namespace</td>
-<td width="448">Het softwareproduct is in staat meer dan &eacute;&eacute;n raamwerk tegelijktijd operationeel te hebben.</td>
+<td width="448">Het softwareproduct is in staat meer dan &eacute;&eacute;n raamwerk tegelijktijd operationeel te hebben.
+<br/>Het softwareproduct bewaakt dat er geen verschillende raamwerken met dezelfde namespace in een project voorkomen.</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td width="319">&nbsp;</td>
