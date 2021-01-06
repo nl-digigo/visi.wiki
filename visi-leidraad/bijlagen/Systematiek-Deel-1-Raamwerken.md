@@ -938,7 +938,7 @@ Bijvoorbeeld:
 
 ```xml
 <ProjectType id="...">
-    <namespace>http://www.visi.nl/testraamwerk_v1</namespace>
+    <namespace>http://www.visi.nl/schemas/20160331/TestFramework_v1</namespace>
     ...
 </ProjectType>
 ```
