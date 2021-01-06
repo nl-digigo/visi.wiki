@@ -930,11 +930,15 @@ Ondergrens voor het aantal keer dat een element kan voorkomen.
 namespace : STRING;
 ```
 
-Namespace target naam ter identificatie van berichten die bij dit raamwerk horen, bijvoorbeeld:
+Namespace target naam ter identificatie van berichten die bij dit raamwerk horen.
+Daarom moet de namespace waarde in URI formaat zijn en per raamwerk(versie) uniek zijn. 
+
+Bijvoorbeeld:
+
 
 ```xml
 <ProjectType id="...">
-    <namespace>http://www.visi.nl/testraamwerk</namespace>
+    <namespace>http://www.visi.nl/testraamwerk_v1</namespace>
     ...
 </ProjectType>
 ```
