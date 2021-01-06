@@ -83,7 +83,7 @@ In het _ProjectType_ wordt de naam van het project vastgelegd. Gaat het hier bij
 
 ```xml
 <ProjectType id="ProjectType1">
-    <namespace>http://www.visi.nl/schemas/ 20160331/TestFramework</namespace>
+    <namespace>http://www.visi.nl/schemas/20160331/TestFramework</namespace>
     <description>VISI Testscenario's Raamwerk</description>
     <startDate>2009-01-01T00:00:00</startDate>
     <endDate>2010-01-01T00:00:00</endDate>
